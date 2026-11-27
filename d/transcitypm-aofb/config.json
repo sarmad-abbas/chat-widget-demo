@@ -1,0 +1,306 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Transcity Property Management (unofficial demo)",
+  "brandColor": "#21507a",
+  "handoff": "email",
+  "contactEmail": "info@transcitypm.com",
+  "phoneDisplay": "480-641-8830",
+  "phoneNumber": "+14806418830",
+  "address": "2812 N. Norwalk #115, Mesa, AZ 85215",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Transcity Property Management website. Ask about fees, vacancies, tenant screening, pets, owner payments or maintenance, or leave an enquiry.",
+  "hours": [],
+  "quickReplies": [
+    "What does management cost?",
+    "Fees when vacant?",
+    "How do you screen tenants?",
+    "When do owners get paid?"
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [
+    {
+      "id": "full",
+      "name": "Full service management and leasing",
+      "description": "Marketing, a 12-point applicant screening process, attorney-approved lease, move-in coordination, rent collection, maintenance coordination with 24/7 resident maintenance service, lease enforcement and renewals, HOA contact and security deposit disposition.",
+      "keywords": [
+        "full service",
+        "management",
+        "manage my property",
+        "manage my home",
+        "property management",
+        "owner"
+      ],
+      "price": "Monthly management fee from 7%, charged only on rent actually collected; leasing fee $750 charged at completion",
+      "priceSource": "https://www.transcitypm.com/pricing"
+    },
+    {
+      "id": "lease-only",
+      "name": "Lease only (tenant placement)",
+      "description": "Marketing, screening and lease signing without ongoing management.",
+      "keywords": [
+        "lease only",
+        "tenant placement",
+        "leasing only",
+        "just find a tenant"
+      ],
+      "price": "Leasing fee of 100% of one month's rent, charged at completion; no monthly management fee",
+      "priceSource": "https://www.transcitypm.com/pricing"
+    }
+  ],
+  "priceNote": "Other optional items (marketing package, annual inspection, lease renewal) are listed on the pricing page.",
+  "faqs": [
+    {
+      "id": "vacant",
+      "source": "https://www.transcitypm.com/faqs",
+      "questions": [
+        "Do I pay a management fee if my property is vacant?",
+        "Do you charge when there is no tenant?"
+      ],
+      "keywords": [
+        "vacant",
+        "vacancy",
+        "empty",
+        "no tenant"
+      ],
+      "answer": "No. The management fee is a percentage of the rent collected, so Transcity only gets paid when you do."
+    },
+    {
+      "id": "rent-time",
+      "source": "https://www.transcitypm.com/faqs",
+      "questions": [
+        "How long will it take to get my property rented?",
+        "How fast can you find a tenant for my home?"
+      ],
+      "keywords": [
+        "how long to rent",
+        "rented",
+        "find a tenant",
+        "how fast",
+        "how quickly"
+      ],
+      "answer": "Properties that show well and are priced appropriately should rent in 30 days or less. You get price recommendations and weekly activity feedback to keep vacancy time down."
+    },
+    {
+      "id": "screening",
+      "source": "https://www.transcitypm.com/faqs",
+      "questions": [
+        "How do you screen tenants?",
+        "Can I choose the tenant?"
+      ],
+      "keywords": [
+        "screen",
+        "screening",
+        "background",
+        "references",
+        "choose the tenant",
+        "selection"
+      ],
+      "answer": "Screening is done in-house: modern screening technology, landlord references, checking that previous landlords own the property, employment verification and background reports. Owners are not involved in selecting the tenant; Transcity has screened over 5,000 applicants and follows all fair housing rules."
+    },
+    {
+      "id": "pets",
+      "source": "https://www.transcitypm.com/faqs",
+      "questions": [
+        "Do I have to accept pets?",
+        "Should I allow pets in my rental?"
+      ],
+      "keywords": [
+        "pet",
+        "pets",
+        "dog",
+        "dogs",
+        "cat",
+        "animals"
+      ],
+      "answer": "You do not have to accept pets, but over 70% of tenants have them, so refusing pets cuts inquiries by about 70%. Transcity recommends allowing pets and offers owners a $1,000 damage guarantee."
+    },
+    {
+      "id": "section8",
+      "source": "https://www.transcitypm.com/faqs",
+      "questions": [
+        "Do I have to accept Section 8?",
+        "Can I refuse subsidized housing tenants?"
+      ],
+      "keywords": [
+        "section 8",
+        "subsidized",
+        "voucher",
+        "source of income"
+      ],
+      "answer": "Yes. Certain Arizona cities make source of income a protected status, so landlords may not discriminate based on where a tenant's income comes from, including government programs."
+    },
+    {
+      "id": "owner-pay",
+      "source": "https://www.transcitypm.com/faqs",
+      "questions": [
+        "When do I get my money each month?",
+        "How do I see my financial reports?"
+      ],
+      "keywords": [
+        "get paid",
+        "my money",
+        "direct deposit",
+        "owner payment",
+        "financial reports",
+        "portal",
+        "statement"
+      ],
+      "answer": "The monthly accounting is closed out and your funds are sent by direct deposit by the 20th of each month. A secure online portal gives you 24/7 access to financial reports."
+    },
+    {
+      "id": "reserve",
+      "source": "https://www.transcitypm.com/faqs",
+      "questions": [
+        "Is there a maintenance reserve?",
+        "Do I need to pay an escrow reserve?"
+      ],
+      "keywords": [
+        "reserve",
+        "escrow",
+        "400"
+      ],
+      "answer": "Yes. A $400 escrow reserve is collected from you and held in the trust account to pay expenses between monthly payouts. It stays your money and is paid back to you when management ends."
+    },
+    {
+      "id": "maintenance",
+      "source": "https://www.transcitypm.com/faqs",
+      "questions": [
+        "Who takes care of maintenance?",
+        "Can I use my own vendors?"
+      ],
+      "keywords": [
+        "maintenance",
+        "repair",
+        "repairs",
+        "vendor",
+        "vendors",
+        "emergency"
+      ],
+      "answer": "Transcity handles all repair requests, including middle-of-the-night emergencies, using pre-screened vendors. While a property is vacant you can do your own make-ready work; while a tenant lives there, pre-approved vendors are used. You can suggest a favorite vendor for the list."
+    },
+    {
+      "id": "eviction",
+      "source": "https://www.transcitypm.com/faqs",
+      "questions": [
+        "What if the tenant does not pay rent?",
+        "Do you have an eviction guarantee?"
+      ],
+      "keywords": [
+        "not pay",
+        "doesn't pay",
+        "late rent",
+        "eviction",
+        "evict",
+        "guarantee"
+      ],
+      "answer": "Transcity handles rent collection and, in the rare case a tenant does not pay, coordinates the eviction with its attorney. It will pay up to $1,000 in eviction legal fees if an eviction occurs, and if a placed tenant breaks the lease in the first 12 months it re-leases the property for free."
+    },
+    {
+      "id": "lease-docs",
+      "source": "https://www.transcitypm.com/faqs",
+      "questions": [
+        "Who provides the lease?",
+        "Do I need to sign the lease?"
+      ],
+      "keywords": [
+        "lease agreement",
+        "who provides the lease",
+        "sign the lease",
+        "addendum"
+      ],
+      "answer": "Transcity uses an attorney-prepared lease with pet, lead-based paint, mold and crime-free addenda. As your legal agent, it signs the lease documents on your behalf."
+    },
+    {
+      "id": "contract",
+      "source": "https://www.transcitypm.com/faqs",
+      "questions": [
+        "Is there a long contract?",
+        "Are there termination fees?"
+      ],
+      "keywords": [
+        "contract",
+        "agreement",
+        "termination",
+        "cancel",
+        "month to month",
+        "negotiate"
+      ],
+      "answer": "The management agreement is month-to-month with no termination fees or penalties. Its terms are not negotiable."
+    },
+    {
+      "id": "experience",
+      "source": "https://www.transcitypm.com/faqs",
+      "questions": [
+        "How long have you been in business?",
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "how long in business",
+        "experience",
+        "since",
+        "licensed",
+        "license"
+      ],
+      "answer": "Transcity serves the greater Phoenix area and was first incorporated in 1986. In Arizona, property management must be done by a licensed agency unless the owner does it themself."
+    },
+    {
+      "id": "pay-rent",
+      "source": "https://www.transcitypm.com/",
+      "questions": [
+        "How do I pay rent?",
+        "Where do residents pay rent?"
+      ],
+      "keywords": [
+        "pay rent",
+        "paying rent",
+        "rent payment",
+        "resident portal",
+        "residents"
+      ],
+      "answer": "Residents can use the Pay Rent link at the top of the Transcity website. For help with a payment, call 480-641-8830 or email info@transcitypm.com."
+    }
+  ],
+  "selfTests": [
+    [
+      "do i pay a fee if my house is vacant",
+      "faq:vacant"
+    ],
+    [
+      "how do you screen tenants",
+      "faq:screening"
+    ],
+    [
+      "when do i get my money",
+      "faq:owner-pay"
+    ],
+    [
+      "what is your address",
+      "location"
+    ],
+    [
+      "do i have to accept section 8",
+      "faq:section8"
+    ],
+    [
+      "how much is full service management",
+      "service-price:full"
+    ],
+    [
+      "what is the capital of France",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "how do i pay rent",
+      "faq:pay-rent"
+    ]
+  ]
+}

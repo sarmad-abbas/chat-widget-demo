@@ -1,0 +1,358 @@
+{
+  "unofficialDemo": true,
+  "businessName": "AZ Prime Property Management (unofficial demo)",
+  "brandColor": "#1d4e89",
+  "handoff": "email",
+  "contactEmail": "info@azprimepropertymanagement.com",
+  "phoneDisplay": "(480) 449-6632",
+  "phoneNumber": "+14804496632",
+  "address": "2 N Central Ave #1760, Phoenix, AZ 85004",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the AZ Prime Property Management website. Tenants can ask about applications, viewings, repairs, pets or deposits; owners can ask about fees, statements and leasing. Or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday to Friday",
+      "time": "8:30am to 5:00pm"
+    },
+    {
+      "days": "Saturday",
+      "time": "9:00am to 2:00pm"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "hoursNote": "Source: the office hours on the home page.",
+  "quickReplies": [
+    "Application fee",
+    "How do I view a rental?",
+    "Submit a repair",
+    "Management fees"
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [
+    {
+      "id": "owner",
+      "name": "Property management for owners",
+      "description": "Full-service management across the Phoenix Valley: marketing and leasing, tenant screening, rent collection and rental tax payments, maintenance and 24/7 emergencies, monthly statements and an owner portal, and eviction paperwork. You pay nothing until the property is leased.",
+      "keywords": [
+        "owner",
+        "owners",
+        "manage my property",
+        "manage my home",
+        "property management",
+        "landlord"
+      ]
+    },
+    {
+      "id": "rentals",
+      "name": "Home and commercial rentals",
+      "description": "Current rentals are listed on the website and change often. You can also sign up for Auto Notify Me to get matching listings by email.",
+      "keywords": [
+        "rentals",
+        "for rent",
+        "listings",
+        "available homes",
+        "homes for rent"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "id": "app-fee",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-tenants-and-residents-working-with-az-prime-property-management-company",
+      "questions": [
+        "Do you charge an application fee?",
+        "How much is the application fee?"
+      ],
+      "keywords": [
+        "application fee",
+        "application cost",
+        "cost to apply",
+        "pay to apply",
+        "fee to apply",
+        "apply",
+        "application",
+        "background check"
+      ],
+      "answer": "Yes. Every adult over 18 who will live at the property completes the online application. The fee is $40 per adult, paid when you submit, and covers the credit, criminal and other background checks listed on the site."
+    },
+    {
+      "id": "viewing",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-tenants-and-residents-working-with-az-prime-property-management-company",
+      "questions": [
+        "How can I view a rental?",
+        "Can I tour a home?"
+      ],
+      "keywords": [
+        "view",
+        "viewing",
+        "tour",
+        "showing",
+        "see inside",
+        "rently",
+        "access code"
+      ],
+      "answer": "Start with the photos and video on the listing. To see it in person you can either call (480) 449-6632 for a self-tour access code through Rently (about 2 minutes; your card is charged $0.99 and refunded; codes work until 8:00pm that day), or use Contact Agent on the listing to book a showing with a property manager, usually 2 to 3 days out. Realtors should call the office for showing instructions."
+    },
+    {
+      "id": "processing",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-tenants-and-residents-working-with-az-prime-property-management-company",
+      "questions": [
+        "How long does an application take?",
+        "When will I hear back about my application?"
+      ],
+      "keywords": [
+        "how long",
+        "processed",
+        "processing",
+        "decision",
+        "approved"
+      ],
+      "answer": "A decision usually takes 3 to 4 business days, or sooner, once all required documents are received. Uploading income verification with your application helps speed it up."
+    },
+    {
+      "id": "next-step",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-tenants-and-residents-working-with-az-prime-property-management-company",
+      "questions": [
+        "What happens after I am approved?",
+        "Is there an earnest deposit?"
+      ],
+      "keywords": [
+        "next step",
+        "earnest",
+        "after approval",
+        "approved what next",
+        "move in costs"
+      ],
+      "answer": "If approved, you will get an email asking for a $500 earnest deposit, paid online or at the office. It is credited to your move-in costs. The lease is then sent to you for electronic signature."
+    },
+    {
+      "id": "repairs",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-tenants-and-residents-working-with-az-prime-property-management-company",
+      "questions": [
+        "How do I submit a repair request?",
+        "How do I report maintenance?"
+      ],
+      "keywords": [
+        "repair",
+        "repairs",
+        "maintenance",
+        "work order",
+        "broken",
+        "fix"
+      ],
+      "answer": "Submit repair requests online in the tenant portal. You can upload photos, send updates and ask questions on the work order there."
+    },
+    {
+      "id": "break-lease",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-tenants-and-residents-working-with-az-prime-property-management-company",
+      "questions": [
+        "What if I need to move out before my lease ends?",
+        "Can I break my lease?"
+      ],
+      "keywords": [
+        "break lease",
+        "break my lease",
+        "move early",
+        "before the lease",
+        "lease expires",
+        "early termination"
+      ],
+      "answer": "You remain responsible for the full lease term or until the home is re-rented, whichever comes first, plus repair costs and the marketing and leasing fees needed to find a new tenant. The office will try to help, and the Resident Handbook has the details."
+    },
+    {
+      "id": "pets",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-tenants-and-residents-working-with-az-prime-property-management-company",
+      "questions": [
+        "What is your pet policy?",
+        "Can I have a dog?"
+      ],
+      "keywords": [
+        "pet",
+        "pets",
+        "dog",
+        "dogs",
+        "cat",
+        "cats",
+        "breed"
+      ],
+      "answer": "See the Pet and Rental Qualification Guidelines under the Tenant Resources tab on the website. It lists certain breed restrictions, and some HOAs also have breed and weight limits."
+    },
+    {
+      "id": "deposit-refund",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-tenants-and-residents-working-with-az-prime-property-management-company",
+      "questions": [
+        "When do I get my security deposit back?",
+        "How long does the deposit refund take?"
+      ],
+      "keywords": [
+        "deposit back",
+        "deposit refund",
+        "security deposit",
+        "refund",
+        "deposit"
+      ],
+      "answer": "Within 14 days after you move out, the deposit is processed and sent, less any tenant charges, with an itemized statement if there are charges. Give a forwarding address in the portal or pick up the check at the office."
+    },
+    {
+      "id": "alterations",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-tenants-and-residents-working-with-az-prime-property-management-company",
+      "questions": [
+        "Can I paint my rental?",
+        "Can I install satellite TV?"
+      ],
+      "keywords": [
+        "paint",
+        "modify",
+        "alter",
+        "satellite",
+        "cable",
+        "install"
+      ],
+      "answer": "You need written permission before any change to the property, including painting or installing cable or satellite TV. Send the request in writing through the web portal and wait for written consent. Installation costs and any damage are the resident's responsibility, and HOA rules also apply."
+    },
+    {
+      "id": "vacant-fee",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-owners-working-with-az-prime-property-management-company",
+      "questions": [
+        "Do I pay a management fee if my property is vacant?",
+        "Are there upfront costs to lease my property?"
+      ],
+      "keywords": [
+        "vacant",
+        "vacancy",
+        "upfront",
+        "up front",
+        "out of pocket",
+        "advertising fees"
+      ],
+      "answer": "No management fee is charged while the property is vacant; fees are only earned when rent is collected. AZ Prime pays the marketing and advertising costs, and you pay nothing until the property is leased apart from a one-time setup fee."
+    },
+    {
+      "id": "owner-pay",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-owners-working-with-az-prime-property-management-company",
+      "questions": [
+        "When do owners get paid?",
+        "Do you send monthly statements?"
+      ],
+      "keywords": [
+        "owner deposit",
+        "get paid",
+        "direct deposit",
+        "statement",
+        "statements",
+        "ach"
+      ],
+      "answer": "Owner ACH direct deposits are processed on the 10th or 11th of each month, and checks are mailed on the 11th. A detailed monthly statement is published each month, and the owner portal shows transactions 24/7."
+    },
+    {
+      "id": "lease-time",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-owners-working-with-az-prime-property-management-company",
+      "questions": [
+        "How long will it take to lease my home?",
+        "How fast can you find a tenant?"
+      ],
+      "keywords": [
+        "how long to lease",
+        "lease out",
+        "find a tenant",
+        "rent out",
+        "how fast"
+      ],
+      "answer": "Properties are typically leased within 30 to 45 days, sometimes within a week. Condition, the rental market, the time of year and the time of month all affect how fast."
+    },
+    {
+      "id": "repair-limit",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-owners-working-with-az-prime-property-management-company",
+      "questions": [
+        "What is the repair limit?",
+        "Can I use my own repair people?"
+      ],
+      "keywords": [
+        "repair limit",
+        "own vendor",
+        "own repair",
+        "contractor",
+        "home warranty"
+      ],
+      "answer": "The management agreement sets a $200 repair limit that is not exceeded without owner approval except in emergencies; you can choose a higher amount. You may use your own vendors if they meet the criteria and carry the required insurance and licenses."
+    },
+    {
+      "id": "mgmt-fee",
+      "source": "https://azprimepropertymanagement.com/pricing-and-fees",
+      "questions": [
+        "What are your management fees?",
+        "How much do you charge owners?"
+      ],
+      "keywords": [
+        "management fee",
+        "management fees",
+        "percent",
+        "percentage",
+        "owner fees",
+        "tenant placement fee"
+      ],
+      "answer": "Monthly management fee by rent level: 10% under $1,495, 8% for $1,500 to $2,495, 6% for $2,500 to $2,995, 5% for $3,000 to $3,995, 4% for $4,000 to $4,995, 5% for light commercial over $5,000; no tenant placement fee. The pricing page also lists a one-time setup fee; please ask the office for the current amount."
+    },
+    {
+      "id": "late",
+      "source": "https://azprimepropertymanagement.com/frequently-asked-questions-from-owners-working-with-az-prime-property-management-company",
+      "questions": [
+        "When is rent due?",
+        "What happens if rent is late?"
+      ],
+      "keywords": [
+        "late",
+        "late fee",
+        "rent due",
+        "due date",
+        "grace period"
+      ],
+      "answer": "Under the lease, rent is due on the 1st and becomes late on the 2nd. There is typically a 5-day grace period; if rent is still unpaid after the 6th, a 5-day notice is sent. Late fee amounts are set in your lease, so please check it or ask the office."
+    }
+  ],
+  "selfTests": [
+    [
+      "how much is the application fee",
+      "price"
+    ],
+    [
+      "can i have a dog",
+      "faq:pets"
+    ],
+    [
+      "how do i report a broken heater",
+      "faq:repairs"
+    ],
+    [
+      "what are your office hours",
+      "hours"
+    ],
+    [
+      "when will i get my security deposit back",
+      "faq:deposit-refund"
+    ],
+    [
+      "what percentage is your management fee",
+      "faq:mgmt-fee"
+    ],
+    [
+      "what is the capital of France",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ]
+  ],
+  "messages": {
+    "price": "From the website: tenants pay a $40 application fee per adult, and approved applicants pay a $500 earnest deposit that is credited to move-in costs. For owners, the monthly management fee is 4% to 10% depending on the rent level, with no tenant placement fee. Rent for each home is shown on its listing. Ask me about either for details."
+  }
+}

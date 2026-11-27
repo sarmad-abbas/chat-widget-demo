@@ -1,0 +1,338 @@
+{
+  "unofficialDemo": true,
+  "businessName": "The Spa Orlando (unofficial demo)",
+  "brandColor": "#5b4a7a",
+  "handoff": "email",
+  "contactEmail": "info@thespaorlando.com",
+  "phoneDisplay": "407-898-7737",
+  "phoneNumber": "+14078987737",
+  "address": "1010 Arthur Ave Suite A, Orlando, FL 32804 (College Park, near downtown Orlando)",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from The Spa Orlando website. Ask about massages, couples massage, nails, facials, the membership or booking, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Every day",
+      "time": "Open 7 days a week, with morning, afternoon and evening slots (exact times are not listed on the pages used)"
+    }
+  ],
+  "hoursNote": "Saturdays are the busiest days, so booking ahead is recommended. Source: the couples massage page.",
+  "quickReplies": [
+    "Couples massage prices",
+    "Membership",
+    "First-time guest special",
+    "Opening hours"
+  ],
+  "timeChips": [
+    "Weekday",
+    "Weekend",
+    "Not sure yet"
+  ],
+  "services": [
+    {
+      "id": "massage",
+      "name": "Full body massage (Swedish, deep tissue, aromatherapy, reflexology, prenatal)",
+      "description": "Every session is customized by a licensed therapist. Swedish is light-to-medium pressure for stress; deep tissue targets chronic pain and knots; aromatherapy uses essential oils; reflexology is pressure-point work on the feet; prenatal is designed for pregnancy. Book online.",
+      "keywords": [
+        "massage",
+        "massages",
+        "swedish",
+        "deep tissue",
+        "aromatherapy",
+        "reflexology",
+        "prenatal"
+      ],
+      "price": "Regular signature massages are up to $140; first-time Orange County residents pay $89 Monday to Friday; the membership is $79.95 a month",
+      "priceSource": "https://thespaorlando.com/services/full-body-massage/"
+    },
+    {
+      "id": "couples",
+      "name": "Couples massage",
+      "description": "Side by side in a private couples suite, in Swedish, deep tissue or aromatherapy. Couples massage cannot be booked online: please call 407-898-7737.",
+      "keywords": [
+        "couples",
+        "couple",
+        "couples massage",
+        "partner",
+        "date night",
+        "anniversary"
+      ],
+      "price": "Swedish $253.50 (60 min) or $312 (75 min); deep tissue or aromatherapy $273 (60 min) or $338 (75 min); prices are per couple and do not include gratuity",
+      "priceSource": "https://thespaorlando.com/services/full-body-massage/couples-massage/"
+    },
+    {
+      "id": "nails",
+      "name": "Nail salon (manicures and pedicures)",
+      "description": "Signature manicure and pedicure with OPI polish, gel, and non-toxic Dazzle Dry polish. A nail membership is also offered.",
+      "keywords": [
+        "nails",
+        "nail",
+        "manicure",
+        "pedicure",
+        "mani",
+        "pedi",
+        "gel",
+        "dazzle dry"
+      ],
+      "price": "Spa mani/pedi $75; Dazzle or gel mani/pedi $95; signature manicure $55 (60 min); signature pedicure $60 (60 min)",
+      "priceSource": "https://thespaorlando.com/services/nail-salon-orlando/"
+    },
+    {
+      "id": "facial",
+      "name": "Facials (Dermalogica)",
+      "description": "A customized Dermalogica facial after a skin consultation, for dry, oily, aging, uneven, sensitive or acne-prone skin.",
+      "keywords": [
+        "facial",
+        "facials",
+        "skincare",
+        "skin care",
+        "dermalogica"
+      ],
+      "price": "60-minute signature facial $110; member price $79.95",
+      "priceSource": "https://thespaorlando.com/services/facial-skincare/"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "which-massage",
+      "source": "https://thespaorlando.com/services/full-body-massage/",
+      "questions": [
+        "Which massage is right for me?",
+        "What massage should I book?"
+      ],
+      "keywords": [
+        "which massage",
+        "right for me",
+        "recommend",
+        "best massage",
+        "what massage"
+      ],
+      "answer": "Ask yourself whether you want relaxation or relief. For relaxation, Swedish or aromatherapy are good choices. For real tension such as tight shoulders, a stiff back or recurring soreness, deep tissue is usually the better fit. When in doubt, tell your therapist what is going on and they will help you choose."
+    },
+    {
+      "id": "walk-in",
+      "source": "https://thespaorlando.com/services/full-body-massage/",
+      "questions": [
+        "Do I need to book in advance?",
+        "Can I walk in?"
+      ],
+      "keywords": [
+        "walk in",
+        "walk-in",
+        "walkin",
+        "same day",
+        "same-day",
+        "book in advance",
+        "availability"
+      ],
+      "answer": "Booking ahead is recommended, especially if you want a particular therapist or time. If you are hoping to get in the same day, call 407-898-7737 to check availability. Online booking is available around the clock."
+    },
+    {
+      "id": "first-visit",
+      "source": "https://thespaorlando.com/services/full-body-massage/",
+      "questions": [
+        "What should I expect on my first visit?",
+        "How early should I arrive?"
+      ],
+      "keywords": [
+        "first visit",
+        "first time",
+        "expect",
+        "arrive",
+        "early",
+        "check in"
+      ],
+      "answer": "Arrive a few minutes early to check in and settle. Your therapist will spend a few minutes talking about your goals, any areas of concern and your pressure preference before the session begins."
+    },
+    {
+      "id": "intro",
+      "source": "https://thespaorlando.com/services/full-body-massage/",
+      "questions": [
+        "Do you have a first-time guest special?",
+        "Is there a discount for new guests?"
+      ],
+      "keywords": [
+        "special",
+        "discount",
+        "offer",
+        "deal",
+        "new guest",
+        "first-time guest",
+        "orlando local",
+        "89"
+      ],
+      "answer": "First-time guests who are Orange County residents can book any signature massage for $89 (regularly up to $140), Monday to Friday. Bring a valid local ID to check-in. Call and mention \"ORLANDO LOCAL\" to reserve. Couples massage is not included in this offer."
+    },
+    {
+      "id": "membership",
+      "source": "https://thespaorlando.com/services/full-body-massage/",
+      "questions": [
+        "How does the membership work?",
+        "How much is the membership?"
+      ],
+      "keywords": [
+        "membership",
+        "member",
+        "members",
+        "monthly",
+        "roll over",
+        "rollover",
+        "contract"
+      ],
+      "answer": "The massage membership is $79.95 a month with no contract, and you can cancel anytime. Unused massages roll over, so you do not lose what you have paid for if you miss a month. Members also get a rate of $160 for 60 minutes on couples massages."
+    },
+    {
+      "id": "prenatal",
+      "source": "https://thespaorlando.com/services/full-body-massage/",
+      "questions": [
+        "Is prenatal massage safe?",
+        "Can I get a massage while pregnant?"
+      ],
+      "keywords": [
+        "prenatal",
+        "pregnant",
+        "pregnancy",
+        "trimester"
+      ],
+      "answer": "Prenatal massage is generally safe throughout pregnancy, but the spa recommends checking with your OB or midwife before booking, especially in the first trimester. The therapists are trained in prenatal positioning. Mention any medical concerns when you book."
+    },
+    {
+      "id": "couples-book",
+      "source": "https://thespaorlando.com/services/full-body-massage/couples-massage/",
+      "questions": [
+        "Can I book a couples massage online?",
+        "How do I book a couples massage?"
+      ],
+      "keywords": [
+        "book couples",
+        "couples online",
+        "book a couples"
+      ],
+      "answer": "Couples massage cannot be booked online. Please call 407-898-7737 to book. Saturdays are the busiest days for couples, so booking ahead is recommended."
+    },
+    {
+      "id": "couples-private",
+      "source": "https://thespaorlando.com/services/full-body-massage/couples-massage/",
+      "questions": [
+        "Will we have a private room?",
+        "Can we each choose a different massage?"
+      ],
+      "keywords": [
+        "private",
+        "private suite",
+        "own room",
+        "different massage",
+        "different style",
+        "each pick"
+      ],
+      "answer": "Yes. Every couples massage takes place in a private suite for two. You can each choose a different style and pressure, for example Swedish for one and deep tissue for the other, and you can add aromatherapy or reflexology to your side."
+    },
+    {
+      "id": "gift",
+      "source": "https://thespaorlando.com/services/full-body-massage/couples-massage/",
+      "questions": [
+        "Do you sell gift cards?",
+        "Can I buy a gift card?"
+      ],
+      "keywords": [
+        "gift",
+        "gift card",
+        "gift cards",
+        "voucher",
+        "present"
+      ],
+      "answer": "Yes. You can buy a gift card online for instant delivery, or pick up a physical one at the spa."
+    },
+    {
+      "id": "location",
+      "source": "https://thespaorlando.com/services/full-body-massage/couples-massage/",
+      "questions": [
+        "Where are you located?",
+        "How far are you from downtown Orlando?"
+      ],
+      "keywords": [
+        "where",
+        "located",
+        "location",
+        "address",
+        "directions",
+        "downtown",
+        "parking",
+        "winter park",
+        "college park"
+      ],
+      "answer": "The spa is at 1010 Arthur Ave Suite A, Orlando, FL 32804, in College Park. It is about a 10 to 15 minute drive from downtown Orlando and Lake Eola, and about 15 to 20 minutes from Winter Park and Maitland, with easy parking."
+    },
+    {
+      "id": "amenities",
+      "source": "https://thespaorlando.com/services/full-body-massage/couples-massage/",
+      "questions": [
+        "What amenities do you have?",
+        "Do you serve drinks?"
+      ],
+      "keywords": [
+        "amenities",
+        "wine",
+        "coffee",
+        "tea",
+        "drinks",
+        "robes",
+        "relaxation area"
+      ],
+      "answer": "Guests get robes, complimentary wine, coffee and herbal teas, and a relaxation area to unwind after the massage."
+    },
+    {
+      "id": "gratuity",
+      "source": "https://thespaorlando.com/services/full-body-massage/couples-massage/",
+      "questions": [
+        "Is gratuity included?",
+        "Do prices include tips?"
+      ],
+      "keywords": [
+        "gratuity",
+        "tip",
+        "tips",
+        "tipping"
+      ],
+      "answer": "The couples massage prices on the website do not include gratuity."
+    }
+  ],
+  "selfTests": [
+    [
+      "can i walk in today",
+      "faq:walk-in"
+    ],
+    [
+      "how much is the membership",
+      "faq:membership"
+    ],
+    [
+      "do you sell gift cards",
+      "faq:gift"
+    ],
+    [
+      "are you open on sunday",
+      "hours"
+    ],
+    [
+      "is prenatal massage safe",
+      "faq:prenatal"
+    ],
+    [
+      "how much is a couples massage",
+      "service-price:couples"
+    ],
+    [
+      "what is the capital of France",
+      "fallback"
+    ],
+    [
+      "do you repair cars",
+      "fallback"
+    ],
+    [
+      "how much is a massage",
+      "service-price:massage"
+    ]
+  ]
+}
