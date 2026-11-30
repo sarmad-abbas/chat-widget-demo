@@ -1,0 +1,311 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Rental Management Solutions (unofficial demo)",
+  "brandColor": "#3f4f8f",
+  "handoff": "email",
+  "contactEmail": "info@rentrms.com",
+  "phoneDisplay": "(785) 266-3499",
+  "phoneNumber": "+17852663499",
+  "address": "1824 S Kansas Ave, Topeka, KS 66612",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Rental Management Solutions website. Ask about rent, late fees, maintenance, deposits or owner services, or leave an enquiry.",
+  "hours": [],
+  "quickReplies": [
+    "When is rent due?",
+    "How do I request maintenance?",
+    "When do I get my deposit back?",
+    "How do you screen applicants?"
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [
+    {
+      "id": "mgmt",
+      "name": "Residential property management",
+      "description": "Marketing, screening, move-in paperwork and inspection, rent collection, in-house maintenance, quarterly home visits and monthly owner accounting.",
+      "keywords": [
+        "property management",
+        "manage my property",
+        "owner services"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "id": "rent-due",
+      "source": "https://www.rentrms.com/tenants/faqs/",
+      "questions": [
+        "When is my rent due?",
+        "When do late fees apply?"
+      ],
+      "keywords": [
+        "rent due",
+        "late",
+        "late fee",
+        "grace"
+      ],
+      "answer": "Rent is due on the 1st. Unless your lease says otherwise there is a four-day grace period, and late fees begin on the 6th. If the grace period ends on a weekend or holiday, rent in the night drop by 8:00 AM the next day is accepted."
+    },
+    {
+      "id": "work-orders",
+      "source": "https://www.rentrms.com/tenants/faqs/",
+      "questions": [
+        "How do I submit a maintenance request?"
+      ],
+      "keywords": [
+        "maintenance request",
+        "work order",
+        "service request",
+        "repair"
+      ],
+      "answer": "Submit a service request online, or visit the main office at 1824 S Kansas Ave."
+    },
+    {
+      "id": "emergency",
+      "source": "https://www.rentrms.com/tenants/faqs/",
+      "questions": [
+        "What do I do in a maintenance emergency?"
+      ],
+      "keywords": [
+        "emergency",
+        "fire",
+        "flood",
+        "no heat"
+      ],
+      "answer": "Emergencies are things that can't wait until the next business day without damage, such as fire, flood, no heat or no working restroom. Call 785-266-3499 and leave a message in the Emergency Maintenance Mailbox; it is forwarded to the responsible staff member."
+    },
+    {
+      "id": "tenant-duties",
+      "source": "https://www.rentrms.com/tenants/faqs/",
+      "questions": [
+        "What maintenance is my responsibility?"
+      ],
+      "keywords": [
+        "my responsibility",
+        "light bulbs",
+        "lawn",
+        "snow",
+        "batteries"
+      ],
+      "answer": "Tenants handle things like light bulbs, smoke detector batteries, mowing and watering, flower beds, trimming shrubs, fallen limbs, clearing snow and ice, trash, and keeping the home clean."
+    },
+    {
+      "id": "pets",
+      "source": "https://www.rentrms.com/tenants/faqs/",
+      "questions": [
+        "Can I get a pet after moving in?"
+      ],
+      "keywords": [
+        "pet",
+        "pets",
+        "dog",
+        "cat"
+      ],
+      "answer": "Each property has its own pet rules. If yours accepts pets, you need approval, a pet agreement and a pet deposit."
+    },
+    {
+      "id": "deposit-back",
+      "source": "https://www.rentrms.com/tenants/faqs/",
+      "questions": [
+        "When will I get my deposit back?",
+        "Can I use my deposit as last month's rent?"
+      ],
+      "keywords": [
+        "deposit back",
+        "security deposit",
+        "deposit",
+        "last month"
+      ],
+      "answer": "Deposits are returned within 30 days with a statement of any deductions. The deposit cannot be used as last month's rent."
+    },
+    {
+      "id": "why",
+      "source": "https://www.rentrms.com/owners/faqs/",
+      "questions": [
+        "Why should I hire you?",
+        "How long have you been in business?"
+      ],
+      "keywords": [
+        "why hire",
+        "why should",
+        "experience",
+        "since"
+      ],
+      "answer": "Property management is all Rental Management Solutions does; it doesn't split time with real estate sales. It has served Topeka and northeast Kansas owners since 2004."
+    },
+    {
+      "id": "marketing",
+      "source": "https://www.rentrms.com/owners/faqs/",
+      "questions": [
+        "How do you find tenants?"
+      ],
+      "keywords": [
+        "find tenants",
+        "advertise",
+        "advertising",
+        "marketing",
+        "vacancy"
+      ],
+      "answer": "Through a wide mix of advertising, including rental websites such as Zillow, ForRent.com and Apartment Guide, plus local print, signs and vehicle advertising."
+    },
+    {
+      "id": "screening",
+      "source": "https://www.rentrms.com/owners/faqs/",
+      "questions": [
+        "How do you screen applicants?"
+      ],
+      "keywords": [
+        "screen",
+        "screening",
+        "background",
+        "credit",
+        "eviction search"
+      ],
+      "answer": "A credit check, eviction search, criminal background check, verification of 3 years of residential history, and income and reference checks, measured against standard qualification criteria."
+    },
+    {
+      "id": "non-payment",
+      "source": "https://www.rentrms.com/owners/faqs/",
+      "questions": [
+        "What happens if the tenant does not pay rent?"
+      ],
+      "keywords": [
+        "not pay",
+        "doesn't pay",
+        "eviction",
+        "collection"
+      ],
+      "answer": "A collection process of mailed notices, calls and emails starts; if rent still isn't paid, Rental Management Solutions starts and manages the eviction."
+    },
+    {
+      "id": "repairs",
+      "source": "https://www.rentrms.com/owners/faqs/",
+      "questions": [
+        "How do you manage repairs?",
+        "How do you protect my property from damage?"
+      ],
+      "keywords": [
+        "repairs",
+        "in house",
+        "damage",
+        "inspection",
+        "quarterly"
+      ],
+      "answer": "An in-house maintenance department resolves most issues for less than outside vendors. Staff visit each home quarterly to change the filter, check smoke alarms and look for damage."
+    },
+    {
+      "id": "owner-reports",
+      "source": "https://www.rentrms.com/owners/faqs/",
+      "questions": [
+        "Will I get regular information about my property?",
+        "How do owners get paid?"
+      ],
+      "keywords": [
+        "reports",
+        "statement",
+        "accounting",
+        "get paid",
+        "owner income",
+        "proceeds"
+      ],
+      "answer": "Yes. Owners get a monthly accounting packet with an owner statement, 12-month profit and loss, rent roll, aged payables and delinquency report, sent with the remaining proceeds after authorized bills are paid."
+    },
+    {
+      "id": "areas",
+      "source": "https://www.rentrms.com/owners/faqs/",
+      "questions": [
+        "What areas do you serve?"
+      ],
+      "keywords": [
+        "areas",
+        "lawrence",
+        "manhattan",
+        "northeast kansas",
+        "serve"
+      ],
+      "answer": "Topeka, Lawrence, Manhattan and across northeast Kansas."
+    }
+  ],
+  "selfTests": [
+    [
+      "when is rent due",
+      "faq:rent-due"
+    ],
+    [
+      "when do i get my deposit back",
+      "faq:deposit-back"
+    ],
+    [
+      "how do you screen applicants",
+      "faq:screening"
+    ],
+    [
+      "what is your address",
+      "location"
+    ],
+    [
+      "what is the capital of France",
+      "fallback"
+    ],
+    [
+      "when is my rent due",
+      "faq:rent-due"
+    ],
+    [
+      "how do i submit a maintenance request",
+      "faq:work-orders"
+    ],
+    [
+      "what do i do in a maintenance emergency",
+      "faq:emergency"
+    ],
+    [
+      "what maintenance is my responsibility",
+      "faq:tenant-duties"
+    ],
+    [
+      "can i get a pet after moving in",
+      "faq:pets"
+    ],
+    [
+      "when will i get my deposit back",
+      "faq:deposit-back"
+    ],
+    [
+      "why should i hire you",
+      "faq:why"
+    ],
+    [
+      "how do you find tenants",
+      "faq:marketing"
+    ],
+    [
+      "how do you screen applicants",
+      "faq:screening"
+    ],
+    [
+      "what happens if the tenant does not pay rent",
+      "faq:non-payment"
+    ],
+    [
+      "how do you manage repairs",
+      "faq:repairs"
+    ],
+    [
+      "will i get regular information about my property",
+      "faq:owner-reports"
+    ],
+    [
+      "what areas do you serve",
+      "faq:areas"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ]
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Sincere Property Management (unofficial demo)",
+  "brandColor": "#6b3fa0",
+  "handoff": "email",
+  "contactEmail": "info@sincerepropertymgmt.com",
+  "phoneDisplay": "(405) 775-9944",
+  "phoneNumber": "+14057759944",
+  "address": "15104 Traditions Blvd. Ste. A, Edmond, OK 73103",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Sincere Property Management website. Ask about owner payments, onboarding, deposits, pets, rent or maintenance, or leave an enquiry.",
+  "hours": [],
+  "quickReplies": [
+    "When do owners get paid?",
+    "How do I switch to Sincere?",
+    "Is there a pet deposit?",
+    "How do I pay rent?"
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [
+    {
+      "id": "full",
+      "name": "Full service property management",
+      "description": "Rent collection, maintenance coordination, inspections, monthly owner statements and an optional Preventative Maintenance Package.",
+      "keywords": [
+        "full service",
+        "property management",
+        "manage my property"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "id": "licensed",
+      "source": "https://www.sincerepropertymgmt.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed",
+        "license",
+        "broker"
+      ],
+      "answer": "Yes. Several staff hold Oklahoma real estate licenses, and Sincere operates under Block One Real Estate as its managing broker."
+    },
+    {
+      "id": "owner-pay",
+      "source": "https://www.sincerepropertymgmt.com/owner-faq",
+      "questions": [
+        "When do owners get paid?",
+        "Can you deposit money directly into my account?"
+      ],
+      "keywords": [
+        "get paid",
+        "direct deposit",
+        "owner payment",
+        "15th",
+        "owners get paid"
+      ],
+      "answer": "Direct deposit is recommended, and monthly income is deposited on the 15th of each month."
+    },
+    {
+      "id": "maint-billing",
+      "source": "https://www.sincerepropertymgmt.com/owner-faq",
+      "questions": [
+        "How am I billed for maintenance?"
+      ],
+      "keywords": [
+        "billed",
+        "maintenance invoice",
+        "maintenance cost",
+        "preventative"
+      ],
+      "answer": "Requests are processed on completion using trusted vendors, or the in-house team if you have the Preventative Maintenance Package. Invoices are in your owner portal and paid from rent income."
+    },
+    {
+      "id": "lease-term",
+      "source": "https://www.sincerepropertymgmt.com/owner-faq",
+      "questions": [
+        "How long is your standard lease?",
+        "Can I see the lease?"
+      ],
+      "keywords": [
+        "lease term",
+        "how long",
+        "12 months",
+        "see the lease",
+        "standard lease"
+      ],
+      "answer": "The standard lease is 12 months, and a copy is on the website. Any request to adjust a lease goes to the owner for approval."
+    },
+    {
+      "id": "deposit",
+      "source": "https://www.sincerepropertymgmt.com/owner-faq",
+      "questions": [
+        "How much is the security deposit?",
+        "Who holds the deposit?"
+      ],
+      "keywords": [
+        "security deposit",
+        "deposit amount",
+        "trust account",
+        "who holds"
+      ],
+      "answer": "Normally one month's rent, adjustable to the owner's preference. Deposits are held in a trust account under Oklahoma Real Estate Commission rules."
+    },
+    {
+      "id": "switch",
+      "source": "https://www.sincerepropertymgmt.com/owner-faq",
+      "questions": [
+        "How soon can you start managing my property?",
+        "What does switching to Sincere look like?"
+      ],
+      "keywords": [
+        "switch",
+        "start",
+        "onboarding",
+        "how soon",
+        "transfer"
+      ],
+      "answer": "If you're with another manager, onboarding can start 30 days after notice is given. Sincere works with your current manager to transfer paperwork, leases, deposits and property information, and your first check arrives on the 15th of the first live month."
+    },
+    {
+      "id": "property-types",
+      "source": "https://www.sincerepropertymgmt.com/owner-faq",
+      "questions": [
+        "What types of properties do you manage?",
+        "Are you a franchise?"
+      ],
+      "keywords": [
+        "type of properties",
+        "what do you manage",
+        "commercial",
+        "multi-family",
+        "franchise",
+        "locally owned"
+      ],
+      "answer": "Single-family homes (most of the portfolio), multi-family units and commercial properties. Sincere is independently and locally owned; its owners live in the Oklahoma City area."
+    },
+    {
+      "id": "reports",
+      "source": "https://www.sincerepropertymgmt.com/owner-faq",
+      "questions": [
+        "What reports do I get?"
+      ],
+      "keywords": [
+        "reports",
+        "statement",
+        "profit and loss"
+      ],
+      "answer": "Reports are tailored during onboarding; at minimum you get a monthly profit and loss statement and an annual portfolio review."
+    },
+    {
+      "id": "hold",
+      "source": "https://www.sincerepropertymgmt.com/tenant-faq",
+      "questions": [
+        "Can you hold a place before I apply?",
+        "How old do I have to be to apply?"
+      ],
+      "keywords": [
+        "hold",
+        "reserve",
+        "how old",
+        "age",
+        "18"
+      ],
+      "answer": "No holds are offered before applying; everyone goes through the application. Applicants must be 18 or older."
+    },
+    {
+      "id": "move-in-cost",
+      "source": "https://www.sincerepropertymgmt.com/tenant-faq",
+      "questions": [
+        "What do I pay at move-in?",
+        "Is the deposit refundable?"
+      ],
+      "keywords": [
+        "move in",
+        "first month",
+        "last month",
+        "refundable",
+        "refund"
+      ],
+      "answer": "A security deposit and the first month's rent, prorated to your start date. After move-out the deposit, minus any damage from your tenancy, is mailed to your forwarding address."
+    },
+    {
+      "id": "cosigner",
+      "source": "https://www.sincerepropertymgmt.com/tenant-faq",
+      "questions": [
+        "Who needs a cosigner?",
+        "How do I apply?"
+      ],
+      "keywords": [
+        "cosigner",
+        "co-signer",
+        "apply",
+        "application"
+      ],
+      "answer": "Apply online for any available property. You need a cosigner if you have no previous rental history; see the Co-Signer Requirements document in Resources."
+    },
+    {
+      "id": "pay-rent",
+      "source": "https://www.sincerepropertymgmt.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay rent",
+        "payment",
+        "automatic",
+        "money order"
+      ],
+      "answer": "Automatic payments are encouraged; online payments and money orders delivered on or before the 1st are also accepted."
+    },
+    {
+      "id": "pets",
+      "source": "https://www.sincerepropertymgmt.com/tenant-faq",
+      "questions": [
+        "Is there a pet deposit?",
+        "I want to get a pet. What should I do?"
+      ],
+      "keywords": [
+        "pet",
+        "pets",
+        "dog",
+        "cat",
+        "pet deposit"
+      ],
+      "answer": "Tenants with pets pay a one-time pet deposit of $250. See the Pet Policy in the Resources section."
+    },
+    {
+      "id": "roommate",
+      "source": "https://www.sincerepropertymgmt.com/tenant-faq",
+      "questions": [
+        "My roommate wants to stay but I want to move out. What do I do?"
+      ],
+      "keywords": [
+        "roommate",
+        "amend",
+        "lease amendment"
+      ],
+      "answer": "A lease amendment costs $50. Call (405) 775-9944 or email info@sincerepropertymgmt.com to start it."
+    },
+    {
+      "id": "repairs",
+      "source": "https://www.sincerepropertymgmt.com/tenant-faq",
+      "questions": [
+        "Who pays for repairs?",
+        "Is there an emergency maintenance line?"
+      ],
+      "keywords": [
+        "repairs",
+        "who pays",
+        "maintenance",
+        "emergency"
+      ],
+      "answer": "Sincere covers regular and most maintenance; tenants pay for damage they cause. The emergency maintenance line is (405) 449-8813."
+    }
+  ],
+  "selfTests": [
+    [
+      "when do owners get paid",
+      "faq:owner-pay"
+    ],
+    [
+      "is there a pet deposit",
+      "faq:pets"
+    ],
+    [
+      "what is your address",
+      "location"
+    ],
+    [
+      "who pays for repairs",
+      "faq:repairs"
+    ],
+    [
+      "what is the capital of France",
+      "fallback"
+    ],
+    [
+      "are you licensed",
+      "faq:licensed"
+    ],
+    [
+      "when do owners get paid",
+      "faq:owner-pay"
+    ],
+    [
+      "how am i billed for maintenance",
+      "faq:maint-billing"
+    ],
+    [
+      "how long is your standard lease",
+      "faq:lease-term"
+    ],
+    [
+      "how much is the security deposit",
+      "faq:deposit"
+    ],
+    [
+      "how soon can you start managing my property",
+      "faq:switch"
+    ],
+    [
+      "what types of properties do you manage",
+      "faq:property-types"
+    ],
+    [
+      "what reports do i get",
+      "faq:reports"
+    ],
+    [
+      "can you hold a place before i apply",
+      "faq:hold"
+    ],
+    [
+      "what do i pay at move-in",
+      "faq:move-in-cost"
+    ],
+    [
+      "who needs a cosigner",
+      "faq:cosigner"
+    ],
+    [
+      "how do i pay rent",
+      "faq:pay-rent"
+    ],
+    [
+      "is there a pet deposit",
+      "faq:pets"
+    ],
+    [
+      "my roommate wants to stay but i want to move out. what do i do",
+      "faq:roommate"
+    ],
+    [
+      "who pays for repairs",
+      "faq:repairs"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ]
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Grove Realty (unofficial demo)",
+  "brandColor": "#2f6b3a",
+  "handoff": "email",
+  "contactEmail": "info@groverealtyid.com",
+  "phoneDisplay": "(208) 297-3183",
+  "phoneNumber": "+12082973183",
+  "address": "1655 W Fairview Ave, Suite 209, Boise, Idaho 83702",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Grove Realty website. Ask about property management fees, screening, pets or getting started, or leave an enquiry.",
+  "hours": [],
+  "quickReplies": [
+    "What fees do you charge?",
+    "What services do you offer?",
+    "What is your pet policy?",
+    "How do I get started?"
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [
+    {
+      "id": "full",
+      "name": "Full service property management",
+      "description": "Rental rate assessment, professional photos, marketing, screening, leases, deposits, inspections, rent collection and 24-hour maintenance coordination.",
+      "keywords": [
+        "full service",
+        "management fee",
+        "manage my property",
+        "property management"
+      ],
+      "price": "10% of monthly receipts, plus a $495 new property preparation fee",
+      "priceSource": "https://groverealtyid.com/owner-faq"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "services",
+      "source": "https://groverealtyid.com/owner-faq",
+      "questions": [
+        "What services do you offer?"
+      ],
+      "keywords": [
+        "services",
+        "what do you do",
+        "offer"
+      ],
+      "answer": "Full-service management: rental rate assessment, professional photos, marketing on top rental sites, screening and credit checks, leases, security deposits, detailed move-in inspections, rent collection and lease enforcement, 24-hour maintenance coordination with vetted vendors, and move-out inspections."
+    },
+    {
+      "id": "prep-fee",
+      "source": "https://groverealtyid.com/owner-faq",
+      "questions": [
+        "What is the new property preparation fee?"
+      ],
+      "keywords": [
+        "preparation fee",
+        "setup fee",
+        "495",
+        "new property"
+      ],
+      "answer": "$495, covering getting the property ready for market: inspection, market analysis and rent pricing, photos, advertising, keys, applications, screening, the lease and the move-in inspection."
+    },
+    {
+      "id": "mgmt-fee",
+      "source": "https://groverealtyid.com/owner-faq",
+      "questions": [
+        "What is your management fee?"
+      ],
+      "keywords": [
+        "management fee",
+        "monthly fee",
+        "10%",
+        "percent"
+      ],
+      "answer": "10% of monthly receipts, covering leasing and management duties such as maintenance, repairs, tenant issues, rent collection, inspections and owner reports."
+    },
+    {
+      "id": "new-lease",
+      "source": "https://groverealtyid.com/owner-faq",
+      "questions": [
+        "What is the new lease fee?"
+      ],
+      "keywords": [
+        "new lease fee",
+        "new tenant",
+        "re-lease",
+        "leasing fee"
+      ],
+      "answer": "35% of the first month's rent when a home Grove already manages is leased to a new tenant."
+    },
+    {
+      "id": "renewal",
+      "source": "https://groverealtyid.com/owner-faq",
+      "questions": [
+        "What does a lease renewal cost?"
+      ],
+      "keywords": [
+        "renewal",
+        "renew",
+        "renewing"
+      ],
+      "answer": "35% of the first month's rent, covering an inspection, rent review, drafting and sending the renewal lease."
+    },
+    {
+      "id": "screening",
+      "source": "https://groverealtyid.com/owner-faq",
+      "questions": [
+        "What is your tenant screening criteria?"
+      ],
+      "keywords": [
+        "screening",
+        "screen",
+        "criteria",
+        "approval"
+      ],
+      "answer": "The full minimum criteria are in the Grove Screening Criteria under the documents tab on the website."
+    },
+    {
+      "id": "rent-rate",
+      "source": "https://groverealtyid.com/owner-faq",
+      "questions": [
+        "How do you determine the rental rate?",
+        "How much rent can I get?"
+      ],
+      "keywords": [
+        "rental rate",
+        "how much rent",
+        "rent price",
+        "market analysis"
+      ],
+      "answer": "By a market analysis of location, condition, size, bedrooms and baths, amenities, appliances and comparable rents."
+    },
+    {
+      "id": "pets",
+      "source": "https://groverealtyid.com/owner-faq",
+      "questions": [
+        "What is your pet policy?"
+      ],
+      "keywords": [
+        "pet",
+        "pets",
+        "dog",
+        "cat"
+      ],
+      "answer": "Case by case, depending on the owner's wishes and whether the property suits pets. Tenants with pets pay a pet deposit and monthly pet rent and sign a pet addendum."
+    },
+    {
+      "id": "smoking",
+      "source": "https://groverealtyid.com/owner-faq",
+      "questions": [
+        "What is your smoking policy?"
+      ],
+      "keywords": [
+        "smoking",
+        "smoke",
+        "vape"
+      ],
+      "answer": "Smoking is not allowed on any property Grove manages, and it does not accept smoke-damaged properties."
+    },
+    {
+      "id": "start",
+      "source": "https://groverealtyid.com/owner-faq",
+      "questions": [
+        "How do I get started?"
+      ],
+      "keywords": [
+        "get started",
+        "consultation",
+        "start"
+      ],
+      "answer": "Email info@groverealtyid.com to set up a free consultation and see if Grove is the right fit."
+    }
+  ],
+  "selfTests": [
+    [
+      "what is your management fee",
+      "faq:mgmt-fee"
+    ],
+    [
+      "can tenants smoke",
+      "faq:smoking"
+    ],
+    [
+      "how do i get started",
+      "faq:start"
+    ],
+    [
+      "what is your address",
+      "location"
+    ],
+    [
+      "what is the capital of France",
+      "fallback"
+    ],
+    [
+      "what services do you offer",
+      "faq:services"
+    ],
+    [
+      "what is the new property preparation fee",
+      "faq:prep-fee"
+    ],
+    [
+      "what is your management fee",
+      "faq:mgmt-fee"
+    ],
+    [
+      "what is the new lease fee",
+      "faq:new-lease"
+    ],
+    [
+      "what does a lease renewal cost",
+      "faq:renewal"
+    ],
+    [
+      "what is your tenant screening criteria",
+      "faq:screening"
+    ],
+    [
+      "how do you determine the rental rate",
+      "faq:rent-rate"
+    ],
+    [
+      "what is your pet policy",
+      "faq:pets"
+    ],
+    [
+      "what is your smoking policy",
+      "faq:smoking"
+    ],
+    [
+      "how do i get started",
+      "faq:start"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ]
+  ]
+}

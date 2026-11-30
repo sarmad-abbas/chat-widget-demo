@@ -1,0 +1,339 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Realty Management Group (unofficial demo)",
+  "brandColor": "#0f5e4b",
+  "handoff": "email",
+  "contactEmail": "info@choosermg.com",
+  "phoneDisplay": "619.456.0000",
+  "phoneNumber": "+16194560000",
+  "address": "4025 Camino Del Rio South, Suite 300, San Diego, CA 92108",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Realty Management Group website. Ask about the flat fee, what's included, applying, rent payment or maintenance, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9:00am-5:00pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "Closed"
+    }
+  ],
+  "quickReplies": [
+    "How much do you charge?",
+    "Is there a leasing fee?",
+    "How do I apply?",
+    "How do I request maintenance?"
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [
+    {
+      "id": "full",
+      "name": "Full-service flat-fee management",
+      "description": "Rental pricing, advertising, showings, screening, leasing, rent collection, maintenance coordination, inspections, notices and owner accounting.",
+      "keywords": [
+        "flat fee",
+        "management fee",
+        "how much do you charge",
+        "full service",
+        "manage my property"
+      ],
+      "price": "$199/month for rent of $5,000 or less; 5% of monthly rent above $5,000. Small multifamily buildings pay a per-unit rate ($179/unit/month)",
+      "priceSource": "https://www.choosermg.com/owner-faq"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "no-fees",
+      "source": "https://www.choosermg.com/owner-faq",
+      "questions": [
+        "Is there a leasing or tenant placement fee?",
+        "What fees do you not charge?"
+      ],
+      "keywords": [
+        "placement fee",
+        "leasing fee",
+        "renewal fee",
+        "setup fee",
+        "hidden fees",
+        "tenant placement"
+      ],
+      "answer": "There is no tenant-placement fee, lease-renewal fee, setup fee or inspection fee, and no markup on maintenance."
+    },
+    {
+      "id": "markup",
+      "source": "https://www.choosermg.com/owner-faq",
+      "questions": [
+        "Do you mark up maintenance?"
+      ],
+      "keywords": [
+        "markup",
+        "mark up",
+        "maintenance cost",
+        "vendor invoice"
+      ],
+      "answer": "No. Owners pay the vendor's invoice at cost."
+    },
+    {
+      "id": "approval-limit",
+      "source": "https://www.choosermg.com/owner-faq",
+      "questions": [
+        "What is your maintenance approval limit?"
+      ],
+      "keywords": [
+        "approval limit",
+        "without asking",
+        "spend",
+        "500"
+      ],
+      "answer": "The approval limit is $500. Habitability repairs required by California law are completed regardless."
+    },
+    {
+      "id": "property-types",
+      "source": "https://www.choosermg.com/owner-faq",
+      "questions": [
+        "What properties do you manage?",
+        "Do you manage vacation rentals?"
+      ],
+      "keywords": [
+        "what do you manage",
+        "type of properties",
+        "apartment",
+        "short term",
+        "vacation",
+        "airbnb owner"
+      ],
+      "answer": "Long-term, unfurnished single-family homes, condos, townhomes and apartment buildings of up to 16 units across San Diego County, more than 400 units in all, since 2005. Short-term and vacation rentals are not managed."
+    },
+    {
+      "id": "rental-analysis",
+      "source": "https://www.choosermg.com/owner-faq",
+      "questions": [
+        "How much rent can I get?",
+        "How long does it take to rent?"
+      ],
+      "keywords": [
+        "rental analysis",
+        "how much rent",
+        "how long to rent",
+        "asking rent"
+      ],
+      "answer": "Each owner gets a free written rental analysis with a recommended asking rent before listing. Leasing time depends on price, location, condition and season."
+    },
+    {
+      "id": "deposit-law",
+      "source": "https://www.choosermg.com/owner-faq",
+      "questions": [
+        "How are security deposits handled?"
+      ],
+      "keywords": [
+        "security deposit",
+        "deposit",
+        "21 days"
+      ],
+      "answer": "California generally limits deposits to one month's rent. Within 21 days after move-out the deposit is returned or an itemized statement of deductions is given; RMG completes move-out inspections and deposit accounting within that deadline."
+    },
+    {
+      "id": "switch",
+      "source": "https://www.choosermg.com/owner-faq",
+      "questions": [
+        "Can I change property managers during a lease?"
+      ],
+      "keywords": [
+        "switch",
+        "change property manager",
+        "take over",
+        "mid-lease"
+      ],
+      "answer": "Yes. The lease stays in effect when management changes. RMG handles tenant notification, deposit transfer and records transfer when it takes over an occupied property."
+    },
+    {
+      "id": "apply",
+      "source": "https://www.choosermg.com/tenant-faq",
+      "questions": [
+        "How do I apply for a rental?",
+        "Is there an application fee?"
+      ],
+      "keywords": [
+        "apply",
+        "application",
+        "application fee"
+      ],
+      "answer": "Apply online with an application for each adult, plus ID and proof of income. A small non-refundable fee covers background, processing and credit screening."
+    },
+    {
+      "id": "requirements",
+      "source": "https://www.choosermg.com/tenant-faq",
+      "questions": [
+        "What are your rental requirements?",
+        "How long does approval take?"
+      ],
+      "keywords": [
+        "requirements",
+        "qualify",
+        "income",
+        "credit",
+        "approval"
+      ],
+      "answer": "Typically good credit, stable income of at least 2.5 to 3 times the rent, and a positive rental history. Approval usually takes one to three business days after a complete application."
+    },
+    {
+      "id": "pay-rent",
+      "source": "https://www.choosermg.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?",
+        "Do you accept cash?"
+      ],
+      "keywords": [
+        "pay rent",
+        "payment",
+        "cash",
+        "portal",
+        "due"
+      ],
+      "answer": "Rent is due on the 1st unless your lease says otherwise. Pay online through the tenant portal by bank transfer or card; cash is not accepted. A late fee applies after the grace period in your lease."
+    },
+    {
+      "id": "insurance",
+      "source": "https://www.choosermg.com/tenant-faq",
+      "questions": [
+        "Do I need renters insurance?"
+      ],
+      "keywords": [
+        "renters insurance",
+        "insurance"
+      ],
+      "answer": "Yes. Renters insurance is required for all tenants."
+    },
+    {
+      "id": "pets",
+      "source": "https://www.choosermg.com/tenant-faq",
+      "questions": [
+        "Do you allow pets?"
+      ],
+      "keywords": [
+        "pet",
+        "pets",
+        "dog",
+        "cat"
+      ],
+      "answer": "It depends on the property. Some homes are pet-friendly and others are not; a pet deposit may apply."
+    },
+    {
+      "id": "sublet",
+      "source": "https://www.choosermg.com/tenant-faq",
+      "questions": [
+        "Can I sublet or use Airbnb?"
+      ],
+      "keywords": [
+        "sublet",
+        "airbnb",
+        "short-term rental"
+      ],
+      "answer": "No. Subletting and short-term rentals are not permitted."
+    },
+    {
+      "id": "maintenance",
+      "source": "https://www.choosermg.com/tenant-faq",
+      "questions": [
+        "How do I request maintenance?",
+        "What counts as an emergency?"
+      ],
+      "keywords": [
+        "maintenance",
+        "repair",
+        "emergency",
+        "broken",
+        "leak"
+      ],
+      "answer": "Submit a request through your tenant portal, with photos if possible. Emergencies such as flooding, no heat or gas leaks are handled right away; there is an emergency maintenance line."
+    }
+  ],
+  "selfTests": [
+    [
+      "how much do you charge",
+      "service-price:full"
+    ],
+    [
+      "is there a leasing fee",
+      "faq:no-fees"
+    ],
+    [
+      "do you take cash for rent",
+      "faq:pay-rent"
+    ],
+    [
+      "what is your address",
+      "location"
+    ],
+    [
+      "what is the capital of France",
+      "fallback"
+    ],
+    [
+      "is there a leasing or tenant placement fee",
+      "faq:no-fees"
+    ],
+    [
+      "do you mark up maintenance",
+      "faq:markup"
+    ],
+    [
+      "what is your maintenance approval limit",
+      "faq:approval-limit"
+    ],
+    [
+      "what properties do you manage",
+      "faq:property-types"
+    ],
+    [
+      "how much rent can i get",
+      "faq:rental-analysis"
+    ],
+    [
+      "how are security deposits handled",
+      "faq:deposit-law"
+    ],
+    [
+      "can i change property managers during a lease",
+      "faq:switch"
+    ],
+    [
+      "how do i apply for a rental",
+      "faq:apply"
+    ],
+    [
+      "what are your rental requirements",
+      "faq:requirements"
+    ],
+    [
+      "how do i pay rent",
+      "faq:pay-rent"
+    ],
+    [
+      "do i need renters insurance",
+      "faq:insurance"
+    ],
+    [
+      "do you allow pets",
+      "faq:pets"
+    ],
+    [
+      "can i sublet or use airbnb",
+      "faq:sublet"
+    ],
+    [
+      "how do i request maintenance",
+      "faq:maintenance"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ]
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Lakeside Property Rentals (unofficial demo)",
+  "brandColor": "#1f5f7a",
+  "handoff": "email",
+  "contactEmail": "info@lakesidepropertyrentals.com",
+  "phoneDisplay": "865.408.3100",
+  "phoneNumber": "+18654083100",
+  "address": "224 Village Square Dr., Loudon, TN 37774 (Village Square II Shopping Center, Tellico Village)",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Lakeside Property Rentals website. Ask about rent, deposits, applying, pets, maintenance or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9am-5pm"
+    }
+  ],
+  "quickReplies": [
+    "How do I pay rent?",
+    "How do I apply?",
+    "When do owners get paid?",
+    "Are pets allowed?"
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [
+    {
+      "id": "ltr",
+      "name": "Long-term rental management",
+      "description": "Residential homes, townhomes and condos, furnished or unfurnished, for leases longer than 3 months.",
+      "keywords": [
+        "long term",
+        "long-term",
+        "lease"
+      ]
+    },
+    {
+      "id": "str",
+      "name": "Short-term and vacation rentals",
+      "description": "Vacation stays of a few days and furnished homes for a few months.",
+      "keywords": [
+        "short term",
+        "short-term",
+        "vacation",
+        "furnished"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "id": "licensed",
+      "source": "https://www.lakesidepropertyrentals.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed",
+        "license",
+        "trec"
+      ],
+      "answer": "Yes. As required by the Tennessee Real Estate Commission, both Lakeside Property Rentals LLC and its property managers are licensed."
+    },
+    {
+      "id": "after-hours",
+      "source": "https://www.lakesidepropertyrentals.com/owner-faq",
+      "questions": [
+        "Can I reach you after hours?",
+        "Is there an emergency number?"
+      ],
+      "keywords": [
+        "after hours",
+        "emergency",
+        "evening",
+        "weekend"
+      ],
+      "answer": "The office is staffed Monday to Friday, 9am to 5pm, and after-hours appointments can be scheduled. Owners and tenants can reach a staff member for emergencies on the after-hours emergency number: call 865.408.3100 and the voicemail gives the emergency number."
+    },
+    {
+      "id": "rent-due",
+      "source": "https://www.lakesidepropertyrentals.com/owner-faq",
+      "questions": [
+        "When is rent due?",
+        "What happens if rent is late?"
+      ],
+      "keywords": [
+        "rent due",
+        "late",
+        "late fee",
+        "fifth"
+      ],
+      "answer": "Rent is due on the 1st and is late if not received by end of business on the 5th. A late fee and a late-rent notice follow, and if rent stays unpaid, legal eviction proceedings start as soon as Tennessee law allows."
+    },
+    {
+      "id": "owner-pay",
+      "source": "https://www.lakesidepropertyrentals.com/owner-faq",
+      "questions": [
+        "How and when do I get my checks?",
+        "When do owners get paid?"
+      ],
+      "keywords": [
+        "owner checks",
+        "get paid",
+        "my checks",
+        "direct deposit",
+        "owners get paid"
+      ],
+      "answer": "Owners get a mailed check or an ACH direct deposit by the 15th of each month."
+    },
+    {
+      "id": "lease-length",
+      "source": "https://www.lakesidepropertyrentals.com/owner-faq",
+      "questions": [
+        "How long of a lease do tenants sign?"
+      ],
+      "keywords": [
+        "lease length",
+        "how long",
+        "lease term",
+        "months"
+      ],
+      "answer": "Leases are signed when a tenant will live in a home for longer than 3 months. The owner decides the shortest rental period allowed."
+    },
+    {
+      "id": "deposit",
+      "source": "https://www.lakesidepropertyrentals.com/tenant-faq",
+      "questions": [
+        "How much is the security deposit?",
+        "Is the security deposit refundable?"
+      ],
+      "keywords": [
+        "security deposit",
+        "deposit",
+        "refund",
+        "refundable"
+      ],
+      "answer": "Long-term tenants usually pay one month's rent as a security deposit, plus deposits for departure cleaning and pets. It can be refunded when all lease conditions are met and the home is left in move-in condition; a move-out guide is sent when you give notice."
+    },
+    {
+      "id": "move-in-cost",
+      "source": "https://www.lakesidepropertyrentals.com/tenant-faq",
+      "questions": [
+        "What do I pay when I sign the lease?",
+        "Do I pay last month's rent with my deposit?"
+      ],
+      "keywords": [
+        "first month",
+        "last month",
+        "sign the lease",
+        "move in cost",
+        "cleaning fee"
+      ],
+      "answer": "At lease signing you pay the first month's rent, the security deposit, any pet deposits and a non-refundable cleaning fee."
+    },
+    {
+      "id": "hold",
+      "source": "https://www.lakesidepropertyrentals.com/tenant-faq",
+      "questions": [
+        "Can you hold a place before I apply?",
+        "Can I reserve a home?"
+      ],
+      "keywords": [
+        "hold",
+        "reserve",
+        "holding deposit"
+      ],
+      "answer": "A home can only be reserved with a completed application plus a separate check or money order for a holding deposit equal to one month's rent. It is held during the application process only, then a move-in date must be set."
+    },
+    {
+      "id": "apply",
+      "source": "https://www.lakesidepropertyrentals.com/tenant-faq",
+      "questions": [
+        "How do I apply?",
+        "What do you check when I apply?"
+      ],
+      "keywords": [
+        "apply",
+        "application",
+        "approve",
+        "approval",
+        "credit",
+        "background"
+      ],
+      "answer": "Start by contacting the office to discuss options and view homes. Applicants are approved using credit, background and rent-history checks; special circumstances can be discussed when you apply."
+    },
+    {
+      "id": "pay-rent",
+      "source": "https://www.lakesidepropertyrentals.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay rent",
+        "payment",
+        "tenant portal",
+        "pay online"
+      ],
+      "answer": "Pay online through the Tenant Portal (Make Payment), mail it to Lakeside Property Rentals, 100 Chota Center, Loudon, TN 37774, or bring it to the office during business hours, Monday to Friday 9am to 5pm."
+    },
+    {
+      "id": "pets",
+      "source": "https://www.lakesidepropertyrentals.com/tenant-faq",
+      "questions": [
+        "Are pets allowed?",
+        "Can I say no to pets?"
+      ],
+      "keywords": [
+        "pet",
+        "pets",
+        "dog",
+        "cat",
+        "service animal"
+      ],
+      "answer": "Each home has its own pet policy set by the owner, shown on the Homes for Rent listing. Owners may disallow pets and smoking, but service animals must be allowed."
+    },
+    {
+      "id": "maintenance",
+      "source": "https://www.lakesidepropertyrentals.com/tenant-faq",
+      "questions": [
+        "How do I submit a maintenance request?"
+      ],
+      "keywords": [
+        "maintenance",
+        "repair",
+        "broken",
+        "leak",
+        "work order"
+      ],
+      "answer": "Submit non-emergency requests through your Tenant Portal. For an emergency, call 865.408.3100; after hours, the voicemail gives an emergency number."
+    },
+    {
+      "id": "move-out",
+      "source": "https://www.lakesidepropertyrentals.com/tenant-faq",
+      "questions": [
+        "I want to move out. What do I do?",
+        "How much notice do I give?"
+      ],
+      "keywords": [
+        "move out",
+        "moving out",
+        "notice",
+        "vacate"
+      ],
+      "answer": "Give a written Notice-To-Vacate 30 days before the end of your original lease; the form is in your Tenant Portal. A move-out packet follows."
+    },
+    {
+      "id": "reports",
+      "source": "https://www.lakesidepropertyrentals.com/owner-faq",
+      "questions": [
+        "What reports do owners get?"
+      ],
+      "keywords": [
+        "reports",
+        "statement",
+        "statements",
+        "owner portal"
+      ],
+      "answer": "Owners get an owner portal with detailed monthly statements and other documents, available any time, day or night."
+    },
+    {
+      "id": "property-types",
+      "source": "https://www.lakesidepropertyrentals.com/owner-faq",
+      "questions": [
+        "What type of properties do you manage?",
+        "Do you sell real estate too?"
+      ],
+      "keywords": [
+        "type of properties",
+        "what do you manage",
+        "condos",
+        "townhomes",
+        "sell real estate",
+        "sales"
+      ],
+      "answer": "Residential homes, townhomes and condos, furnished and unfurnished, short-term and long-term. The sister company Lakeside Real Estate Group handles real estate sales in East Tennessee."
+    }
+  ],
+  "selfTests": [
+    [
+      "how do i pay my rent",
+      "faq:pay-rent"
+    ],
+    [
+      "when do owners get paid",
+      "faq:owner-pay"
+    ],
+    [
+      "what is your address",
+      "location"
+    ],
+    [
+      "can i have a dog",
+      "faq:pets"
+    ],
+    [
+      "what is the capital of France",
+      "fallback"
+    ],
+    [
+      "are you licensed",
+      "faq:licensed"
+    ],
+    [
+      "can i reach you after hours",
+      "faq:after-hours"
+    ],
+    [
+      "when is rent due",
+      "faq:rent-due"
+    ],
+    [
+      "how and when do i get my checks",
+      "faq:owner-pay"
+    ],
+    [
+      "how long of a lease do tenants sign",
+      "faq:lease-length"
+    ],
+    [
+      "how much is the security deposit",
+      "faq:deposit"
+    ],
+    [
+      "what do i pay when i sign the lease",
+      "faq:move-in-cost"
+    ],
+    [
+      "can you hold a place before i apply",
+      "faq:hold"
+    ],
+    [
+      "how do i apply",
+      "faq:apply"
+    ],
+    [
+      "how do i pay rent",
+      "faq:pay-rent"
+    ],
+    [
+      "are pets allowed",
+      "faq:pets"
+    ],
+    [
+      "how do i submit a maintenance request",
+      "faq:maintenance"
+    ],
+    [
+      "i want to move out. what do i do",
+      "faq:move-out"
+    ],
+    [
+      "what reports do owners get",
+      "faq:reports"
+    ],
+    [
+      "what type of properties do you manage",
+      "faq:property-types"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ]
+  ]
+}

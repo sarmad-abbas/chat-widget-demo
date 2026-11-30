@@ -1,0 +1,344 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Outstanding Property Management (unofficial demo)",
+  "brandColor": "#155e75",
+  "handoff": "email",
+  "contactEmail": "info@outstanding-property-management.com",
+  "phoneDisplay": "+1 612 644 5591",
+  "phoneNumber": "+16126445591",
+  "address": "4334 Nicollet Ave, Minneapolis, MN 55409",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Outstanding Property Management website. Ask about fees, screening, deposits, rent payment or maintenance, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9:00 AM-5:00 PM"
+    }
+  ],
+  "quickReplies": [
+    "What are your management fees?",
+    "How do I pay rent?",
+    "When do I get my deposit back?",
+    "Can I break my lease?"
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [
+    {
+      "id": "full",
+      "name": "Full property management",
+      "description": "Tenant screening, lease preparation, rent collection, maintenance and regular inspections.",
+      "keywords": [
+        "full service",
+        "management",
+        "manage my property"
+      ],
+      "price": "Typically 8% to 12% of monthly rent collected, depending on property size and type; custom quote on request",
+      "priceSource": "https://outstanding-property-management.com/property-management-faq/"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "find-tenants",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "Can you help me find tenants?"
+      ],
+      "keywords": [
+        "find tenants",
+        "marketing",
+        "advertise",
+        "vacancy"
+      ],
+      "answer": "Yes. The property is advertised, applicants are screened and the right tenants placed."
+    },
+    {
+      "id": "screening",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "How do you screen tenants?"
+      ],
+      "keywords": [
+        "screen",
+        "screening",
+        "background",
+        "credit"
+      ],
+      "answer": "Background checks, credit checks, income verification and references from previous landlords."
+    },
+    {
+      "id": "maintenance-owner",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "How do you handle property maintenance?"
+      ],
+      "keywords": [
+        "maintenance",
+        "contractors",
+        "vendors"
+      ],
+      "answer": "All routine and emergency requests are handled through a network of trusted contractors and vendors."
+    },
+    {
+      "id": "owner-portal",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "How do I track income and expenses?"
+      ],
+      "keywords": [
+        "track",
+        "income",
+        "expenses",
+        "reports",
+        "owner portal",
+        "statement"
+      ],
+      "answer": "Owners have an online portal with monthly financial reports, including income and expense statements."
+    },
+    {
+      "id": "deposit",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "How are security deposits handled?",
+        "How much is the security deposit?"
+      ],
+      "keywords": [
+        "security deposit",
+        "deposit"
+      ],
+      "answer": "Following Minnesota law, usually one month's rent, held in a separate account and returned after a move-out inspection minus any damage deductions."
+    },
+    {
+      "id": "rent-increase",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "Can I increase rent?"
+      ],
+      "keywords": [
+        "increase rent",
+        "raise rent",
+        "rent increase"
+      ],
+      "answer": "Yes, within Minnesota rental law. At least 60 days' written notice to tenants is recommended."
+    },
+    {
+      "id": "non-payment",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "What happens if my tenant doesn't pay rent?"
+      ],
+      "keywords": [
+        "not pay",
+        "doesn't pay",
+        "late",
+        "eviction"
+      ],
+      "answer": "A late payment notice and late fees follow, with legal action if necessary."
+    },
+    {
+      "id": "terminate",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "Can I cancel my management agreement?"
+      ],
+      "keywords": [
+        "terminate",
+        "cancel",
+        "contract",
+        "agreement"
+      ],
+      "answer": "Yes, with the notice stated in the contract, typically 30 days."
+    },
+    {
+      "id": "apply",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "How do I apply for a rental?"
+      ],
+      "keywords": [
+        "apply",
+        "application"
+      ],
+      "answer": "Complete the online tenant application with personal information, references and consent to a background and credit check."
+    },
+    {
+      "id": "pets",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "Can I have pets?"
+      ],
+      "keywords": [
+        "pet",
+        "pets",
+        "dog",
+        "cat"
+      ],
+      "answer": "Pet policies vary by property; check the listing or ask the office."
+    },
+    {
+      "id": "pay-rent",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay rent",
+        "payment",
+        "portal",
+        "check"
+      ],
+      "answer": "Online through the secure portal by debit or credit card or ACH transfer, or by mailed check or in person."
+    },
+    {
+      "id": "maintenance-tenant",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "How do I request maintenance?",
+        "How do I report an emergency?"
+      ],
+      "keywords": [
+        "request maintenance",
+        "repair",
+        "emergency",
+        "leak",
+        "power outage"
+      ],
+      "answer": "Submit a request in your tenant portal or contact the office. For emergencies such as leaks or power outages, call the 24/7 emergency maintenance hotline listed in your tenant handbook."
+    },
+    {
+      "id": "break-lease",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "Can I break my lease early?"
+      ],
+      "keywords": [
+        "break my lease",
+        "break the lease",
+        "early",
+        "leave early"
+      ],
+      "answer": "Breaking a lease early may mean penalties such as losing the deposit or paying the remaining rent, but options can be discussed."
+    },
+    {
+      "id": "deposit-back",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "When do I get my deposit back?",
+        "What do I do when moving out?"
+      ],
+      "keywords": [
+        "deposit back",
+        "move out",
+        "moving out",
+        "notice",
+        "21 days"
+      ],
+      "answer": "Give at least 30 days' notice and follow the move-out checklist in your tenant handbook. Deposits are returned within 21 days after move-out, with an itemized list of any deductions."
+    },
+    {
+      "id": "areas",
+      "source": "https://outstanding-property-management.com/property-management-faq/",
+      "questions": [
+        "What areas do you serve?"
+      ],
+      "keywords": [
+        "areas",
+        "st. paul",
+        "st paul",
+        "serve",
+        "minnesota"
+      ],
+      "answer": "Properties across Minnesota, including Minneapolis, St. Paul and surrounding areas."
+    }
+  ],
+  "selfTests": [
+    [
+      "how do i pay rent",
+      "faq:pay-rent"
+    ],
+    [
+      "can i break my lease",
+      "faq:break-lease"
+    ],
+    [
+      "what are your management fees",
+      "service-price:full"
+    ],
+    [
+      "what is your address",
+      "location"
+    ],
+    [
+      "what is the capital of France",
+      "fallback"
+    ],
+    [
+      "can you help me find tenants",
+      "faq:find-tenants"
+    ],
+    [
+      "how do you screen tenants",
+      "faq:screening"
+    ],
+    [
+      "how do you handle property maintenance",
+      "faq:maintenance-owner"
+    ],
+    [
+      "how do i track income and expenses",
+      "faq:owner-portal"
+    ],
+    [
+      "how are security deposits handled",
+      "faq:deposit"
+    ],
+    [
+      "can i increase rent",
+      "faq:rent-increase"
+    ],
+    [
+      "what happens if my tenant doesn't pay rent",
+      "faq:non-payment"
+    ],
+    [
+      "can i cancel my management agreement",
+      "faq:terminate"
+    ],
+    [
+      "how do i apply for a rental",
+      "faq:apply"
+    ],
+    [
+      "can i have pets",
+      "faq:pets"
+    ],
+    [
+      "how do i pay rent",
+      "faq:pay-rent"
+    ],
+    [
+      "how do i request maintenance",
+      "faq:maintenance-tenant"
+    ],
+    [
+      "can i break my lease early",
+      "faq:break-lease"
+    ],
+    [
+      "when do i get my deposit back",
+      "faq:deposit-back"
+    ],
+    [
+      "what areas do you serve",
+      "faq:areas"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ]
+  ]
+}

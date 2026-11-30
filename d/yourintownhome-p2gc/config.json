@@ -1,0 +1,355 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Your Intown Home (unofficial demo)",
+  "brandColor": "#b45309",
+  "handoff": "email",
+  "contactEmail": "leasing@yourintownhome.com",
+  "phoneDisplay": "(404) 991-0798",
+  "phoneNumber": "+14049910798",
+  "address": "181 10th Street NE, Atlanta, GA 30309",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Your Intown Home website. Ask about management, owner payments, applying, pets, rent or maintenance, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9am-5pm"
+    }
+  ],
+  "quickReplies": [
+    "What do you charge?",
+    "When do owners get paid?",
+    "How do I apply?",
+    "Are pets allowed?"
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [
+    {
+      "id": "full",
+      "name": "Full service property management",
+      "description": "Leasing and management of single-family homes, condos/lofts and small multi-family buildings in Atlanta's intown neighborhoods.",
+      "keywords": [
+        "full service",
+        "property management",
+        "manage my property"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "id": "fees",
+      "source": "https://www.yourintownhome.com/pricing",
+      "questions": [
+        "What do you charge?",
+        "How much rent can I get?"
+      ],
+      "keywords": [
+        "fee",
+        "fees",
+        "charge",
+        "cost",
+        "rental analysis",
+        "how much rent"
+      ],
+      "answer": "Fees are simple, with no hidden charges, and are given as part of a free custom rental analysis based on local knowledge rather than automated estimates. Get in touch for a quote."
+    },
+    {
+      "id": "licensed",
+      "source": "https://www.yourintownhome.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed",
+        "license",
+        "narpm"
+      ],
+      "answer": "Yes. Georgia requires a real estate license for property management; the owner holds an Associate Broker license and is a NARPM member."
+    },
+    {
+      "id": "property-types",
+      "source": "https://www.yourintownhome.com/owner-faq",
+      "questions": [
+        "What type of properties do you manage?"
+      ],
+      "keywords": [
+        "type of properties",
+        "what do you manage",
+        "condo",
+        "loft",
+        "multi-family",
+        "100"
+      ],
+      "answer": "About 100 properties, mostly single-family homes and condo/loft units, plus a few small multi-family buildings, all in Atlanta's intown neighborhoods."
+    },
+    {
+      "id": "start",
+      "source": "https://www.yourintownhome.com/owner-faq",
+      "questions": [
+        "How soon can you start managing my property?"
+      ],
+      "keywords": [
+        "start",
+        "how soon",
+        "agreement"
+      ],
+      "answer": "Georgia law requires a signed management agreement first. Documents are signed electronically and can be done the same day, then management starts right away."
+    },
+    {
+      "id": "after-hours",
+      "source": "https://www.yourintownhome.com/owner-faq",
+      "questions": [
+        "Can I reach you after hours?"
+      ],
+      "keywords": [
+        "after hours",
+        "emergency",
+        "24 hours"
+      ],
+      "answer": "Office hours are Monday to Friday, 9am to 5pm, and the phone is answered 24 hours a day, 365 days a year for emergencies: call (404) 991-0798 and follow the prompts for maintenance."
+    },
+    {
+      "id": "screening",
+      "source": "https://www.yourintownhome.com/owner-faq",
+      "questions": [
+        "How do you screen tenants?"
+      ],
+      "keywords": [
+        "screen",
+        "screening",
+        "credit",
+        "criminal",
+        "default"
+      ],
+      "answer": "On credit, income, prior residential history and criminal history, with an essentially zero lease default rate."
+    },
+    {
+      "id": "owner-pay",
+      "source": "https://www.yourintownhome.com/owner-faq",
+      "questions": [
+        "When do owners get paid?",
+        "How is rent collected?"
+      ],
+      "keywords": [
+        "get paid",
+        "my checks",
+        "direct deposit",
+        "disbursement",
+        "rent collection",
+        "owners get paid"
+      ],
+      "answer": "Tenants pay online. Owners get a direct deposit on or before the 15th of each month, with a PDF statement by email."
+    },
+    {
+      "id": "reports",
+      "source": "https://www.yourintownhome.com/owner-faq",
+      "questions": [
+        "What reports do I get?",
+        "Who holds the security deposit?"
+      ],
+      "keywords": [
+        "reports",
+        "statements",
+        "1099",
+        "trust",
+        "who holds"
+      ],
+      "answer": "Monthly statements in your online owner portal, plus an IRS 1099 and annual income and expense reports. Tenant deposits are held in a separate trust account meeting Georgia Real Estate Commission rules."
+    },
+    {
+      "id": "lease-length",
+      "source": "https://www.yourintownhome.com/owner-faq",
+      "questions": [
+        "How long are your leases?"
+      ],
+      "keywords": [
+        "lease length",
+        "how long",
+        "12 month",
+        "lease term"
+      ],
+      "answer": "Usually 12 months; the average tenancy is over three years."
+    },
+    {
+      "id": "hold",
+      "source": "https://www.yourintownhome.com/tenant-faq",
+      "questions": [
+        "Can you hold a place before I apply?",
+        "Do I pay last month's rent with my deposit?"
+      ],
+      "keywords": [
+        "hold",
+        "reserve",
+        "reservation",
+        "first month",
+        "last month"
+      ],
+      "answer": "Applications are processed once everyone over 18 has applied. When approved, you pay a non-refundable Rent Reservation fee equal to one month's rent, which becomes your first month's rent; the security deposit is collected at move-in."
+    },
+    {
+      "id": "apply",
+      "source": "https://www.yourintownhome.com/tenant-faq",
+      "questions": [
+        "How do I apply?",
+        "Who needs a cosigner?"
+      ],
+      "keywords": [
+        "apply",
+        "application",
+        "cosigner",
+        "co-signer"
+      ],
+      "answer": "Find the listing in the Properties section and click Apply Now. If an application can't be approved on the usual criteria, a conditional approval may be possible with the owner's OK, usually with an extra deposit."
+    },
+    {
+      "id": "pay-rent",
+      "source": "https://www.yourintownhome.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay rent",
+        "payment",
+        "portal",
+        "credit card"
+      ],
+      "answer": "Through your online resident portal, from a bank account (free) or by credit card (the card processor charges a fee)."
+    },
+    {
+      "id": "pets",
+      "source": "https://www.yourintownhome.com/tenant-faq",
+      "questions": [
+        "Are pets allowed?",
+        "I want to get a pet. What do I do?"
+      ],
+      "keywords": [
+        "pet",
+        "pets",
+        "dog",
+        "cat"
+      ],
+      "answer": "Many homes are pet friendly with restrictions; none accept aggressive breeds and some don't accept cats. Applicants with pets enroll them at PetScreening.com with vaccination records."
+    },
+    {
+      "id": "deposit-back",
+      "source": "https://www.yourintownhome.com/tenant-faq",
+      "questions": [
+        "Is the deposit refundable?",
+        "I want to move out. What do I do?"
+      ],
+      "keywords": [
+        "deposit",
+        "refund",
+        "move out",
+        "moving out",
+        "notice"
+      ],
+      "answer": "Yes. Deposits are held in a trust account and returned within a month of move-out, less any damage or unpaid charges. Notice-to-vacate requirements are in your lease."
+    },
+    {
+      "id": "repairs",
+      "source": "https://www.yourintownhome.com/tenant-faq",
+      "questions": [
+        "Who pays for repairs?",
+        "How do I request maintenance?"
+      ],
+      "keywords": [
+        "repairs",
+        "maintenance",
+        "who pays",
+        "request"
+      ],
+      "answer": "Submit requests online; the Maintenance Coordinator troubleshoots first, then assigns a vetted vendor. The owner covers structural parts and systems; tenants handle routine items like filters and light bulbs."
+    }
+  ],
+  "selfTests": [
+    [
+      "when do owners get paid",
+      "faq:owner-pay"
+    ],
+    [
+      "can i have a cat",
+      "faq:pets"
+    ],
+    [
+      "what is your address",
+      "location"
+    ],
+    [
+      "how do i pay rent",
+      "faq:pay-rent"
+    ],
+    [
+      "what is the capital of France",
+      "fallback"
+    ],
+    [
+      "what do you charge",
+      "faq:fees"
+    ],
+    [
+      "are you licensed",
+      "faq:licensed"
+    ],
+    [
+      "what type of properties do you manage",
+      "faq:property-types"
+    ],
+    [
+      "how soon can you start managing my property",
+      "faq:start"
+    ],
+    [
+      "can i reach you after hours",
+      "faq:after-hours"
+    ],
+    [
+      "how do you screen tenants",
+      "faq:screening"
+    ],
+    [
+      "when do owners get paid",
+      "faq:owner-pay"
+    ],
+    [
+      "what reports do i get",
+      "faq:reports"
+    ],
+    [
+      "how long are your leases",
+      "faq:lease-length"
+    ],
+    [
+      "can you hold a place before i apply",
+      "faq:hold"
+    ],
+    [
+      "how do i apply",
+      "faq:apply"
+    ],
+    [
+      "how do i pay rent",
+      "faq:pay-rent"
+    ],
+    [
+      "are pets allowed",
+      "faq:pets"
+    ],
+    [
+      "is the deposit refundable",
+      "faq:deposit-back"
+    ],
+    [
+      "who pays for repairs",
+      "faq:repairs"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ]
+  ]
+}

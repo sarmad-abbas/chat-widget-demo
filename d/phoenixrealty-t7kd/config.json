@@ -1,0 +1,360 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Phoenix Realty and Property Management (unofficial demo)",
+  "brandColor": "#9a3412",
+  "handoff": "email",
+  "contactEmail": "info@phoenixrealtyinc.com",
+  "phoneDisplay": "303.666.4300",
+  "phoneNumber": "+13036664300",
+  "address": "75 Waneka Parkway, Lafayette, CO 80026",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Phoenix Realty and Property Management website. Ask about fees, deposits, applying, pets or owner payments, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9am-5pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "by appointment only"
+    }
+  ],
+  "quickReplies": [
+    "What does management cost?",
+    "How do I pay rent?",
+    "When do owners get paid?",
+    "Do I have to accept Section 8?"
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [
+    {
+      "id": "full",
+      "name": "Full property management",
+      "description": "Market analysis, tenant screening, rent collection, move-in and move-out inspections, maintenance and owner portal reporting.",
+      "keywords": [
+        "full management",
+        "management fee",
+        "manage my property",
+        "monthly management"
+      ],
+      "price": "10% of the monthly rental rate, plus a one-time $300 setup fee for new properties",
+      "priceSource": "https://www.phoenixrealtyinc.com/pricing"
+    },
+    {
+      "id": "locator",
+      "name": "Leasing / tenant locator",
+      "description": "Marketing the property and screening tenants.",
+      "keywords": [
+        "tenant locator",
+        "leasing fee",
+        "find a tenant",
+        "leasing only"
+      ],
+      "price": "50% of one month's rent",
+      "priceSource": "https://www.phoenixrealtyinc.com/pricing"
+    }
+  ],
+  "priceNote": "Lease renewal ($399) and property inspection reports ($200) are listed on the pricing page.",
+  "faqs": [
+    {
+      "id": "section8",
+      "source": "https://www.phoenixrealtyinc.com/owner-faq",
+      "questions": [
+        "Do I have to accept Section 8?"
+      ],
+      "keywords": [
+        "section 8",
+        "voucher",
+        "source of income"
+      ],
+      "answer": "Colorado law now bans discrimination based on source of income, so landlords must accept tenants using Section 8 vouchers or other government programs. Applicants still have to meet the application criteria."
+    },
+    {
+      "id": "licensed",
+      "source": "https://www.phoenixrealtyinc.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed",
+        "license"
+      ],
+      "answer": "Yes. All agents are licensed through the Colorado Real Estate Commission."
+    },
+    {
+      "id": "emergency",
+      "source": "https://www.phoenixrealtyinc.com/owner-faq",
+      "questions": [
+        "Do you have an emergency line?"
+      ],
+      "keywords": [
+        "emergency",
+        "after hours",
+        "24/7"
+      ],
+      "answer": "Yes, there is a 24/7 after-hours emergency line."
+    },
+    {
+      "id": "owner-pay",
+      "source": "https://www.phoenixrealtyinc.com/owner-faq",
+      "questions": [
+        "How and when do I get my checks?",
+        "Can you deposit money directly into my account?"
+      ],
+      "keywords": [
+        "owner checks",
+        "get paid",
+        "my checks",
+        "direct deposit",
+        "owners get paid"
+      ],
+      "answer": "Owners are paid by direct deposit by the 15th of each month."
+    },
+    {
+      "id": "lease",
+      "source": "https://www.phoenixrealtyinc.com/owner-faq",
+      "questions": [
+        "Do I get to see the lease or sign it?"
+      ],
+      "keywords": [
+        "see the lease",
+        "sign the lease",
+        "lease copy"
+      ],
+      "answer": "Phoenix Realty signs the lease and uploads it to your Owner Portal."
+    },
+    {
+      "id": "pay-rent",
+      "source": "https://www.phoenixrealtyinc.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?",
+        "How is rent collected?"
+      ],
+      "keywords": [
+        "pay rent",
+        "rent collection",
+        "resident portal",
+        "payment"
+      ],
+      "answer": "Residents pay rent directly through the Resident Portal."
+    },
+    {
+      "id": "deposit",
+      "source": "https://www.phoenixrealtyinc.com/owner-faq",
+      "questions": [
+        "How much is the security deposit?",
+        "Is the deposit refundable?"
+      ],
+      "keywords": [
+        "security deposit",
+        "deposit",
+        "refund",
+        "refundable"
+      ],
+      "answer": "The security deposit equals one month's rent, with an extra deposit for pets. It is refundable as long as there is no damage beyond normal wear and tear."
+    },
+    {
+      "id": "deposit-holder",
+      "source": "https://www.phoenixrealtyinc.com/owner-faq",
+      "questions": [
+        "Who holds the tenant security deposit?"
+      ],
+      "keywords": [
+        "who holds",
+        "holds the deposit"
+      ],
+      "answer": "Phoenix Realty holds the deposit for full-management residents; the owner holds it for tenant-locator residents."
+    },
+    {
+      "id": "move-in-cost",
+      "source": "https://www.phoenixrealtyinc.com/tenant-faq",
+      "questions": [
+        "Do I pay first and last month's rent with my deposit?"
+      ],
+      "keywords": [
+        "first month",
+        "last month",
+        "move in"
+      ],
+      "answer": "The security deposit is due at lease signing and rent is due at move-in."
+    },
+    {
+      "id": "hold",
+      "source": "https://www.phoenixrealtyinc.com/tenant-faq",
+      "questions": [
+        "Can you hold a place before I apply?"
+      ],
+      "keywords": [
+        "hold",
+        "reserve"
+      ],
+      "answer": "Unfortunately, properties cannot be held before you apply."
+    },
+    {
+      "id": "apply",
+      "source": "https://www.phoenixrealtyinc.com/tenant-faq",
+      "questions": [
+        "How do I apply?",
+        "How old do you have to be to apply?"
+      ],
+      "keywords": [
+        "apply",
+        "application",
+        "how old",
+        "age"
+      ],
+      "answer": "Apply directly through the website. Every occupant over 18 needs to apply."
+    },
+    {
+      "id": "pets",
+      "source": "https://www.phoenixrealtyinc.com/tenant-faq",
+      "questions": [
+        "Can I get a pet?"
+      ],
+      "keywords": [
+        "pet",
+        "pets",
+        "dog",
+        "cat"
+      ],
+      "answer": "All pets must be pre-approved, and an extra deposit is required for pets."
+    },
+    {
+      "id": "move-out",
+      "source": "https://www.phoenixrealtyinc.com/tenant-faq",
+      "questions": [
+        "I want to move out at the end of my lease. What do I do?",
+        "My roommate wants to stay. What do I do?"
+      ],
+      "keywords": [
+        "move out",
+        "moving out",
+        "roommate",
+        "lease expiration",
+        "notice"
+      ],
+      "answer": "Email the office 60 days before your lease expires. If you want to leave but a roommate wants to stay, just call the office; it happens often."
+    },
+    {
+      "id": "property-types",
+      "source": "https://www.phoenixrealtyinc.com/owner-faq",
+      "questions": [
+        "What type of properties do you manage?",
+        "How long have you been in business?"
+      ],
+      "keywords": [
+        "type of properties",
+        "what do you manage",
+        "condos",
+        "townhomes",
+        "since",
+        "experience"
+      ],
+      "answer": "Single-family homes, condos and townhomes. Phoenix Realty has offered property management and sales in the Boulder and Denver metro areas since 1986."
+    },
+    {
+      "id": "reports",
+      "source": "https://www.phoenixrealtyinc.com/owner-faq",
+      "questions": [
+        "What reports do I get?"
+      ],
+      "keywords": [
+        "reports",
+        "statement",
+        "owner portal"
+      ],
+      "answer": "All reports are available any time through your Owner Portal."
+    }
+  ],
+  "selfTests": [
+    [
+      "how do i pay rent",
+      "faq:pay-rent"
+    ],
+    [
+      "do i have to accept section 8",
+      "faq:section8"
+    ],
+    [
+      "how much is full management",
+      "service-price:full"
+    ],
+    [
+      "what is your address",
+      "location"
+    ],
+    [
+      "what is the capital of France",
+      "fallback"
+    ],
+    [
+      "do i have to accept section 8",
+      "faq:section8"
+    ],
+    [
+      "are you licensed",
+      "faq:licensed"
+    ],
+    [
+      "do you have an emergency line",
+      "faq:emergency"
+    ],
+    [
+      "how and when do i get my checks",
+      "faq:owner-pay"
+    ],
+    [
+      "do i get to see the lease or sign it",
+      "faq:lease"
+    ],
+    [
+      "how do i pay rent",
+      "faq:pay-rent"
+    ],
+    [
+      "how much is the security deposit",
+      "faq:deposit"
+    ],
+    [
+      "who holds the tenant security deposit",
+      "faq:deposit-holder"
+    ],
+    [
+      "do i pay first and last month's rent with my deposit",
+      "faq:move-in-cost"
+    ],
+    [
+      "can you hold a place before i apply",
+      "faq:hold"
+    ],
+    [
+      "how do i apply",
+      "faq:apply"
+    ],
+    [
+      "can i get a pet",
+      "faq:pets"
+    ],
+    [
+      "i want to move out at the end of my lease. what do i do",
+      "faq:move-out"
+    ],
+    [
+      "what type of properties do you manage",
+      "faq:property-types"
+    ],
+    [
+      "what reports do i get",
+      "faq:reports"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ]
+  ]
+}

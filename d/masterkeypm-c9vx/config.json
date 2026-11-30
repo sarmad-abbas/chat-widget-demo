@@ -1,0 +1,352 @@
+{
+  "unofficialDemo": true,
+  "businessName": "MasterKey Property Management (unofficial demo)",
+  "brandColor": "#7a1f2b",
+  "handoff": "email",
+  "contactEmail": "info@masterkeypm.com",
+  "phoneDisplay": "919.655.3950",
+  "phoneNumber": "+19196553950",
+  "address": "150 Cornerstone Dr. Suite 202, Cary, NC 27519",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the MasterKey Property Management website. Ask about fees, screening, owner payments, guarantees, rent or pets, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9am-5pm"
+    },
+    {
+      "days": "Saturday",
+      "time": "Closed"
+    }
+  ],
+  "quickReplies": [
+    "What does management cost?",
+    "Do you mark up maintenance?",
+    "How do I pay rent?",
+    "What guarantees do you offer?"
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [
+    {
+      "id": "full",
+      "name": "Full-service property management",
+      "description": "Marketing, applicant follow-up, credit and background checks, rent collection, lease enforcement, owner portal, monthly statements, ACH payments and move-in inspection with 360 documentation.",
+      "keywords": [
+        "full service",
+        "management fee",
+        "manage my property",
+        "what does management cost"
+      ],
+      "price": "Monthly management fee 8%-10% of collected rent; leasing fee 50% of one month's rent",
+      "priceSource": "https://www.masterkeypm.com/pricing"
+    }
+  ],
+  "priceNote": "Annual walk-through inspection $150, enhanced marketing $325 and onboarding $250 (occupied properties only) are listed on the pricing page.",
+  "faqs": [
+    {
+      "id": "property-types",
+      "source": "https://www.masterkeypm.com/owner-faq",
+      "questions": [
+        "What types of properties do you manage?",
+        "Do you manage vacation rentals?"
+      ],
+      "keywords": [
+        "what do you manage",
+        "type of properties",
+        "commercial",
+        "vacation",
+        "short term",
+        "area",
+        "wake county"
+      ],
+      "answer": "Long-term residential rentals and select small commercial properties around Raleigh, including Wake County, Eastern Durham County and Western Johnston County. Short-term and vacation rentals are not managed."
+    },
+    {
+      "id": "licensed",
+      "source": "https://www.masterkeypm.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed",
+        "license",
+        "broker"
+      ],
+      "answer": "Yes. MasterKey is a licensed North Carolina real estate brokerage; its founder and Broker-in-Charge has more than 20 years of residential property management experience."
+    },
+    {
+      "id": "markup",
+      "source": "https://www.masterkeypm.com/owner-faq",
+      "questions": [
+        "Are there hidden fees or maintenance markups?"
+      ],
+      "keywords": [
+        "hidden fees",
+        "markup",
+        "mark up"
+      ],
+      "answer": "No. Percentage markups are not added to routine maintenance invoices, and every fee is shown on the Pricing page before you sign."
+    },
+    {
+      "id": "start",
+      "source": "https://www.masterkeypm.com/owner-faq",
+      "questions": [
+        "How soon can you start managing my property?"
+      ],
+      "keywords": [
+        "start",
+        "how soon",
+        "onboarding"
+      ],
+      "answer": "Right away, once the management agreement is signed and onboarding is complete. A vacant property is prepared and marketed as soon as it is rent ready."
+    },
+    {
+      "id": "screening",
+      "source": "https://www.masterkeypm.com/owner-faq",
+      "questions": [
+        "How do you screen tenants?"
+      ],
+      "keywords": [
+        "screen",
+        "screening",
+        "background",
+        "credit",
+        "qualify"
+      ],
+      "answer": "Every applicant is checked against the same written screening criteria: income verification, credit, rental history, background and eviction history, in full compliance with Fair Housing laws."
+    },
+    {
+      "id": "deposit",
+      "source": "https://www.masterkeypm.com/owner-faq",
+      "questions": [
+        "How much is the security deposit?",
+        "Who holds the security deposit?"
+      ],
+      "keywords": [
+        "security deposit",
+        "deposit",
+        "trust account"
+      ],
+      "answer": "Deposits vary by applicant and property, set by the written screening criteria and North Carolina law. They are held in MasterKey's North Carolina trust account."
+    },
+    {
+      "id": "maintenance-owner",
+      "source": "https://www.masterkeypm.com/owner-faq",
+      "questions": [
+        "How do you handle maintenance?"
+      ],
+      "keywords": [
+        "maintenance",
+        "repairs",
+        "vendors"
+      ],
+      "answer": "An in-house maintenance team plus licensed, insured vendors. Repairs within your approved reserve are handled promptly; larger repairs are discussed with you first unless urgent for safety or to protect the property."
+    },
+    {
+      "id": "owner-pay",
+      "source": "https://www.masterkeypm.com/owner-faq",
+      "questions": [
+        "When and how do I receive my rental income?",
+        "What reports will I receive?"
+      ],
+      "keywords": [
+        "get paid",
+        "rental income",
+        "distribution",
+        "owner statement",
+        "reports",
+        "owner portal"
+      ],
+      "answer": "Owner distributions go out monthly by ACH direct deposit after rent is collected and expenses processed. You get monthly statements and 24/7 access to the Owner Portal."
+    },
+    {
+      "id": "guarantees",
+      "source": "https://www.masterkeypm.com/owner-faq",
+      "questions": [
+        "What owner guarantees do you offer?"
+      ],
+      "keywords": [
+        "guarantee",
+        "guarantees"
+      ],
+      "answer": "Six: the Results, Happiness, Eviction Protection, Pet Damage, Resident Retention and On-Time Rent guarantees, each with defined terms reviewed before you sign."
+    },
+    {
+      "id": "non-payment",
+      "source": "https://www.masterkeypm.com/owner-faq",
+      "questions": [
+        "What happens if a tenant stops paying rent?"
+      ],
+      "keywords": [
+        "stops paying",
+        "not pay",
+        "eviction",
+        "evict",
+        "late rent"
+      ],
+      "answer": "MasterKey contacts the resident, serves the required notices and, if needed, coordinates eviction under North Carolina law. For tenants it placed who are evicted for non-payment, it covers the court filing fees and attorney costs."
+    },
+    {
+      "id": "hold",
+      "source": "https://www.masterkeypm.com/tenant-faq",
+      "questions": [
+        "Can you hold a property before I apply?"
+      ],
+      "keywords": [
+        "hold",
+        "reserve",
+        "off the market"
+      ],
+      "answer": "No. To take a property off the market you need to apply, be approved, sign the lease and pay the security deposit."
+    },
+    {
+      "id": "apply",
+      "source": "https://www.masterkeypm.com/tenant-faq",
+      "questions": [
+        "How do I apply?",
+        "Do you accept co-signers?"
+      ],
+      "keywords": [
+        "apply",
+        "application",
+        "co-signer",
+        "cosigner"
+      ],
+      "answer": "Apply on the website: find the property and click Apply Now. Co-signers are decided case by case."
+    },
+    {
+      "id": "pay-rent",
+      "source": "https://www.masterkeypm.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?",
+        "Do you take checks?"
+      ],
+      "keywords": [
+        "pay rent",
+        "payment",
+        "checks",
+        "portal"
+      ],
+      "answer": "Rent is paid online through your secure tenant portal. Checks are not accepted."
+    },
+    {
+      "id": "pets",
+      "source": "https://www.masterkeypm.com/tenant-faq",
+      "questions": [
+        "I want to get a pet. What do I do?"
+      ],
+      "keywords": [
+        "pet",
+        "pets",
+        "dog",
+        "cat"
+      ],
+      "answer": "Talk to your property manager first. You'll submit a pet profile to the third-party animal screening service; once approved, sign a pet addendum and pay any pet fees."
+    },
+    {
+      "id": "move-out",
+      "source": "https://www.masterkeypm.com/tenant-faq",
+      "questions": [
+        "I want to move out. What do I do?"
+      ],
+      "keywords": [
+        "move out",
+        "moving out",
+        "notice to vacate",
+        "vacate"
+      ],
+      "answer": "Submit your notice to vacate in your Resident Portal within the allowed notice period; your property manager will contact you with next steps."
+    }
+  ],
+  "selfTests": [
+    [
+      "what does management cost",
+      "service-price:full"
+    ],
+    [
+      "do you take checks",
+      "faq:pay-rent"
+    ],
+    [
+      "what guarantees do you offer",
+      "faq:guarantees"
+    ],
+    [
+      "what is your address",
+      "location"
+    ],
+    [
+      "what is the capital of France",
+      "fallback"
+    ],
+    [
+      "what types of properties do you manage",
+      "faq:property-types"
+    ],
+    [
+      "are you licensed",
+      "faq:licensed"
+    ],
+    [
+      "are there hidden fees or maintenance markups",
+      "faq:markup"
+    ],
+    [
+      "how soon can you start managing my property",
+      "faq:start"
+    ],
+    [
+      "how do you screen tenants",
+      "faq:screening"
+    ],
+    [
+      "how much is the security deposit",
+      "faq:deposit"
+    ],
+    [
+      "how do you handle maintenance",
+      "faq:maintenance-owner"
+    ],
+    [
+      "when and how do i receive my rental income",
+      "faq:owner-pay"
+    ],
+    [
+      "what owner guarantees do you offer",
+      "faq:guarantees"
+    ],
+    [
+      "what happens if a tenant stops paying rent",
+      "faq:non-payment"
+    ],
+    [
+      "can you hold a property before i apply",
+      "faq:hold"
+    ],
+    [
+      "how do i apply",
+      "faq:apply"
+    ],
+    [
+      "how do i pay rent",
+      "faq:pay-rent"
+    ],
+    [
+      "i want to get a pet. what do i do",
+      "faq:pets"
+    ],
+    [
+      "i want to move out. what do i do",
+      "faq:move-out"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ]
+  ]
+}
