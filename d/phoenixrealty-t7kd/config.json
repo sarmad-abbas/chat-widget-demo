@@ -42,7 +42,7 @@
         "manage my property",
         "monthly management"
       ],
-      "price": "10% of the monthly rental rate, plus a one-time $300 setup fee for new properties",
+      "price": "The pricing page shows two plans: Full-Service at 8% of monthly rent and Premium at 10%, each with a $99 setup fee. The same page's fee schedule lists 10% with a $300 setup fee for new properties, so please confirm current pricing with the office",
       "priceSource": "https://www.phoenixrealtyinc.com/pricing"
     },
     {
