@@ -1,0 +1,381 @@
+{
+ "fictionalDemo": true,
+ "unofficialDemo": true,
+ "businessName": "Fernhollow Family Dental (fictional demo)",
+ "brandColor": "#0f766e",
+ "handoff": "email",
+ "contactEmail": "frontdesk@example.com",
+ "phoneDisplay": "(555) 555-0142",
+ "phoneNumber": "+15555550142",
+ "address": "100 Example Lane, Fernhollow (a fictional town)",
+ "launcherLabel": "Ask a question",
+ "subtitle": "Fictional demo. Replies come from a fixed FAQ list.",
+ "welcome": "Hi! I'm the assistant for Fernhollow Family Dental, a fictional practice made up for this demo. Ask about insurance, new patients, emergencies, prices or hours, or ask to book a visit.",
+ "hours": [
+  {
+   "days": "Monday to Thursday",
+   "time": "8:00am to 5:00pm"
+  },
+  {
+   "days": "Friday",
+   "time": "8:00am to 2:00pm"
+  },
+  {
+   "days": "Saturday and Sunday",
+   "time": "Closed"
+  }
+ ],
+ "hoursNote": "Closed on major US holidays.",
+ "quickReplies": [
+  "Do you take insurance?",
+  "Are you accepting new patients?",
+  "I have a toothache",
+  "Opening hours"
+ ],
+ "timeChips": [
+  "Weekday morning",
+  "Weekday afternoon",
+  "Friday",
+  "Not sure yet"
+ ],
+ "services": [
+  {
+   "id": "checkup",
+   "name": "Checkup and cleaning",
+   "description": "Exam, cleaning and polish. Routine X-rays when needed.",
+   "keywords": [
+    "checkup",
+    "check up",
+    "cleaning",
+    "clean",
+    "hygienist",
+    "exam"
+   ],
+   "price": "$149 without insurance"
+  },
+  {
+   "id": "whitening",
+   "name": "Teeth whitening",
+   "description": "In-office whitening in one visit, or take-home trays.",
+   "keywords": [
+    "whitening",
+    "whiten",
+    "white teeth",
+    "bleaching"
+   ],
+   "price": "from $299"
+  },
+  {
+   "id": "fillings",
+   "name": "Tooth-colored fillings",
+   "description": "Natural-looking fillings for cavities.",
+   "keywords": [
+    "filling",
+    "fillings",
+    "cavity",
+    "cavities"
+   ],
+   "price": "from $160"
+  },
+  {
+   "id": "crowns",
+   "name": "Crowns",
+   "description": "Porcelain crowns to protect a weak or broken tooth.",
+   "keywords": [
+    "crown",
+    "crowns",
+    "cap"
+   ],
+   "price": "from $1,050"
+  },
+  {
+   "id": "aligners",
+   "name": "Clear aligners",
+   "description": "Straighten teeth with clear aligners. Free consultation.",
+   "keywords": [
+    "aligners",
+    "invisalign",
+    "straighten",
+    "braces",
+    "crooked"
+   ],
+   "price": "from $3,500"
+  },
+  {
+   "id": "implants",
+   "name": "Dental implants",
+   "description": "Replace a missing tooth with an implant and crown.",
+   "keywords": [
+    "implant",
+    "implants",
+    "missing tooth",
+    "replace a tooth"
+   ],
+   "price": "consultation required"
+  }
+ ],
+ "priceNote": "Sample prices for this fictional demo. Final cost is confirmed after the exam.",
+ "faqs": [
+  {
+   "id": "new-patients",
+   "questions": [
+    "Are you accepting new patients?",
+    "Do you take new patients?"
+   ],
+   "keywords": [
+    "new patients",
+    "new patient",
+    "accepting",
+    "taking patients"
+   ],
+   "answer": "Yes. Fernhollow Family Dental welcomes new patients of all ages. Your first visit includes an exam, X-rays if needed and a cleaning."
+  },
+  {
+   "id": "first-visit",
+   "questions": [
+    "What happens at my first visit?",
+    "How long is the first appointment?"
+   ],
+   "keywords": [
+    "first visit",
+    "first appointment",
+    "new patient visit",
+    "what to expect"
+   ],
+   "answer": "Plan for about 60 minutes. We review your medical history, take any X-rays you need, the dentist examines your teeth and gums, and the hygienist cleans your teeth. Please arrive 10 minutes early to fill in forms."
+  },
+  {
+   "id": "insurance",
+   "questions": [
+    "Do you take insurance?",
+    "Which insurance plans do you accept?"
+   ],
+   "keywords": [
+    "insurance",
+    "dental plan",
+    "ppo",
+    "delta",
+    "cigna",
+    "aetna",
+    "coverage",
+    "in network"
+   ],
+   "answer": "We are in network with most major PPO dental plans and file claims for you. Send us your plan name before your visit and we'll check your benefits."
+  },
+  {
+   "id": "no-insurance",
+   "questions": [
+    "What if I don't have insurance?",
+    "Do you have a membership plan?"
+   ],
+   "keywords": [
+    "no insurance",
+    "uninsured",
+    "without insurance",
+    "membership",
+    "savings plan"
+   ],
+   "answer": "Our in-house membership plan is $299 a year for adults and $199 for children. It covers two cleanings and exams, routine X-rays, and 15% off other treatment."
+  },
+  {
+   "id": "payment",
+   "questions": [
+    "What payment methods do you accept?",
+    "Do you offer payment plans?"
+   ],
+   "keywords": [
+    "payment",
+    "pay",
+    "credit card",
+    "financing",
+    "payment plan",
+    "carecredit",
+    "hsa",
+    "fsa"
+   ],
+   "answer": "We accept cash, all major credit cards and HSA/FSA cards. Monthly payment plans are available through a third-party financing partner for treatment over $500."
+  },
+  {
+   "id": "emergency",
+   "questions": [
+    "What if I have a dental emergency?",
+    "Do you do same-day appointments?"
+   ],
+   "keywords": [
+    "emergency",
+    "toothache",
+    "broken tooth",
+    "knocked out",
+    "same day",
+    "swelling",
+    "pain"
+   ],
+   "answer": "Call us as soon as possible. We keep same-day slots for emergencies on weekdays. If a tooth is knocked out, keep it moist in milk and come in right away. For heavy bleeding or facial swelling that affects breathing, go to the ER."
+  },
+  {
+   "id": "kids",
+   "questions": [
+    "Do you see children?",
+    "At what age should my child first see a dentist?"
+   ],
+   "keywords": [
+    "children",
+    "kids",
+    "child",
+    "pediatric",
+    "baby teeth",
+    "first dental visit",
+    "toddler"
+   ],
+   "answer": "Yes, we see children of all ages. We recommend a first visit by your child's first birthday or within six months of the first tooth."
+  },
+  {
+   "id": "anxiety",
+   "questions": [
+    "I'm nervous about the dentist. Can you help?",
+    "Do you offer sedation?"
+   ],
+   "keywords": [
+    "nervous",
+    "anxious",
+    "anxiety",
+    "scared",
+    "fear",
+    "sedation",
+    "nitrous",
+    "laughing gas"
+   ],
+   "answer": "Many of our patients feel the same way. Tell us when you book, and we'll go at your pace. Nitrous oxide (laughing gas) is available for most treatments."
+  },
+  {
+   "id": "cancel",
+   "questions": [
+    "What is your cancellation policy?",
+    "How do I reschedule?"
+   ],
+   "keywords": [
+    "cancel",
+    "cancellation",
+    "reschedule",
+    "change my appointment",
+    "late",
+    "missed appointment"
+   ],
+   "answer": "Please give us at least 24 hours' notice to cancel or reschedule. Late cancellations or missed appointments may be charged a $50 fee."
+  },
+  {
+   "id": "parking",
+   "questions": [
+    "Is there parking?",
+    "Is the office wheelchair accessible?"
+   ],
+   "keywords": [
+    "parking",
+    "park",
+    "wheelchair",
+    "accessible",
+    "accessibility",
+    "stairs"
+   ],
+   "answer": "Free parking is right outside the door, and the office is on the ground floor with step-free access."
+  },
+  {
+   "id": "whitening-safe",
+   "questions": [
+    "Is teeth whitening safe?",
+    "How long does whitening last?"
+   ],
+   "keywords": [
+    "whitening safe",
+    "sensitivity",
+    "how long does whitening",
+    "whitening last"
+   ],
+   "answer": "Professional whitening is safe when supervised by a dentist. Some people get mild, short-term sensitivity. Results usually last one to three years, depending on coffee, tea and smoking."
+  },
+  {
+   "id": "checkup-often",
+   "questions": [
+    "How often should I get a checkup?",
+    "How often do I need a cleaning?"
+   ],
+   "keywords": [
+    "how often",
+    "every six months",
+    "checkup frequency",
+    "cleaning frequency"
+   ],
+   "answer": "For most people, every six months. If you have gum disease, the dentist may suggest a cleaning every three or four months."
+  }
+ ],
+ "selfTests": [
+  [
+   "are you accepting new patients",
+   "faq:new-patients"
+  ],
+  [
+   "what happens at my first visit",
+   "faq:first-visit"
+  ],
+  [
+   "do you take insurance",
+   "faq:insurance"
+  ],
+  [
+   "what if i don't have insurance",
+   "faq:no-insurance"
+  ],
+  [
+   "what payment methods do you accept",
+   "faq:payment"
+  ],
+  [
+   "what if i have a dental emergency",
+   "faq:emergency"
+  ],
+  [
+   "do you see children",
+   "faq:kids"
+  ],
+  [
+   "i'm nervous about the dentist. can you help",
+   "faq:anxiety"
+  ],
+  [
+   "what is your cancellation policy",
+   "faq:cancel"
+  ],
+  [
+   "is there parking",
+   "faq:parking"
+  ],
+  [
+   "is teeth whitening safe",
+   "faq:whitening-safe"
+  ],
+  [
+   "how often should i get a checkup",
+   "faq:checkup-often"
+  ],
+  [
+   "what are your opening hours",
+   "hours"
+  ],
+  [
+   "where are you located",
+   "location"
+  ],
+  [
+   "how much is whitening",
+   "service-price:whitening"
+  ],
+  [
+   "what is the capital of france",
+   "fallback"
+  ],
+  [
+   "do you sell cars",
+   "fallback"
+  ]
+ ]
+}
