@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Unofficial demo prepared for Mell Property Management</title>
+<style>
+:root{--brand:#047857;--deep:color-mix(in srgb,var(--brand) 75%,#000);--tint:color-mix(in srgb,var(--brand) 9%,#fff)}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1e293b;background:#f8fafc}
+.bar{background:#fff7e6;border-bottom:1px solid #f5deb3;color:#6b4e16;font-size:.86rem;text-align:center;padding:8px 16px}
+.bar a{color:inherit}
+.hero{background:linear-gradient(135deg,var(--brand),var(--deep));color:#fff;padding:56px 20px 88px;text-align:center}
+.hero .k{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 14px;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.15;margin:.5em auto .35em;max-width:760px;letter-spacing:-.02em}
+.hero p{margin:0 auto;max-width:600px;opacity:.92;font-size:1.06rem}
+.hero .go{margin-top:26px;display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--deep);border:0;border-radius:999px;padding:13px 24px;font:700 1rem system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.hero .go:hover{transform:translateY(-2px)}
+main{max-width:880px;margin:-56px auto 0;padding:0 18px 140px}
+.card{background:#fff;border-radius:18px;box-shadow:0 1px 3px rgba(15,23,42,.06),0 10px 30px rgba(15,23,42,.06);padding:24px 26px;margin-bottom:18px}
+h2{font-size:1.1rem;margin:0 0 14px;letter-spacing:-.01em}
+.tries{display:flex;flex-wrap:wrap;gap:10px}
+.tries button{border:1px solid color-mix(in srgb,var(--brand) 25%,#fff);background:var(--tint);color:var(--deep);border-radius:999px;padding:9px 16px;font:600 .95rem system-ui,sans-serif;cursor:pointer;text-align:left}
+.tries button:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:18px}
+.grid .card{margin:0;padding:20px}
+.ic{width:40px;height:40px;border-radius:12px;background:var(--tint);color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:1.2rem;font-weight:800;margin-bottom:10px}
+.grid h3{margin:0 0 4px;font-size:1rem}.grid p{margin:0;color:#475569;font-size:.94rem}
+ul.facts{list-style:none;padding:0;margin:0}
+ul.facts li{padding:9px 0 9px 28px;border-bottom:1px solid #f1f5f9;position:relative}
+ul.facts li:last-child{border-bottom:0}
+ul.facts li::before{content:"";position:absolute;left:4px;top:17px;width:10px;height:10px;border-radius:50%;background:var(--brand);opacity:.75}
+.small{font-size:.85rem;color:#64748b}
+.small a{color:inherit}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="bar">Unofficial demo built from public information on <a href="https://www.mellpm.com/" rel="noopener noreferrer">https://www.mellpm.com/</a>. Not affiliated with Mell Property Management. Will be removed on request.</div>
+<header class="hero">
+<span class="k">Website chat assistant demo</span>
+<h1>A 24/7 assistant for Mell Property Management</h1>
+<p>Answers your visitors' common questions instantly, day or night, using only facts from your own website, and passes real enquiries straight to your inbox.</p>
+<button class="go" type="button" data-q="">Open the chat &rarr;</button>
+</header>
+<main>
+<section class="card">
+<h2>Tap a question to try it</h2>
+<div class="tries">
+<button type="button" data-q="What are your opening hours?">What are your opening hours?</button>
+<button type="button" data-q="What does management cost?">What does management cost?</button>
+<button type="button" data-q="Can you hold a place before I apply?">Can you hold a place before I apply?</button>
+<button type="button" data-q="Does a Property Manager need to be licensed in Washington State?">Does a Property Manager need to be licensed in Washington State?</button>
+<button type="button" data-q="What are your application/screening requirements?">What are your application/screening requirements?</button>
+<button type="button" data-q="Aren’t all property management companies basically the same?">Aren’t all property management companies basically the same?</button>
+<button type="button" data-q="What is the capital of France?">What is the capital of France?</button>
+</div>
+</section>
+<div class="grid">
+<div class="card"><div class="ic">1</div><h3>Instant answers</h3><p>Visitors get an answer at 11pm on a Sunday instead of waiting for office hours.</p></div>
+<div class="card"><div class="ic">2</div><h3>Enquiries to your inbox</h3><p>When a visitor wants to talk to a person, it prepares an email to your published address.</p></div>
+<div class="card"><div class="ic">3</div><h3>No monthly fee</h3><p>It runs as a small file on your own site. It never guesses: unknown questions go to your team.</p></div>
+</div>
+<section class="card">
+<h2>Facts it uses</h2>
+<ul class="facts">
+<li>Opening hours: Monday-Friday 9:00am-5:00pm; Saturday-Sunday Closed</li>
+<li>Address: 121 N 5th St, Shelton, WA 98584</li>
+<li>Phone: 360.427.1339</li>
+<li>Published enquiry email: team@mellpm.com</li>
+<li>15 common questions answered from the firm&#x27;s own pages</li>
+</ul>
+</section>
+<p class="small">All facts come from the firm's own public pages (https://www.mellpm.com/owner-faq, https://www.mellpm.com/pricing, https://www.mellpm.com/tenant-faq, https://www.mellpm.com/contact). Nothing here is official. The assistant answers from a fixed FAQ list and is not a general AI. To remove this page, email sarmadabbas2004@gmail.com and it will be deleted.</p>
+</main>
+<script src="../../widget.js" data-config="config.json"></script>
+<script>
+document.querySelectorAll("[data-q]").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var q = b.getAttribute("data-q");
+    if (!window.DemoChat || !window.DemoChat.instance) return;
+    if (q) window.DemoChat.ask(q); else window.DemoChat.instance.open();
+  });
+});
+</script>
+</body>
+</html>

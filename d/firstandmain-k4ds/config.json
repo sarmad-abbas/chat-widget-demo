@@ -1,0 +1,360 @@
+{
+  "unofficialDemo": true,
+  "businessName": "First and Main Property Management (unofficial demo)",
+  "brandColor": "#1e3a8a",
+  "handoff": "email",
+  "contactEmail": "info@firstandmainpm.com",
+  "phoneDisplay": "707-207-8100",
+  "phoneNumber": "+17072078100",
+  "address": "1030 Seminary Street, Suite B, Napa, CA 94559",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the First and Main Property Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9:00am-5:00pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "Closed"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "t1",
+      "source": "https://www.firstandmainpm.com/tenant-faq",
+      "questions": [
+        "How can I submit a rental application?"
+      ],
+      "keywords": [
+        "submit",
+        "rental",
+        "application",
+        "submit rental",
+        "rental application",
+        "pay rent",
+        "rent payment",
+        "apply",
+        "application fee"
+      ],
+      "answer": "Applications can be found on our website under the \"apply now\" tab of the subject property you are interested in. Remember, anyone over the age of 18 who will be occupying the property will need to complete a separate application. The online application will automatically submit your application to our office."
+    },
+    {
+      "id": "o1",
+      "source": "https://www.firstandmainpm.com/owner-faq",
+      "questions": [
+        "How soon can you start managing my property?"
+      ],
+      "keywords": [
+        "soon",
+        "start",
+        "managing",
+        "soon start",
+        "start managing"
+      ],
+      "answer": "We can start managing your property as soon as the property management agreement is signed."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.firstandmainpm.com/tenant-faq",
+      "questions": [
+        "How can I visit a property?"
+      ],
+      "keywords": [
+        "visit"
+      ],
+      "answer": "You can schedule to view the property with our leasing agent by emailing us at First & Main Property Management or calling our office. After receiving your request, we will schedule a viewing if you meet the prequalifications."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.firstandmainpm.com/owner-faq",
+      "questions": [
+        "How does the application screening work?"
+      ],
+      "keywords": [
+        "application",
+        "screening",
+        "work",
+        "application screening",
+        "screening work",
+        "apply",
+        "application fee",
+        "background check",
+        "credit check"
+      ],
+      "answer": "Tenants interested in our property will apply online. We will run thorough screening on all prospective tenants including background, credit, income, & landlord verifications."
+    },
+    {
+      "id": "t3",
+      "source": "https://www.firstandmainpm.com/tenant-faq",
+      "questions": [
+        "Do I have to sign a lease?"
+      ],
+      "keywords": [
+        "sign",
+        "lease",
+        "sign lease"
+      ],
+      "answer": "Yes, all of our properties will require a signed lease agreement. We typically require a 12-month lease, but there may be properties that accept shorter term leases or month to month rental agreements. Please inquire with the property manager for specific lease terms."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.firstandmainpm.com/owner-faq",
+      "questions": [
+        "What is the process of determining my property's rent?"
+      ],
+      "keywords": [
+        "process",
+        "determining",
+        "property's",
+        "rent",
+        "process determining",
+        "determining property's",
+        "property's rent",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "We will use practical tools and result-oriented strategies to determine the proper rent. Among other practices, we conduct research on local properties that have been rented and currently are for rent to give you the most accurate market comparison list as possible."
+    },
+    {
+      "id": "t4",
+      "source": "https://www.firstandmainpm.com/tenant-faq",
+      "questions": [
+        "What is your security deposit policy?"
+      ],
+      "keywords": [
+        "security",
+        "deposit",
+        "policy",
+        "security deposit",
+        "deposit policy"
+      ],
+      "answer": "Security Deposits can vary depending on the property. Check the listing on our available unit's page for further information relating to Security Deposits."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.firstandmainpm.com/owner-faq",
+      "questions": [
+        "How do you collect the rent?"
+      ],
+      "keywords": [
+        "collect",
+        "rent",
+        "collect rent",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "We have various payment collection methods available for our tenants including online payments, mail, and office delivery. Our acceptable payment types make it easy for tenants to pay by personal or cashier's check, money order, debit or credit card, ACH payment, or Bill Pay."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.firstandmainpm.com/tenant-faq",
+      "questions": [
+        "How do the rent payments work?"
+      ],
+      "keywords": [
+        "rent",
+        "payments",
+        "work",
+        "rent payments",
+        "payments work",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Your rent is due on the first day of every month and tenants will be charged a late fee subject to the terms of their lease agreement if rent is received after the 4th day of each month."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.firstandmainpm.com/owner-faq",
+      "questions": [
+        "I prefer my monthly owner draw to be distributed directly into my bank account of choice. Is this possible?"
+      ],
+      "keywords": [
+        "prefer",
+        "monthly",
+        "owner",
+        "draw",
+        "distributed",
+        "directly",
+        "bank",
+        "account",
+        "choice",
+        "possible",
+        "prefer monthly",
+        "monthly owner"
+      ],
+      "answer": "Yes, we offer free deposits to your preferred bank account included in our monthly management fee."
+    },
+    {
+      "id": "t6",
+      "source": "https://www.firstandmainpm.com/tenant-faq",
+      "questions": [
+        "What happens if I can't pay the rent on time?"
+      ],
+      "keywords": [
+        "happens",
+        "can't",
+        "pay",
+        "rent",
+        "time",
+        "happens can't",
+        "can't pay",
+        "pay rent",
+        "rent time",
+        "rent payment"
+      ],
+      "answer": "Please be sure you call our accounts receivables department on our office line at 707-207-8100 as soon as possible. Please note that continuously late payments may result in an eviction notice."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.firstandmainpm.com/owner-faq",
+      "questions": [
+        "Do you screen tenants?"
+      ],
+      "keywords": [
+        "screen",
+        "tenants",
+        "screen tenants",
+        "screening",
+        "background check",
+        "credit check"
+      ],
+      "answer": "Yes, we screen all the prospective tenants that fill out an application. The screening process covers a variety of screening reports including background and credit history, employment verification, and previous landlord verifications. Our in depth screening procedures will help lower the risk of admitting problematic tenants."
+    },
+    {
+      "id": "t7",
+      "source": "https://www.firstandmainpm.com/tenant-faq",
+      "questions": [
+        "Am I allowed to have a roommate?"
+      ],
+      "keywords": [
+        "allowed",
+        "roommate",
+        "allowed roommate"
+      ],
+      "answer": "Yes, but every roommate will need to fill out an application and will need to be added to the lease. You can contact our office to request a link to our online application. After filling out the application, paying the application fee, and waiting for the screen results, your roommate will then be approved."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.firstandmainpm.com/owner-faq",
+      "questions": [
+        "Can I keep my current insurance?"
+      ],
+      "keywords": [
+        "keep",
+        "current",
+        "insurance",
+        "keep current",
+        "current insurance",
+        "renters insurance"
+      ],
+      "answer": "We recommend checking with your current insurance agent to make sure that you can keep your current coverage. As part of our management contract, we will need to see proof of your insurance."
+    },
+    {
+      "id": "t8",
+      "source": "https://www.firstandmainpm.com/tenant-faq",
+      "questions": [
+        "What kind of situations are emergencies?"
+      ],
+      "keywords": [
+        "kind",
+        "situations",
+        "emergencies",
+        "kind situations",
+        "situations emergencies"
+      ],
+      "answer": "Emergencies threaten human lives and/or cause property damage. For example, a burst pipe flooding the home and a broken heater for an extended amount of time with no other alternative heating options during the cold season are considered emergencies."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "How can I submit a rental application?",
+    "How soon can you start managing my property?",
+    "How can I visit a property?"
+  ],
+  "selfTests": [
+    [
+      "how can i submit a rental application",
+      "faq:t1"
+    ],
+    [
+      "how soon can you start managing my property",
+      "faq:o1"
+    ],
+    [
+      "how can i visit a property",
+      "faq:t2"
+    ],
+    [
+      "how does the application screening work",
+      "faq:o2"
+    ],
+    [
+      "do i have to sign a lease",
+      "faq:t3"
+    ],
+    [
+      "what is the process of determining my property's rent",
+      "faq:o3"
+    ],
+    [
+      "what is your security deposit policy",
+      "faq:t4"
+    ],
+    [
+      "how do you collect the rent",
+      "faq:o4"
+    ],
+    [
+      "how do the rent payments work",
+      "faq:t5"
+    ],
+    [
+      "i prefer my monthly owner draw to be distributed directly into my bank account of choice. is this possible",
+      "faq:o5"
+    ],
+    [
+      "what happens if i can't pay the rent on time",
+      "faq:t6"
+    ],
+    [
+      "do you screen tenants",
+      "faq:o6"
+    ],
+    [
+      "am i allowed to have a roommate",
+      "faq:t7"
+    ],
+    [
+      "can i keep my current insurance",
+      "faq:o7"
+    ],
+    [
+      "what kind of situations are emergencies",
+      "faq:t8"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}

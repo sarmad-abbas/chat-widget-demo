@@ -1,0 +1,357 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Vesta Property Management (unofficial demo)",
+  "brandColor": "#166534",
+  "handoff": "email",
+  "contactEmail": "info@vestapm.com",
+  "phoneDisplay": "828.492.3916",
+  "phoneNumber": "+18284923916",
+  "address": "329 Haywood Rd. #05, Asheville, NC 28806",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Vesta Property Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9am-5pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "By appointment only"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "t1",
+      "source": "https://www.vestapm.com/tenant-faq",
+      "questions": [
+        "Can you hold a place before I apply?"
+      ],
+      "keywords": [
+        "hold",
+        "place",
+        "before",
+        "apply",
+        "hold place",
+        "place before",
+        "before apply",
+        "reserve",
+        "application"
+      ],
+      "answer": "Properties are rented on a first-come, first-served basis with a completed application and required fees. We recommend applying as soon as possible to secure a rental."
+    },
+    {
+      "id": "o1",
+      "source": "https://www.vestapm.com/owner-faq",
+      "questions": [
+        "What services do you offer as a property management company?"
+      ],
+      "keywords": [
+        "services",
+        "offer",
+        "management",
+        "company",
+        "services offer",
+        "offer management",
+        "management company"
+      ],
+      "answer": "We provide a full range of property management services including tenant screening, rent collection, maintenance coordination, lease preparation, property marketing, and financial reporting. Whether you own a single rental unit or a portfolio of properties, we tailor our services to meet your specific needs."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.vestapm.com/tenant-faq",
+      "questions": [
+        "Do I pay the first month's rent and last month's rent with my security deposit?"
+      ],
+      "keywords": [
+        "pay",
+        "first",
+        "month's",
+        "rent",
+        "last",
+        "security",
+        "deposit",
+        "pay first",
+        "first month's",
+        "month's rent",
+        "rent last",
+        "last month's"
+      ],
+      "answer": "Move-in costs typically include your first month's rent and a security deposit. Last month's rent is not always required but may apply to certain properties. Your specific move-in requirements will be clearly outlined in your approval letter before you sign anything."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.vestapm.com/owner-faq",
+      "questions": [
+        "How do you screen potential tenants?"
+      ],
+      "keywords": [
+        "screen",
+        "potential",
+        "tenants",
+        "screen potential",
+        "potential tenants",
+        "screening",
+        "background check",
+        "credit check"
+      ],
+      "answer": "We strive to find the right tenant — not just the fastest one. Our high-quality screening process goes beyond a simple credit check."
+    },
+    {
+      "id": "t3",
+      "source": "https://www.vestapm.com/tenant-faq",
+      "questions": [
+        "How old do you have to be to apply?"
+      ],
+      "keywords": [
+        "old",
+        "apply",
+        "old apply",
+        "application"
+      ],
+      "answer": "Applicants must be of legal age to enter into a lease agreement, which is typically 18 years or older."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.vestapm.com/owner-faq",
+      "questions": [
+        "How do you handle property maintenance and repairs?"
+      ],
+      "keywords": [
+        "handle",
+        "maintenance",
+        "repairs",
+        "handle maintenance",
+        "maintenance repairs",
+        "repair",
+        "maintenance request",
+        "fix"
+      ],
+      "answer": "We prioritize protecting your investment and keeping your tenants satisfied. Tenants can submit maintenance requests through a secure online portal, available 24/7. We promptly coordinate with our trusted vendors to resolve issues quickly and professionally."
+    },
+    {
+      "id": "t4",
+      "source": "https://www.vestapm.com/tenant-faq",
+      "questions": [
+        "Is the deposit refundable?"
+      ],
+      "keywords": [
+        "deposit",
+        "refundable",
+        "deposit refundable",
+        "security deposit"
+      ],
+      "answer": "Yes, security deposits are fully refundable provided the property is returned in the same condition it was received, normal wear and tear excepted, and all rent and fees are paid in full. Per North Carolina law, we have 30 days after move-out to return your deposit or provide an itemized statement of deductions."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.vestapm.com/owner-faq",
+      "questions": [
+        "Am I required to make my property available to Section 8?"
+      ],
+      "keywords": [
+        "required",
+        "make",
+        "available",
+        "section",
+        "required make",
+        "make available",
+        "available section",
+        "section 8",
+        "voucher"
+      ],
+      "answer": "In North Carolina, private landlords are not currently required by state law to accept Housing Choice Voucher (Section 8) tenants. However, local ordinances can vary. At Vesta, we evaluate every applicant through our full screening process regardless of payment source."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.vestapm.com/tenant-faq",
+      "questions": [
+        "Who needs a cosigner?"
+      ],
+      "keywords": [
+        "needs",
+        "cosigner",
+        "needs cosigner",
+        "co-signer",
+        "guarantor"
+      ],
+      "answer": "A cosigner may be required if an applicant does not meet the income, credit, or rental history requirements. Cosigners must meet financial qualifications and sign a guarantor agreement."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.vestapm.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed"
+      ],
+      "answer": "Yes. Vesta Property Management holds an active real estate broker's license in North Carolina as required by state law. Rodrigo Afanador serves as our Broker-in-Charge (BIC), ensuring all management activities are fully compliant with NC Real Estate Commission standards."
+    },
+    {
+      "id": "t6",
+      "source": "https://www.vestapm.com/tenant-faq",
+      "questions": [
+        "How do I apply?"
+      ],
+      "keywords": [
+        "apply",
+        "application"
+      ],
+      "answer": "Applications are submitted online through our RentVine portal. You'll need to provide proof of income, a valid photo ID, and pay the application fee at the time of submission. We review all applications thoroughly and aim to have a decision within 1–2 business days."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.vestapm.com/owner-faq",
+      "questions": [
+        "Can I reach you after hours?"
+      ],
+      "keywords": [
+        "reach",
+        "after",
+        "hours",
+        "reach after",
+        "after hours"
+      ],
+      "answer": "For emergencies, tenants have 24/7 access to our emergency line — you'll never have a tenant stranded with a burst pipe at midnight. General owner inquiries are handled Monday through Friday, 9am to 5pm, with Saturday appointments available."
+    },
+    {
+      "id": "t7",
+      "source": "https://www.vestapm.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay",
+        "rent",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Rent is paid online through your RentVine tenant portal, available 24/7. You can set up automatic payments so you never miss a due date. Online payments process faster and get you a confirmation receipt instantly — we strongly encourage all tenants to use the portal."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.vestapm.com/owner-faq",
+      "questions": [
+        "Can you put the money directly into my account?"
+      ],
+      "keywords": [
+        "put",
+        "money",
+        "directly",
+        "account",
+        "put money",
+        "money directly",
+        "directly account"
+      ],
+      "answer": "Yes. Owner disbursements are made via ACH direct deposit through our RentVine platform. Funds are typically disbursed by the 15th of each month after rent is collected and any maintenance expenses are accounted for. You'll receive a detailed monthly owner statement alongside every disbursement."
+    },
+    {
+      "id": "t8",
+      "source": "https://www.vestapm.com/tenant-faq",
+      "questions": [
+        "How do I submit a maintenance request?"
+      ],
+      "keywords": [
+        "submit",
+        "maintenance",
+        "request",
+        "submit maintenance",
+        "maintenance request",
+        "repair",
+        "repairs"
+      ],
+      "answer": "All maintenance requests are submitted through your RentVine tenant portal or directly through PropertyMeld, our dedicated maintenance tracking platform. You can submit requests 24/7, track the status of open work orders in real time, and rate the service once complete."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "Can you hold a place before I apply?",
+    "What services do you offer as a property management company?",
+    "Do I pay the first month's rent and last month's rent with my security deposit?"
+  ],
+  "selfTests": [
+    [
+      "can you hold a place before i apply",
+      "faq:t1"
+    ],
+    [
+      "what services do you offer as a property management company",
+      "faq:o1"
+    ],
+    [
+      "do i pay the first month's rent and last month's rent with my security deposit",
+      "faq:t2"
+    ],
+    [
+      "how do you screen potential tenants",
+      "faq:o2"
+    ],
+    [
+      "how old do you have to be to apply",
+      "faq:t3"
+    ],
+    [
+      "how do you handle property maintenance and repairs",
+      "faq:o3"
+    ],
+    [
+      "is the deposit refundable",
+      "faq:t4"
+    ],
+    [
+      "am i required to make my property available to section 8",
+      "faq:o4"
+    ],
+    [
+      "who needs a cosigner",
+      "faq:t5"
+    ],
+    [
+      "are you licensed",
+      "faq:o5"
+    ],
+    [
+      "how do i apply",
+      "faq:t6"
+    ],
+    [
+      "can i reach you after hours",
+      "faq:o6"
+    ],
+    [
+      "how do i pay rent",
+      "faq:t7"
+    ],
+    [
+      "can you put the money directly into my account",
+      "faq:o7"
+    ],
+    [
+      "how do i submit a maintenance request",
+      "faq:t8"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}

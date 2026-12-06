@@ -1,0 +1,351 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Third Coast Asset Management (unofficial demo)",
+  "brandColor": "#0e7490",
+  "handoff": "email",
+  "contactEmail": "info@thirdcoastassetmanagement.com",
+  "phoneDisplay": "(616) 370-4559",
+  "phoneNumber": "+16163704559",
+  "address": "250 Monroe Ave. NW, Suite 400, Grand Rapids, MI 49503",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Third Coast Asset Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "8:00am-5:00pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "By appointment only"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "fees",
+      "source": "https://www.thirdcoastassetmanagement.com/pricing",
+      "questions": [
+        "What does management cost?",
+        "What are your fees?"
+      ],
+      "keywords": [
+        "management fee",
+        "fees",
+        "fee",
+        "cost",
+        "how much",
+        "pricing",
+        "percent",
+        "charge"
+      ],
+      "answer": "The pricing page lists full-service management at 10% of monthly rent and a $300 lease renewal fee. Please confirm current pricing with the office."
+    },
+    {
+      "id": "t1",
+      "source": "https://www.thirdcoastassetmanagement.com/tenant-faq",
+      "questions": [
+        "Can you hold a place before I apply?"
+      ],
+      "keywords": [
+        "hold",
+        "place",
+        "before",
+        "apply",
+        "hold place",
+        "place before",
+        "before apply",
+        "reserve",
+        "application"
+      ],
+      "answer": "Unfortunately, we cannot hold a property without a completed application and approval. To secure a property, we recommend submitting your application as soon as possible. Once approved, a security deposit may be required to formally hold the property until your move-in date."
+    },
+    {
+      "id": "o1",
+      "source": "https://www.thirdcoastassetmanagement.com/owner-faq",
+      "questions": [
+        "Am I required to make my property available to Section 8?"
+      ],
+      "keywords": [
+        "required",
+        "make",
+        "available",
+        "section",
+        "required make",
+        "make available",
+        "available section",
+        "section 8",
+        "voucher"
+      ],
+      "answer": "Grand Rapids, Michigan, has local ordinances prohibiting housing discrimination based on source of income, including Section 8 housing vouchers. Furthermore, as of April 2, 2025, a new Michigan state law will take effect, amending the Elliott-Larsen Civil Rights Act to include source of income as a protected class."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.thirdcoastassetmanagement.com/tenant-faq",
+      "questions": [
+        "Do I pay the first month’s rent and last month’s rent with my security deposit?"
+      ],
+      "keywords": [
+        "pay",
+        "first",
+        "month",
+        "rent",
+        "last",
+        "security",
+        "deposit",
+        "pay first",
+        "first month",
+        "month rent",
+        "rent last",
+        "last month"
+      ],
+      "answer": "Yes, prior to move-in, all tenants must pay a security deposit equal to 1.5 times the monthly rent before signing the lease. Additionally, the first month’s rent is due at lease signing. Cash and personal checks are not accepted for these payments—tenants must use certified checks, money orders, or online payments."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.thirdcoastassetmanagement.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed"
+      ],
+      "answer": "Yes, we are licensed. Our licenses to conduct real estate transactions and serve as a real estate broker in Michigan are issued by the Michigan Department of Licensing and Regulatory Affairs (LARA), the official authority responsible for regulating real estate professionals in the state."
+    },
+    {
+      "id": "t3",
+      "source": "https://www.thirdcoastassetmanagement.com/tenant-faq",
+      "questions": [
+        "How old do you have to be to apply?"
+      ],
+      "keywords": [
+        "old",
+        "apply",
+        "old apply",
+        "application"
+      ],
+      "answer": "All applicants must be at least 18 years old to apply for a lease. Each adult intending to live in the unit must submit a separate application, pay the application fee, and meet all qualification requirements. Contact the property management office for specific application guidelines."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.thirdcoastassetmanagement.com/owner-faq",
+      "questions": [
+        "Can I reach you after hours?"
+      ],
+      "keywords": [
+        "reach",
+        "after",
+        "hours",
+        "reach after",
+        "after hours"
+      ],
+      "answer": "Yes, we are available for emergencies after hours. For urgent situations like major maintenance issues or tenant emergencies, we have a dedicated contact system to ensure prompt response. For non-emergency inquiries, we are happy to assist you during regular business hours."
+    },
+    {
+      "id": "t4",
+      "source": "https://www.thirdcoastassetmanagement.com/tenant-faq",
+      "questions": [
+        "Is the deposit refundable?"
+      ],
+      "keywords": [
+        "deposit",
+        "refundable",
+        "deposit refundable",
+        "security deposit"
+      ],
+      "answer": "Yes, your security deposit is **refundable** as long as there is no damage beyond normal wear and tear, and all terms of the lease are met. After you move out, we’ll conduct an inspection of the property, and any necessary deductions for repairs or unpaid rent will be made."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.thirdcoastassetmanagement.com/owner-faq",
+      "questions": [
+        "Can you put the money directly into my account?"
+      ],
+      "keywords": [
+        "put",
+        "money",
+        "directly",
+        "account",
+        "put money",
+        "money directly",
+        "directly account"
+      ],
+      "answer": "Yes, we can deposit the funds directly into your account through secure direct deposit. This method ensures you receive your rental income quickly and conveniently. Payments are typically processed on a monthly basis, often between the 10th and 15th of the month, after rent collection and expense deductions."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.thirdcoastassetmanagement.com/tenant-faq",
+      "questions": [
+        "Who needs a cosigner?"
+      ],
+      "keywords": [
+        "needs",
+        "cosigner",
+        "needs cosigner",
+        "co-signer",
+        "guarantor"
+      ],
+      "answer": "A cosigner may be required if your credit history or income doesn’t meet our standard rental criteria. If you feel that your application might not meet the requirements, it’s a good idea to provide a cosigner who can guarantee the lease. The cosigner will be responsible for the rent if you're unable to pay."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.thirdcoastassetmanagement.com/owner-faq",
+      "questions": [
+        "Do I get to see the lease or sign it?"
+      ],
+      "keywords": [
+        "see",
+        "lease",
+        "sign",
+        "see lease",
+        "lease sign"
+      ],
+      "answer": "As part of our full-service management approach, we handle the entire leasing process to ensure consistency and compliance with local laws."
+    },
+    {
+      "id": "t6",
+      "source": "https://www.thirdcoastassetmanagement.com/tenant-faq",
+      "questions": [
+        "You have a property I want to rent. How do I apply?"
+      ],
+      "keywords": [
+        "want",
+        "rent",
+        "apply",
+        "want rent",
+        "rent apply",
+        "pay rent",
+        "rent payment",
+        "application"
+      ],
+      "answer": "To apply for one of our rental properties, you'll need to complete our online application. Simply visit our website, find the property you're interested in, and follow the application instructions provided. A non-refundable application fee (per adult applicant) will apply."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.thirdcoastassetmanagement.com/owner-faq",
+      "questions": [
+        "Do you sell real estate too?"
+      ],
+      "keywords": [
+        "real",
+        "estate",
+        "real estate"
+      ],
+      "answer": "Yes, we are a full-service real estate brokerage serving Grand Rapids and Western Michigan. In addition to property management, we also specialize in buying and selling real estate."
+    },
+    {
+      "id": "t7",
+      "source": "https://www.thirdcoastassetmanagement.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay",
+        "rent",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "You can pay rent easily through our online portal, which allows for secure payments via credit card, debit card, or direct bank transfer. We also accept checks and money orders if you prefer to pay in person or by mail. Instructions for setting up your online account will be provided once your lease is signed."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.thirdcoastassetmanagement.com/owner-faq",
+      "questions": [
+        "How and when do I get my checks?"
+      ],
+      "keywords": [
+        "checks"
+      ],
+      "answer": "Rental payments to property owners are typically disbursed between the 5th and 15th of the month, depending on tenant payments and processing times. Rent is collected at the beginning of the month, with a 3-5 business day clearing period for payments."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "What does management cost?",
+    "Can you hold a place before I apply?",
+    "Am I required to make my property available to Section 8?"
+  ],
+  "selfTests": [
+    [
+      "what does management cost",
+      "faq:fees"
+    ],
+    [
+      "can you hold a place before i apply",
+      "faq:t1"
+    ],
+    [
+      "am i required to make my property available to section 8",
+      "faq:o1"
+    ],
+    [
+      "do i pay the first month’s rent and last month’s rent with my security deposit",
+      "faq:t2"
+    ],
+    [
+      "are you licensed",
+      "faq:o2"
+    ],
+    [
+      "how old do you have to be to apply",
+      "faq:t3"
+    ],
+    [
+      "can i reach you after hours",
+      "faq:o3"
+    ],
+    [
+      "is the deposit refundable",
+      "faq:t4"
+    ],
+    [
+      "can you put the money directly into my account",
+      "faq:o4"
+    ],
+    [
+      "who needs a cosigner",
+      "faq:t5"
+    ],
+    [
+      "do i get to see the lease or sign it",
+      "faq:o5"
+    ],
+    [
+      "you have a property i want to rent. how do i apply",
+      "faq:t6"
+    ],
+    [
+      "do you sell real estate too",
+      "faq:o6"
+    ],
+    [
+      "how do i pay rent",
+      "faq:t7"
+    ],
+    [
+      "how and when do i get my checks",
+      "faq:o7"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}

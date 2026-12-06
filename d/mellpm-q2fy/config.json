@@ -1,0 +1,392 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Mell Property Management (unofficial demo)",
+  "brandColor": "#047857",
+  "handoff": "email",
+  "contactEmail": "team@mellpm.com",
+  "phoneDisplay": "360.427.1339",
+  "phoneNumber": "+13604271339",
+  "address": "121 N 5th St, Shelton, WA 98584",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Mell Property Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9:00am-5:00pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "Closed"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "fees",
+      "source": "https://www.mellpm.com/pricing",
+      "questions": [
+        "What does management cost?",
+        "What are your fees?"
+      ],
+      "keywords": [
+        "management fee",
+        "fees",
+        "fee",
+        "cost",
+        "how much",
+        "pricing",
+        "percent",
+        "charge"
+      ],
+      "answer": "The pricing page lists monthly management at 10% of monthly rent (ask about multiple-property discounts) and a leasing fee of 100% of one month's rent. Please confirm current pricing with the office."
+    },
+    {
+      "id": "t1",
+      "source": "https://www.mellpm.com/tenant-faq",
+      "questions": [
+        "Can you hold a place before I apply?"
+      ],
+      "keywords": [
+        "hold",
+        "place",
+        "before",
+        "apply",
+        "hold place",
+        "place before",
+        "before apply",
+        "reserve",
+        "application"
+      ],
+      "answer": "We rent properties on a first-come, first-served basis with a completed application and required fees."
+    },
+    {
+      "id": "o1",
+      "source": "https://www.mellpm.com/owner-faq",
+      "questions": [
+        "Does a Property Manager need to be licensed in Washington State?"
+      ],
+      "keywords": [
+        "manager",
+        "need",
+        "licensed",
+        "washington",
+        "state",
+        "manager need",
+        "need licensed",
+        "licensed washington",
+        "washington state"
+      ],
+      "answer": "Yes. All property managers must hold a valid real estate license."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.mellpm.com/tenant-faq",
+      "questions": [
+        "What are your application/screening requirements?"
+      ],
+      "keywords": [
+        "application",
+        "screening",
+        "requirements",
+        "application screening",
+        "screening requirements",
+        "apply",
+        "application fee",
+        "background check",
+        "credit check"
+      ],
+      "answer": "Please review our Qualification Criteria Page for detailed application and screening requirements."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.mellpm.com/owner-faq",
+      "questions": [
+        "Aren’t all property management companies basically the same?"
+      ],
+      "keywords": [
+        "aren",
+        "all",
+        "management",
+        "companies",
+        "basically",
+        "same",
+        "aren all",
+        "all management",
+        "management companies",
+        "companies basically",
+        "basically same"
+      ],
+      "answer": "No. Some companies provide only limited services at discounted rates—often best suited for owners who prefer hands-on involvement in the day-to-day. Other firms, like Mell Property Management, offer a full-service, stress-free, hands-off experience, managing every stage of the property cycle with expertise and professionalism."
+    },
+    {
+      "id": "t3",
+      "source": "https://www.mellpm.com/tenant-faq",
+      "questions": [
+        "Do I pay the first month’s rent with my security deposit?"
+      ],
+      "keywords": [
+        "pay",
+        "first",
+        "month",
+        "rent",
+        "security",
+        "deposit",
+        "pay first",
+        "first month",
+        "month rent",
+        "rent security",
+        "security deposit",
+        "pay rent"
+      ],
+      "answer": "Move-in costs vary by property. Most residents pay the first month’s rent and a security deposit before move-in. Your specific move-in summary will be provided with the listing and lease so you know exactly what’s due."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.mellpm.com/owner-faq",
+      "questions": [
+        "What services do you provide for property owners?"
+      ],
+      "keywords": [
+        "services",
+        "provide",
+        "owners",
+        "services provide",
+        "provide owners"
+      ],
+      "answer": "We offer comprehensive property management services, including tenant placement, rent collection, property maintenance, lease management, and routine inspections. Our goal is to maximize the value of your property while ensuring a hassle-free experience for you."
+    },
+    {
+      "id": "t4",
+      "source": "https://www.mellpm.com/tenant-faq",
+      "questions": [
+        "How old do you have to be to apply?"
+      ],
+      "keywords": [
+        "old",
+        "apply",
+        "old apply",
+        "application"
+      ],
+      "answer": "Applicants must be of legal age to enter into a lease, which is 18 years old."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.mellpm.com/owner-faq",
+      "questions": [
+        "Does Mell Property Management manage furnished or short-term rentals?"
+      ],
+      "keywords": [
+        "mell",
+        "management",
+        "manage",
+        "furnished",
+        "short",
+        "term",
+        "rentals",
+        "mell management",
+        "management manage",
+        "manage furnished",
+        "furnished short",
+        "short term"
+      ],
+      "answer": "No. We specialize in long-term rentals and do not manage furnished or short-term properties."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.mellpm.com/tenant-faq",
+      "questions": [
+        "Is the deposit refundable?"
+      ],
+      "keywords": [
+        "deposit",
+        "refundable",
+        "deposit refundable",
+        "security deposit"
+      ],
+      "answer": "Security deposits are generally refundable if the unit is returned in good condition, accounting for normal wear and tear, and all lease terms are met. Deductions may be taken for unpaid rent, damage beyond normal wear and tear, or required cleaning; you’ll receive an itemized statement if any deductions apply."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.mellpm.com/owner-faq",
+      "questions": [
+        "Will Mell Property Management do Tenant Placement Only services?"
+      ],
+      "keywords": [
+        "mell",
+        "management",
+        "tenant",
+        "placement",
+        "only",
+        "services",
+        "mell management",
+        "management tenant",
+        "tenant placement",
+        "placement only",
+        "only services"
+      ],
+      "answer": "No. Mell Property Management is a full-service management company."
+    },
+    {
+      "id": "t6",
+      "source": "https://www.mellpm.com/tenant-faq",
+      "questions": [
+        "You have a property I want to rent. How do I apply?"
+      ],
+      "keywords": [
+        "want",
+        "rent",
+        "apply",
+        "want rent",
+        "rent apply",
+        "pay rent",
+        "rent payment",
+        "application"
+      ],
+      "answer": "Apply online through our tenant portal or in person. A completed application, application fee, and documentation (proof of income, government ID, and rental references) are required. We process applications promptly and communicate status updates clearly."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.mellpm.com/owner-faq",
+      "questions": [
+        "What laws do I need to be aware of before I rent out my house?"
+      ],
+      "keywords": [
+        "laws",
+        "need",
+        "aware",
+        "before",
+        "rent",
+        "house",
+        "laws need",
+        "need aware",
+        "aware before",
+        "before rent",
+        "rent house",
+        "pay rent"
+      ],
+      "answer": "Numerous laws govern rental real estate, including federal and state fair housing, habitability standards, tenant rights, applicant screening, and rent-ready requirements. We ensure your property and the management process are fully compliant with all rules, regulations, and laws."
+    },
+    {
+      "id": "t7",
+      "source": "https://www.mellpm.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay",
+        "rent",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "We offer convenient rent payment options, including online tenant portal payments, automatic bank transfer, and check or money order where accepted. Payment methods and due dates are specified in your lease and welcome packet."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.mellpm.com/owner-faq",
+      "questions": [
+        "How do you handle maintenance requests?"
+      ],
+      "keywords": [
+        "handle",
+        "maintenance",
+        "requests",
+        "handle maintenance",
+        "maintenance requests",
+        "repair",
+        "maintenance request",
+        "repairs"
+      ],
+      "answer": "We take care of all repairs, including 24/7 emergency maintenance, and we work with trusted, high-quality vendors."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "What does management cost?",
+    "Can you hold a place before I apply?",
+    "Does a Property Manager need to be licensed in Washington State?"
+  ],
+  "selfTests": [
+    [
+      "what does management cost",
+      "faq:fees"
+    ],
+    [
+      "can you hold a place before i apply",
+      "faq:t1"
+    ],
+    [
+      "does a property manager need to be licensed in washington state",
+      "faq:o1"
+    ],
+    [
+      "what are your application/screening requirements",
+      "faq:t2"
+    ],
+    [
+      "aren’t all property management companies basically the same",
+      "faq:o2"
+    ],
+    [
+      "do i pay the first month’s rent with my security deposit",
+      "faq:t3"
+    ],
+    [
+      "what services do you provide for property owners",
+      "faq:o3"
+    ],
+    [
+      "how old do you have to be to apply",
+      "faq:t4"
+    ],
+    [
+      "does mell property management manage furnished or short-term rentals",
+      "faq:o4"
+    ],
+    [
+      "is the deposit refundable",
+      "faq:t5"
+    ],
+    [
+      "will mell property management do tenant placement only services",
+      "faq:o5"
+    ],
+    [
+      "you have a property i want to rent. how do i apply",
+      "faq:t6"
+    ],
+    [
+      "what laws do i need to be aware of before i rent out my house",
+      "faq:o6"
+    ],
+    [
+      "how do i pay rent",
+      "faq:t7"
+    ],
+    [
+      "how do you handle maintenance requests",
+      "faq:o7"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "unofficialDemo": true,
+  "businessName": "DJC Management (unofficial demo)",
+  "brandColor": "#1d4ed8",
+  "handoff": "email",
+  "contactEmail": "info@djcmanagement.com",
+  "phoneDisplay": "207-200-4284",
+  "phoneNumber": "+12072004284",
+  "address": "110 Marginal Way #255, Portland, ME 04101",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the DJC Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "fees",
+      "source": "https://www.djcmanagement.com/pricing",
+      "questions": [
+        "What does management cost?",
+        "What are your fees?"
+      ],
+      "keywords": [
+        "management fee",
+        "fees",
+        "fee",
+        "cost",
+        "how much",
+        "pricing",
+        "percent",
+        "charge"
+      ],
+      "answer": "The Premium Management package lists a monthly management fee of 8-10% (depending on the number of units), a leasing fee of 75% of the first month's rent and a $200 lease renewal fee. Please confirm current pricing with the office."
+    },
+    {
+      "id": "t1",
+      "source": "https://www.djcmanagement.com/tenant-faq",
+      "questions": [
+        "Can you hold a place before I apply?"
+      ],
+      "keywords": [
+        "hold",
+        "place",
+        "before",
+        "apply",
+        "hold place",
+        "place before",
+        "before apply",
+        "reserve",
+        "application"
+      ],
+      "answer": "We typically require a completed application and application fee before holding a property. This helps ensure fairness and efficiency in the rental process."
+    },
+    {
+      "id": "o1",
+      "source": "https://www.djcmanagement.com/owner-faq",
+      "questions": [
+        "Am I required to make my property available to Section 8?"
+      ],
+      "keywords": [
+        "required",
+        "make",
+        "available",
+        "section",
+        "required make",
+        "make available",
+        "available section",
+        "section 8",
+        "voucher"
+      ],
+      "answer": "As a professional property management company, we understand the importance of adhering to fair housing laws and regulations. While making your property available to Section 8 is not mandatory, we can help you navigate the requirements and provide guidance if you choose to participate in the Section 8 program."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.djcmanagement.com/tenant-faq",
+      "questions": [
+        "Do I pay my first and last month’s rent with my security deposit?"
+      ],
+      "keywords": [
+        "pay",
+        "first",
+        "last",
+        "month",
+        "rent",
+        "security",
+        "deposit",
+        "pay first",
+        "first last",
+        "last month",
+        "month rent",
+        "rent security"
+      ],
+      "answer": "The payment structure may vary depending on the property and lease terms. Sometimes, you may be required to pay the first month's rent and a security deposit upfront. However, the last month's rent is typically not collected at the beginning of the lease term."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.djcmanagement.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed"
+      ],
+      "answer": "It is not required to be licensed in the state of Maine. Rest assured, our team is experts, knowledgeable, and experienced in managing properties, ensuring you receive professional and reliable service."
+    },
+    {
+      "id": "t3",
+      "source": "https://www.djcmanagement.com/tenant-faq",
+      "questions": [
+        "How old do you have to be to apply?"
+      ],
+      "keywords": [
+        "old",
+        "apply",
+        "old apply",
+        "application"
+      ],
+      "answer": "To apply for a rental property, you generally need to be at least 18 years old or of legal age in the jurisdiction where the property is located. This ensures that tenants are legally responsible for the terms of the lease."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.djcmanagement.com/owner-faq",
+      "questions": [
+        "Can I reach you after hours?"
+      ],
+      "keywords": [
+        "reach",
+        "after",
+        "hours",
+        "reach after",
+        "after hours"
+      ],
+      "answer": "Absolutely! We understand that property management needs can arise at any time. Our dedicated team is available to assist you after hours for any emergencies or urgent matters that may arise."
+    },
+    {
+      "id": "t4",
+      "source": "https://www.djcmanagement.com/tenant-faq",
+      "questions": [
+        "Is the deposit refundable?"
+      ],
+      "keywords": [
+        "deposit",
+        "refundable",
+        "deposit refundable",
+        "security deposit"
+      ],
+      "answer": "The security deposit is typically refundable, subject to certain conditions. If there are no damages beyond normal wear and tear and all lease obligations are fulfilled, you can expect to receive a refund of your deposit upon move-out."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.djcmanagement.com/owner-faq",
+      "questions": [
+        "Can you put the money directly into my account?"
+      ],
+      "keywords": [
+        "put",
+        "money",
+        "directly",
+        "account",
+        "put money",
+        "money directly",
+        "directly account"
+      ],
+      "answer": "Yes, we offer convenient direct deposit services for our clients. We can securely and efficiently deposit rental income directly into your designated account, ensuring a seamless financial transaction process."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.djcmanagement.com/tenant-faq",
+      "questions": [
+        "Who needs a cosigner?"
+      ],
+      "keywords": [
+        "needs",
+        "cosigner",
+        "needs cosigner",
+        "co-signer",
+        "guarantor"
+      ],
+      "answer": "A cosigner is sometimes required if an applicant does not independently meet the income or credit requirements. A cosigner is responsible for fulfilling the financial obligations of the lease if the primary tenant cannot do so."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.djcmanagement.com/owner-faq",
+      "questions": [
+        "Do I get to see the lease or sign it?"
+      ],
+      "keywords": [
+        "see",
+        "lease",
+        "sign",
+        "see lease",
+        "lease sign"
+      ],
+      "answer": "As the property owner, you will receive a copy once signed and executed by our team."
+    },
+    {
+      "id": "t6",
+      "source": "https://www.djcmanagement.com/tenant-faq",
+      "questions": [
+        "You have a property I want to rent. How do I apply?"
+      ],
+      "keywords": [
+        "want",
+        "rent",
+        "apply",
+        "want rent",
+        "rent apply",
+        "pay rent",
+        "rent payment",
+        "application"
+      ],
+      "answer": "You can typically find an online application form to apply for a rental property on our website. Fill out the application completely and submit it along with any required supporting documentation and the application fee. Our team will review your application and notify you of the next steps."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.djcmanagement.com/owner-faq",
+      "questions": [
+        "Do you sell real estate too?"
+      ],
+      "keywords": [
+        "real",
+        "estate",
+        "real estate"
+      ],
+      "answer": "While our primary focus is property management, we can connect you with trusted real estate professionals if you are interested in buying or selling properties. We have established relationships with reputable agents who can assist you with your real estate needs."
+    },
+    {
+      "id": "t7",
+      "source": "https://www.djcmanagement.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay",
+        "rent",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "We offer convenient online rent payment options. Once you become a resident, you will receive instructions on setting up an account and paying rent electronically. This provides a secure and efficient way to pay your rent."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.djcmanagement.com/owner-faq",
+      "questions": [
+        "How and when do I get my checks?"
+      ],
+      "keywords": [
+        "checks"
+      ],
+      "answer": "We provide detailed financial reporting to keep you informed about your rental income. You can expect to receive your rental income checks or direct deposits on a regular basis, typically monthly. Our transparent accounting practices ensure you have clear visibility into your financial statements and cash flow."
+    }
+  ],
+  "quickReplies": [
+    "What does management cost?",
+    "Can you hold a place before I apply?",
+    "Am I required to make my property available to Section 8?"
+  ],
+  "selfTests": [
+    [
+      "what does management cost",
+      "faq:fees"
+    ],
+    [
+      "can you hold a place before i apply",
+      "faq:t1"
+    ],
+    [
+      "am i required to make my property available to section 8",
+      "faq:o1"
+    ],
+    [
+      "do i pay my first and last month’s rent with my security deposit",
+      "faq:t2"
+    ],
+    [
+      "are you licensed",
+      "faq:o2"
+    ],
+    [
+      "how old do you have to be to apply",
+      "faq:t3"
+    ],
+    [
+      "can i reach you after hours",
+      "faq:o3"
+    ],
+    [
+      "is the deposit refundable",
+      "faq:t4"
+    ],
+    [
+      "can you put the money directly into my account",
+      "faq:o4"
+    ],
+    [
+      "who needs a cosigner",
+      "faq:t5"
+    ],
+    [
+      "do i get to see the lease or sign it",
+      "faq:o5"
+    ],
+    [
+      "you have a property i want to rent. how do i apply",
+      "faq:t6"
+    ],
+    [
+      "do you sell real estate too",
+      "faq:o6"
+    ],
+    [
+      "how do i pay rent",
+      "faq:t7"
+    ],
+    [
+      "how and when do i get my checks",
+      "faq:o7"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ]
+  ]
+}

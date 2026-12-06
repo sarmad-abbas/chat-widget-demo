@@ -1,0 +1,350 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Northern Nevada Property Management (unofficial demo)",
+  "brandColor": "#9a3412",
+  "handoff": "email",
+  "contactEmail": "office@nvpropertymanager.com",
+  "phoneDisplay": "775.783.6883",
+  "phoneNumber": "+17757836883",
+  "address": "1478 Fourth Street, Suite 2, Minden, NV 89423",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Northern Nevada Property Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "8:30am-5:00pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "Closed"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "fees",
+      "source": "https://www.nvpropertymanager.com/pricing",
+      "questions": [
+        "What does management cost?",
+        "What are your fees?"
+      ],
+      "keywords": [
+        "management fee",
+        "fees",
+        "fee",
+        "cost",
+        "how much",
+        "pricing",
+        "percent",
+        "charge"
+      ],
+      "answer": "The pricing page lists a one-time start-up fee of $300 and a management fee of 9% of the gross monthly rent, unless discussed otherwise. Please confirm current pricing with the office."
+    },
+    {
+      "id": "t1",
+      "source": "https://www.nvpropertymanager.com/tenant-faq",
+      "questions": [
+        "How do you determine who qualifies for a property?"
+      ],
+      "keywords": [
+        "determine",
+        "qualifies",
+        "determine qualifies"
+      ],
+      "answer": "We choose the tenants that are best suited for the property. What this means is that we make sure to get the right tenant for each specific property, not just the quickest tenant."
+    },
+    {
+      "id": "o1",
+      "source": "https://www.nvpropertymanager.com/owner-faq",
+      "questions": [
+        "Am I required to make my property available to Section 8?"
+      ],
+      "keywords": [
+        "required",
+        "make",
+        "available",
+        "section",
+        "required make",
+        "make available",
+        "available section",
+        "section 8",
+        "voucher"
+      ],
+      "answer": "Owners are not required to make their homes available to Section 8. You will be able to indicate your choice on your property management contract."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.nvpropertymanager.com/tenant-faq",
+      "questions": [
+        "Can you hold a place before I apply?"
+      ],
+      "keywords": [
+        "hold",
+        "place",
+        "before",
+        "apply",
+        "hold place",
+        "place before",
+        "before apply",
+        "reserve",
+        "application"
+      ],
+      "answer": "No we cannot. Once we receive an application we will hold that unit for a discussed amount of time to the person whose application was accepted. During that time period, we will need to collect a holding deposit and a signed lease. We can hold a place after you apply."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.nvpropertymanager.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed"
+      ],
+      "answer": "Yes. We have two licensed property managers in our Gardnerville office. We also have multiple office staff with expertise in property management."
+    },
+    {
+      "id": "t3",
+      "source": "https://www.nvpropertymanager.com/tenant-faq",
+      "questions": [
+        "Do I pay the first month’s rent and last month’s rent with my security deposit?"
+      ],
+      "keywords": [
+        "pay",
+        "first",
+        "month",
+        "rent",
+        "last",
+        "security",
+        "deposit",
+        "pay first",
+        "first month",
+        "month rent",
+        "rent last",
+        "last month"
+      ],
+      "answer": "Your security deposit and first month's rent are paid in full upon move in."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.nvpropertymanager.com/owner-faq",
+      "questions": [
+        "Can I reach you after hours?"
+      ],
+      "keywords": [
+        "reach",
+        "after",
+        "hours",
+        "reach after",
+        "after hours"
+      ],
+      "answer": "We have a 24/7 Maintenance Line for all of our tenants and owners so any issues that arise can be resolved no matter the time or day. This line can be found easily in the Owner or Tenant Portals. Our direct line is forwarded to our Maintenance Coordinator for after hour maintenance emergencies."
+    },
+    {
+      "id": "t4",
+      "source": "https://www.nvpropertymanager.com/tenant-faq",
+      "questions": [
+        "How old do you have to be to apply?"
+      ],
+      "keywords": [
+        "old",
+        "apply",
+        "old apply",
+        "application"
+      ],
+      "answer": "18 years of age"
+    },
+    {
+      "id": "o4",
+      "source": "https://www.nvpropertymanager.com/owner-faq",
+      "questions": [
+        "Can you put the money directly into my account?"
+      ],
+      "keywords": [
+        "put",
+        "money",
+        "directly",
+        "account",
+        "put money",
+        "money directly",
+        "directly account"
+      ],
+      "answer": "We offer multiple ways to receive your money: We can direct deposit your funds, or send you a check."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.nvpropertymanager.com/tenant-faq",
+      "questions": [
+        "Is the deposit refundable?"
+      ],
+      "keywords": [
+        "deposit",
+        "refundable",
+        "deposit refundable",
+        "security deposit"
+      ],
+      "answer": "Security deposits are refundable. Expectations for security deposit refunds will be listed in your lease agreement. Tenants will also receive a Security Deposit Disposition letter 30 days prior to move out date or when management took over possession of the property."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.nvpropertymanager.com/owner-faq",
+      "questions": [
+        "Do I get to see the lease or sign it?"
+      ],
+      "keywords": [
+        "see",
+        "lease",
+        "sign",
+        "see lease",
+        "lease sign"
+      ],
+      "answer": "Leases will be signed by the property manager; however, all documentation in regards to an owner’s property are made available to owners. Due to privacy laws and the Privacy Clause in the application, we cannot give out tenant information without permission first."
+    },
+    {
+      "id": "t6",
+      "source": "https://www.nvpropertymanager.com/tenant-faq",
+      "questions": [
+        "Who needs a cosigner?"
+      ],
+      "keywords": [
+        "needs",
+        "cosigner",
+        "needs cosigner",
+        "co-signer",
+        "guarantor"
+      ],
+      "answer": "Cosigners are welcome to apply with any tenant that feels that he/she may require one. We screen our tenants through an online screening system called CoreLogic - SafeRent. They have a few resources on their website that can help you determine if you need a cosigner."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.nvpropertymanager.com/owner-faq",
+      "questions": [
+        "Do you sell real estate too?"
+      ],
+      "keywords": [
+        "real",
+        "estate",
+        "real estate"
+      ],
+      "answer": "Yes. We are well versed in both residential and commercial investment property and knowledgeable about the 1031 exchange process"
+    },
+    {
+      "id": "t7",
+      "source": "https://www.nvpropertymanager.com/tenant-faq",
+      "questions": [
+        "You have a property I want to rent. How do I apply?"
+      ],
+      "keywords": [
+        "want",
+        "rent",
+        "apply",
+        "want rent",
+        "rent apply",
+        "pay rent",
+        "rent payment",
+        "application"
+      ],
+      "answer": "You may apply on our website. Please note that the application fee is $45 per person, and is non refundable. ALL people living in the home over 18 MUST submit an application of their own. Applications cannot have more than one person's information on it. We have to run everyone's credit and background checks."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.nvpropertymanager.com/owner-faq",
+      "questions": [
+        "How and when do I get my checks?"
+      ],
+      "keywords": [
+        "checks"
+      ],
+      "answer": "Rents are received on the 1st to the 5th of each month. We pay all of our vendors and owners on the 10th of the month. (If the 10th is a weekend or holiday the check will be sent on the following business day.)"
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "What does management cost?",
+    "How do you determine who qualifies for a property?",
+    "Am I required to make my property available to Section 8?"
+  ],
+  "selfTests": [
+    [
+      "what does management cost",
+      "faq:fees"
+    ],
+    [
+      "how do you determine who qualifies for a property",
+      "faq:t1"
+    ],
+    [
+      "am i required to make my property available to section 8",
+      "faq:o1"
+    ],
+    [
+      "can you hold a place before i apply",
+      "faq:t2"
+    ],
+    [
+      "are you licensed",
+      "faq:o2"
+    ],
+    [
+      "do i pay the first month’s rent and last month’s rent with my security deposit",
+      "faq:t3"
+    ],
+    [
+      "can i reach you after hours",
+      "faq:o3"
+    ],
+    [
+      "how old do you have to be to apply",
+      "faq:t4"
+    ],
+    [
+      "can you put the money directly into my account",
+      "faq:o4"
+    ],
+    [
+      "is the deposit refundable",
+      "faq:t5"
+    ],
+    [
+      "do i get to see the lease or sign it",
+      "faq:o5"
+    ],
+    [
+      "who needs a cosigner",
+      "faq:t6"
+    ],
+    [
+      "do you sell real estate too",
+      "faq:o6"
+    ],
+    [
+      "you have a property i want to rent. how do i apply",
+      "faq:t7"
+    ],
+    [
+      "how and when do i get my checks",
+      "faq:o7"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}

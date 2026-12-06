@@ -1,0 +1,349 @@
+{
+  "unofficialDemo": true,
+  "businessName": "RVA Property Management (unofficial demo)",
+  "brandColor": "#be123c",
+  "handoff": "email",
+  "contactEmail": "info@rvapm.com",
+  "phoneDisplay": "804-442-3312",
+  "phoneNumber": "+18044423312",
+  "address": "PO Box 3011, Mechanicsville, VA 23116",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the RVA Property Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9:00am-5:00pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "By appointment only"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "t1",
+      "source": "https://www.rvapm.com/resident-faq",
+      "questions": [
+        "Can you hold a place before I apply?"
+      ],
+      "keywords": [
+        "hold",
+        "place",
+        "before",
+        "apply",
+        "hold place",
+        "place before",
+        "before apply",
+        "reserve",
+        "application"
+      ],
+      "answer": "No, we are not able to hold properties prior to receiving an application. You are welcome to contact our office at info@rvapm.com and we will be happy to help you with any questions regarding the status of your application."
+    },
+    {
+      "id": "o1",
+      "source": "https://www.rvapm.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed"
+      ],
+      "answer": "Yes, our property managers are licensed Realtors in the Commonwealth of Virginia."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.rvapm.com/resident-faq",
+      "questions": [
+        "How old do you have to be to apply?"
+      ],
+      "keywords": [
+        "old",
+        "apply",
+        "old apply",
+        "application"
+      ],
+      "answer": "All persons (18 years or older) must complete an application."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.rvapm.com/owner-faq",
+      "questions": [
+        "Can you put the money directly into my account?"
+      ],
+      "keywords": [
+        "put",
+        "money",
+        "directly",
+        "account",
+        "put money",
+        "money directly",
+        "directly account"
+      ],
+      "answer": "Your owner distribution payment is made by direct deposit into your account."
+    },
+    {
+      "id": "t3",
+      "source": "https://www.rvapm.com/resident-faq",
+      "questions": [
+        "Is the deposit refundable?"
+      ],
+      "keywords": [
+        "deposit",
+        "refundable",
+        "deposit refundable",
+        "security deposit"
+      ],
+      "answer": "Upon the termination of the lease,, the security deposit will be refunded less any outstanding lease charges and cleaning or damage charges. No refund of the security deposit will be made until the resident vacates the property."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.rvapm.com/owner-faq",
+      "questions": [
+        "Do I get to see the lease or sign it?"
+      ],
+      "keywords": [
+        "see",
+        "lease",
+        "sign",
+        "see lease",
+        "lease sign"
+      ],
+      "answer": "As your agent, RVA Property Management signs all of the lease documents on your behalf. A copy of the lease will be available to you through your owner portal."
+    },
+    {
+      "id": "t4",
+      "source": "https://www.rvapm.com/resident-faq",
+      "questions": [
+        "Who needs a cosigner?"
+      ],
+      "keywords": [
+        "needs",
+        "cosigner",
+        "needs cosigner",
+        "co-signer",
+        "guarantor"
+      ],
+      "answer": "A cosigner may be accepted for those applications where the applicant has insufficient income or absence of credit. All cosigners must be residents of the Commonwealth of Virginia and are required to complete an application."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.rvapm.com/owner-faq",
+      "questions": [
+        "Do you sell real estate too?"
+      ],
+      "keywords": [
+        "real",
+        "estate",
+        "real estate"
+      ],
+      "answer": "Yes, we offer sales services exclusively to our owner clients. We can help you purchase another investment property, or sell your current property when the time is right."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.rvapm.com/resident-faq",
+      "questions": [
+        "You have a property I want to rent. How do I apply?"
+      ],
+      "keywords": [
+        "want",
+        "rent",
+        "apply",
+        "want rent",
+        "rent apply",
+        "pay rent",
+        "rent payment",
+        "application"
+      ],
+      "answer": "We highly recommend to schedule a tour of the home you are interested in prior to submitting an application. Also, be sure to review the Application Process and Qualifications here. Once you are ready to apply, go to our website, www.rvapm.com , and search Homes for Rent."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.rvapm.com/owner-faq",
+      "questions": [
+        "How soon can you start managing my property?"
+      ],
+      "keywords": [
+        "soon",
+        "start",
+        "managing",
+        "soon start",
+        "start managing"
+      ],
+      "answer": "We can start immediately, please contact us at your convenience."
+    },
+    {
+      "id": "t6",
+      "source": "https://www.rvapm.com/resident-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay",
+        "rent",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Once you are a resident, you will have access to an online portal. Through your portal, you have the option to pay online via eCheck or credit/debit card."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.rvapm.com/owner-faq",
+      "questions": [
+        "Do I have to pay a management fee if my property is vacant?"
+      ],
+      "keywords": [
+        "pay",
+        "management",
+        "fee",
+        "vacant",
+        "pay management",
+        "management fee",
+        "fee vacant"
+      ],
+      "answer": "No. We believe we should only be paid if you get paid. Therefore, our management fee is a percentage of the actual rent we collect. If we do not collect any rent, or if the property is vacant, you do not pay us anything."
+    },
+    {
+      "id": "t7",
+      "source": "https://www.rvapm.com/resident-faq",
+      "questions": [
+        "I want to get a pet. What do I do?"
+      ],
+      "keywords": [
+        "want",
+        "pet",
+        "want pet",
+        "pets",
+        "dog",
+        "cat",
+        "pet policy"
+      ],
+      "answer": "Contact your property manager to determine the pet policy for your home. Please review our pet policy here ."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.rvapm.com/owner-faq",
+      "questions": [
+        "What type of properties do you manage?"
+      ],
+      "keywords": [
+        "type",
+        "manage",
+        "type manage"
+      ],
+      "answer": "RVA Property Management manages single family, multifamily, and commercial properties."
+    },
+    {
+      "id": "t8",
+      "source": "https://www.rvapm.com/resident-faq",
+      "questions": [
+        "I want to move out, but my roommate wants to stay. What do I do?"
+      ],
+      "keywords": [
+        "want",
+        "move",
+        "but",
+        "roommate",
+        "wants",
+        "stay",
+        "want move",
+        "move but",
+        "but roommate",
+        "roommate wants",
+        "wants stay",
+        "move out"
+      ],
+      "answer": "Contact your property manager to discuss this transition."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "Can you hold a place before I apply?",
+    "Are you licensed?",
+    "How old do you have to be to apply?"
+  ],
+  "selfTests": [
+    [
+      "can you hold a place before i apply",
+      "faq:t1"
+    ],
+    [
+      "are you licensed",
+      "faq:o1"
+    ],
+    [
+      "how old do you have to be to apply",
+      "faq:t2"
+    ],
+    [
+      "can you put the money directly into my account",
+      "faq:o2"
+    ],
+    [
+      "is the deposit refundable",
+      "faq:t3"
+    ],
+    [
+      "do i get to see the lease or sign it",
+      "faq:o3"
+    ],
+    [
+      "who needs a cosigner",
+      "faq:t4"
+    ],
+    [
+      "do you sell real estate too",
+      "faq:o4"
+    ],
+    [
+      "you have a property i want to rent. how do i apply",
+      "faq:t5"
+    ],
+    [
+      "how soon can you start managing my property",
+      "faq:o5"
+    ],
+    [
+      "how do i pay rent",
+      "faq:t6"
+    ],
+    [
+      "do i have to pay a management fee if my property is vacant",
+      "faq:o6"
+    ],
+    [
+      "i want to get a pet. what do i do",
+      "faq:t7"
+    ],
+    [
+      "what type of properties do you manage",
+      "faq:o7"
+    ],
+    [
+      "i want to move out, but my roommate wants to stay. what do i do",
+      "faq:t8"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}

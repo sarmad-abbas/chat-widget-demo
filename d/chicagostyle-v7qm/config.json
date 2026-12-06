@@ -1,0 +1,373 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Chicago Style Management (unofficial demo)",
+  "brandColor": "#7c2d12",
+  "handoff": "email",
+  "contactEmail": "info@chicagostylemanagement.com",
+  "phoneDisplay": "224-601-5415",
+  "phoneNumber": "+12246015415",
+  "address": "3341 S Lituanica Ave, Chicago, IL 60608",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Chicago Style Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9am-5pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "Closed"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "fees",
+      "source": "https://www.chicagostylemanagement.com/pricing",
+      "questions": [
+        "What does management cost?",
+        "What are your fees?"
+      ],
+      "keywords": [
+        "management fee",
+        "fees",
+        "fee",
+        "cost",
+        "how much",
+        "pricing",
+        "percent",
+        "charge"
+      ],
+      "answer": "The pricing page says the management fee is 8% of rent collected, with a minimum of $99 per occupied unit, and new tenant placement is one month's rent plus a $100 admin fee. Please confirm current pricing with the office."
+    },
+    {
+      "id": "t1",
+      "source": "https://www.chicagostylemanagement.com/tenant-faq",
+      "questions": [
+        "Can you hold a place before I apply?"
+      ],
+      "keywords": [
+        "hold",
+        "place",
+        "before",
+        "apply",
+        "hold place",
+        "place before",
+        "before apply",
+        "reserve",
+        "application"
+      ],
+      "answer": "Unfortunately we can hold an apartment until a tenant is approved and has paid there move in fee"
+    },
+    {
+      "id": "o1",
+      "source": "https://www.chicagostylemanagement.com/owner-faq",
+      "questions": [
+        "Are you a licensed property manager?"
+      ],
+      "keywords": [
+        "licensed",
+        "manager",
+        "licensed manager"
+      ],
+      "answer": "Yes, we are fully licensed by IL for real estate sales, rentals, and property management."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.chicagostylemanagement.com/tenant-faq",
+      "questions": [
+        "Do I pay first month’s rent and last month’s rent with my security deposit?"
+      ],
+      "keywords": [
+        "pay",
+        "first",
+        "month",
+        "rent",
+        "last",
+        "security",
+        "deposit",
+        "pay first",
+        "first month",
+        "month rent",
+        "rent last",
+        "last month"
+      ],
+      "answer": "We charge first months rent, a move in fee and a $100 admin fee that is all due at lease signing"
+    },
+    {
+      "id": "o2",
+      "source": "https://www.chicagostylemanagement.com/owner-faq",
+      "questions": [
+        "How long have you been in the property management business?"
+      ],
+      "keywords": [
+        "long",
+        "management",
+        "business",
+        "long management",
+        "management business"
+      ],
+      "answer": "Chicago Style Management was formed in 2020, however, we were under the Kale Realty umbrella before that and Kale Realty has been around since 2007. Our entire team that was in the PM division at Kale moved over with us."
+    },
+    {
+      "id": "t3",
+      "source": "https://www.chicagostylemanagement.com/tenant-faq",
+      "questions": [
+        "Is the deposit refundable?"
+      ],
+      "keywords": [
+        "deposit",
+        "refundable",
+        "deposit refundable",
+        "security deposit"
+      ],
+      "answer": "We do not have a deposit just a move in fee which is non refundable"
+    },
+    {
+      "id": "o3",
+      "source": "https://www.chicagostylemanagement.com/owner-faq",
+      "questions": [
+        "Which types of properties and neighborhoods do you specialize in?"
+      ],
+      "keywords": [
+        "types",
+        "neighborhoods",
+        "specialize",
+        "types neighborhoods",
+        "neighborhoods specialize"
+      ],
+      "answer": "We specialize in C and D-class properties, as well as properties that need some love to get back to their glory days and become profitable."
+    },
+    {
+      "id": "t4",
+      "source": "https://www.chicagostylemanagement.com/tenant-faq",
+      "questions": [
+        "Who needs a cosigner?"
+      ],
+      "keywords": [
+        "needs",
+        "cosigner",
+        "needs cosigner",
+        "co-signer",
+        "guarantor"
+      ],
+      "answer": "Applicants who have not established their credit yet."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.chicagostylemanagement.com/owner-faq",
+      "questions": [
+        "Do you work alone or with a team of property managers? Who will be my primary contact?"
+      ],
+      "keywords": [
+        "work",
+        "alone",
+        "team",
+        "managers",
+        "primary",
+        "contact",
+        "work alone",
+        "alone team",
+        "team managers",
+        "managers primary",
+        "primary contact"
+      ],
+      "answer": "We are a fully staffed property management company, not a one-man show doing this as a side hustle."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.chicagostylemanagement.com/tenant-faq",
+      "questions": [
+        "You have a property I want to rent. How do I apply?"
+      ],
+      "keywords": [
+        "want",
+        "rent",
+        "apply",
+        "want rent",
+        "rent apply",
+        "pay rent",
+        "rent payment",
+        "application"
+      ],
+      "answer": "Visit the available page and click on apply"
+    },
+    {
+      "id": "o5",
+      "source": "https://www.chicagostylemanagement.com/owner-faq",
+      "questions": [
+        "Are you purely a property manager? Or do you work as a property manager and real estate agent?"
+      ],
+      "keywords": [
+        "purely",
+        "manager",
+        "work",
+        "real",
+        "estate",
+        "agent",
+        "purely manager",
+        "manager work",
+        "work manager",
+        "manager real",
+        "real estate",
+        "estate agent"
+      ],
+      "answer": "We do not actively market for new sales client s, meaning our time is spent walking your properties and making sure rent is collected, not trying to find new clients to buy houses ."
+    },
+    {
+      "id": "t6",
+      "source": "https://www.chicagostylemanagement.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay",
+        "rent",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Through our portal or with cash via pay near me at your local 7/11 walgreens, CVS, or Walmart"
+    },
+    {
+      "id": "o6",
+      "source": "https://www.chicagostylemanagement.com/owner-faq",
+      "questions": [
+        "What do you offer that sets you apart from other companies?"
+      ],
+      "keywords": [
+        "offer",
+        "sets",
+        "apart",
+        "other",
+        "companies",
+        "offer sets",
+        "sets apart",
+        "apart other",
+        "other companies"
+      ],
+      "answer": "Use of technology, from the basics of your bookkeeping being done with software and monthly reports getting sent to you, to our screening process digging through details of the applicant's bank account through Plaid, we offer more to our clients."
+    },
+    {
+      "id": "t7",
+      "source": "https://www.chicagostylemanagement.com/tenant-faq",
+      "questions": [
+        "I want to get a pet. What do I do?"
+      ],
+      "keywords": [
+        "want",
+        "pet",
+        "want pet",
+        "pets",
+        "dog",
+        "cat",
+        "pet policy"
+      ],
+      "answer": "Apply at https://chicagostyle.petscreening.com"
+    },
+    {
+      "id": "o7",
+      "source": "https://www.chicagostylemanagement.com/owner-faq",
+      "questions": [
+        "How many clients do you currently have? And how long have they been with you?"
+      ],
+      "keywords": [
+        "clients",
+        "currently",
+        "long",
+        "clients currently",
+        "currently long"
+      ],
+      "answer": "About 90 owners over our properties, we are constantly adding new clients but have some clients that have been with us for 5 to 10 years."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "What does management cost?",
+    "Can you hold a place before I apply?",
+    "Are you a licensed property manager?"
+  ],
+  "selfTests": [
+    [
+      "what does management cost",
+      "faq:fees"
+    ],
+    [
+      "can you hold a place before i apply",
+      "faq:t1"
+    ],
+    [
+      "are you a licensed property manager",
+      "faq:o1"
+    ],
+    [
+      "do i pay first month’s rent and last month’s rent with my security deposit",
+      "faq:t2"
+    ],
+    [
+      "how long have you been in the property management business",
+      "faq:o2"
+    ],
+    [
+      "is the deposit refundable",
+      "faq:t3"
+    ],
+    [
+      "which types of properties and neighborhoods do you specialize in",
+      "faq:o3"
+    ],
+    [
+      "who needs a cosigner",
+      "faq:t4"
+    ],
+    [
+      "do you work alone or with a team of property managers? who will be my primary contact",
+      "faq:o4"
+    ],
+    [
+      "you have a property i want to rent. how do i apply",
+      "faq:t5"
+    ],
+    [
+      "are you purely a property manager? or do you work as a property manager and real estate agent",
+      "faq:o5"
+    ],
+    [
+      "how do i pay rent",
+      "faq:t6"
+    ],
+    [
+      "what do you offer that sets you apart from other companies",
+      "faq:o6"
+    ],
+    [
+      "i want to get a pet. what do i do",
+      "faq:t7"
+    ],
+    [
+      "how many clients do you currently have? and how long have they been with you",
+      "faq:o7"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}
