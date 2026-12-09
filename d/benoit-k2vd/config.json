@@ -1,0 +1,369 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Benoit Management (unofficial demo)",
+  "brandColor": "#0f766e",
+  "handoff": "email",
+  "contactEmail": "info@benoitmanagement.com",
+  "phoneDisplay": "239.431.6906",
+  "phoneNumber": "+12394316906",
+  "address": "2180 Immokalee Road, Suite 313, Naples, FL 34110",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Benoit Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "8:30am-4:00pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "Closed"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "t1",
+      "source": "https://www.benoitmanagement.com/tenant-faq",
+      "questions": [
+        "Can you hold a property before I apply?"
+      ],
+      "keywords": [
+        "hold",
+        "before",
+        "apply",
+        "hold before",
+        "before apply",
+        "reserve",
+        "application"
+      ],
+      "answer": "Properties are generally rented on a first-come, first-served basis after a completed application and all required fees have been received. We recommend applying as soon as possible if you're interested in a property."
+    },
+    {
+      "id": "o1",
+      "source": "https://www.benoitmanagement.com/owner-faq",
+      "questions": [
+        "What services do you offer as a property management company?"
+      ],
+      "keywords": [
+        "services",
+        "offer",
+        "management",
+        "company",
+        "services offer",
+        "offer management",
+        "management company"
+      ],
+      "answer": "Benoit Management provides comprehensive property management services throughout Naples, Fort Myers, Bonita Springs/Estero, North Port, Port Charlotte, Tampa, St Pete, Port Richey, Orlando, Melbourne and surrounding Florida communities."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.benoitmanagement.com/tenant-faq",
+      "questions": [
+        "Do I pay first month's rent, last month's rent, and a security deposit?"
+      ],
+      "keywords": [
+        "pay",
+        "first",
+        "month's",
+        "rent",
+        "last",
+        "security",
+        "deposit",
+        "pay first",
+        "first month's",
+        "month's rent",
+        "rent last",
+        "last month's"
+      ],
+      "answer": "Move-in costs vary by property. Most rentals require the first month's rent and a security deposit prior to move-in. Some properties may also require last month's rent or additional deposits. Your lease agreement will outline the specific move-in costs."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.benoitmanagement.com/owner-faq",
+      "questions": [
+        "How do you screen potential tenants?"
+      ],
+      "keywords": [
+        "screen",
+        "potential",
+        "tenants",
+        "screen potential",
+        "potential tenants",
+        "screening",
+        "background check",
+        "credit check"
+      ],
+      "answer": "We focus on placing qualified tenants, not just filling vacancies quickly. Our screening process may include credit history, employment and income verification, debt-to-income ratios, eviction history, criminal background screening (where permitted by law), and rental references."
+    },
+    {
+      "id": "t3",
+      "source": "https://www.benoitmanagement.com/tenant-faq",
+      "questions": [
+        "How old do I have to be to apply?"
+      ],
+      "keywords": [
+        "old",
+        "apply",
+        "old apply",
+        "application"
+      ],
+      "answer": "Applicants must be at least 18 years old or otherwise legally able to enter into a lease agreement."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.benoitmanagement.com/owner-faq",
+      "questions": [
+        "How do you handle property maintenance and repairs?"
+      ],
+      "keywords": [
+        "handle",
+        "maintenance",
+        "repairs",
+        "handle maintenance",
+        "maintenance repairs",
+        "repair",
+        "maintenance request",
+        "fix"
+      ],
+      "answer": "Protecting your investment and keeping residents satisfied are top priorities. Residents can submit maintenance requests through a secure online portal 24/7."
+    },
+    {
+      "id": "t4",
+      "source": "https://www.benoitmanagement.com/tenant-faq",
+      "questions": [
+        "Is the security deposit refundable?"
+      ],
+      "keywords": [
+        "security",
+        "deposit",
+        "refundable",
+        "security deposit",
+        "deposit refundable"
+      ],
+      "answer": "Security deposits are handled in accordance with your lease agreement and applicable Florida law. Eligible deposits may be refunded after move-out, less any lawful deductions for unpaid rent, damages beyond normal wear and tear, cleaning, or other charges permitted under the lease."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.benoitmanagement.com/owner-faq",
+      "questions": [
+        "Am I required to accept Section 8 tenants?"
+      ],
+      "keywords": [
+        "required",
+        "accept",
+        "section",
+        "tenants",
+        "required accept",
+        "accept section",
+        "section tenants",
+        "section 8",
+        "voucher"
+      ],
+      "answer": "Requirements regarding housing voucher programs vary depending on federal, state, and local laws. We can help you understand the regulations that apply to your rental property and discuss your options."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.benoitmanagement.com/tenant-faq",
+      "questions": [
+        "Who needs a cosigner?"
+      ],
+      "keywords": [
+        "needs",
+        "cosigner",
+        "needs cosigner",
+        "co-signer",
+        "guarantor"
+      ],
+      "answer": "A cosigner may be required if an applicant does not meet the property's income, credit, or rental history requirements. All cosigners must meet qualification criteria and sign the required guarantor agreement."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.benoitmanagement.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed"
+      ],
+      "answer": "Yes. Benoit Management operates in compliance with all applicable Florida laws and industry regulations governing property management services."
+    },
+    {
+      "id": "t6",
+      "source": "https://www.benoitmanagement.com/tenant-faq",
+      "questions": [
+        "I found a property I want to rent. How do I apply?"
+      ],
+      "keywords": [
+        "found",
+        "want",
+        "rent",
+        "apply",
+        "found want",
+        "want rent",
+        "rent apply",
+        "pay rent",
+        "rent payment",
+        "application"
+      ],
+      "answer": "Applications are submitted online. To be considered, applicants must complete the application, pay any required application fees, and provide all requested documentation, such as proof of income and valid identification."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.benoitmanagement.com/owner-faq",
+      "questions": [
+        "Can I reach you after hours?"
+      ],
+      "keywords": [
+        "reach",
+        "after",
+        "hours",
+        "reach after",
+        "after hours"
+      ],
+      "answer": "Yes. Emergency maintenance requests are addressed outside of normal business hours. Non-emergency questions and general inquiries are handled during regular office hours."
+    },
+    {
+      "id": "t7",
+      "source": "https://www.benoitmanagement.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay",
+        "rent",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Rent payment options vary by property. Most residents can pay online through the tenant portal. Additional payment methods, if available, will be outlined in your lease agreement or resident portal."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.benoitmanagement.com/owner-faq",
+      "questions": [
+        "Can rental income be deposited directly into my account?"
+      ],
+      "keywords": [
+        "rental",
+        "income",
+        "deposited",
+        "directly",
+        "account",
+        "rental income",
+        "income deposited",
+        "deposited directly",
+        "directly account",
+        "pay rent",
+        "rent payment",
+        "security deposit"
+      ],
+      "answer": "Yes. Owner distributions are typically made through secure direct deposit (ACH), making it fast and convenient to receive your rental income."
+    },
+    {
+      "id": "t8",
+      "source": "https://www.benoitmanagement.com/tenant-faq",
+      "questions": [
+        "I want to get a pet. What should I do?"
+      ],
+      "keywords": [
+        "want",
+        "pet",
+        "want pet",
+        "pets",
+        "dog",
+        "cat",
+        "pet policy"
+      ],
+      "answer": "Review your lease agreement and contact Benoit Management before bringing a pet into the property. Pet policies vary by property and may include breed or weight restrictions, pet fees, deposits, or monthly pet rent."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "Can you hold a property before I apply?",
+    "What services do you offer as a property management company?",
+    "Do I pay first month's rent, last month's rent, and a security deposit?"
+  ],
+  "selfTests": [
+    [
+      "can you hold a property before i apply",
+      "faq:t1"
+    ],
+    [
+      "what services do you offer as a property management company",
+      "faq:o1"
+    ],
+    [
+      "do i pay first month's rent, last month's rent, and a security deposit",
+      "faq:t2"
+    ],
+    [
+      "how do you screen potential tenants",
+      "faq:o2"
+    ],
+    [
+      "how old do i have to be to apply",
+      "faq:t3"
+    ],
+    [
+      "how do you handle property maintenance and repairs",
+      "faq:o3"
+    ],
+    [
+      "is the security deposit refundable",
+      "faq:t4"
+    ],
+    [
+      "am i required to accept section 8 tenants",
+      "faq:o4"
+    ],
+    [
+      "who needs a cosigner",
+      "faq:t5"
+    ],
+    [
+      "are you licensed",
+      "faq:o5"
+    ],
+    [
+      "i found a property i want to rent. how do i apply",
+      "faq:t6"
+    ],
+    [
+      "can i reach you after hours",
+      "faq:o6"
+    ],
+    [
+      "how do i pay rent",
+      "faq:t7"
+    ],
+    [
+      "can rental income be deposited directly into my account",
+      "faq:o7"
+    ],
+    [
+      "i want to get a pet. what should i do",
+      "faq:t8"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}

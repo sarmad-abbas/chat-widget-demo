@@ -1,0 +1,291 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Red Bricks Property Management (unofficial demo)",
+  "brandColor": "#b91c1c",
+  "handoff": "email",
+  "contactEmail": "rentals@redbricksproperties.com",
+  "phoneDisplay": "980.946.6773",
+  "phoneNumber": "+19809466773",
+  "address": "2101 Sardis Rd N, STE 211, Charlotte, NC 28227",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Red Bricks Property Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9:00am-6:00pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "8:00am-5:00pm"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "o1",
+      "source": "https://www.redbricksproperties.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed"
+      ],
+      "answer": "Yes. Red Bricks Property Management is a fully licensed property management company and operates in full compliance with all applicable industry standards and legal requirements."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.redbricksproperties.com/owner-faq",
+      "questions": [
+        "Can I reach you after hours?"
+      ],
+      "keywords": [
+        "reach",
+        "after",
+        "hours",
+        "reach after",
+        "after hours"
+      ],
+      "answer": "Absolutely. We provide an emergency contact line for urgent situations. Non-emergency inquiries will be addressed during regular business hours."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.redbricksproperties.com/owner-faq",
+      "questions": [
+        "Can you deposit rent proceeds directly into my account?"
+      ],
+      "keywords": [
+        "deposit",
+        "rent",
+        "proceeds",
+        "directly",
+        "account",
+        "deposit rent",
+        "rent proceeds",
+        "proceeds directly",
+        "directly account",
+        "security deposit",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Yes, we offer direct deposit to ensure timely, secure transfers of your rental income."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.redbricksproperties.com/owner-faq",
+      "questions": [
+        "Do I get to review or sign the lease?"
+      ],
+      "keywords": [
+        "review",
+        "sign",
+        "lease",
+        "review sign",
+        "sign lease"
+      ],
+      "answer": "Owners are welcome to review the lease agreement prior to execution. Our team typically handles the lease signing process on your behalf for efficiency, unless otherwise requested."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.redbricksproperties.com/owner-faq",
+      "questions": [
+        "Do you also sell real estate?"
+      ],
+      "keywords": [
+        "real",
+        "estate",
+        "real estate"
+      ],
+      "answer": "Yes — we also assist with buying and selling real estate. In addition to property management, I am a full-time licensed real estate agent specializing in residential properties."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.redbricksproperties.com/owner-faq",
+      "questions": [
+        "How and when do I receive my rental income?"
+      ],
+      "keywords": [
+        "receive",
+        "rental",
+        "income",
+        "receive rental",
+        "rental income",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "If tenants pay rent on or before the 5th of the month, owner disbursements are issued between the 10th and 15th. This timing allows for the standard three to five business days processing period for online rent payments to clear into our trust account."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.redbricksproperties.com/owner-faq",
+      "questions": [
+        "How is rent collected from tenants?"
+      ],
+      "keywords": [
+        "rent",
+        "collected",
+        "tenants",
+        "rent collected",
+        "collected tenants",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "We accept rent through multiple convenient options, including online payments via the tenant portal. All payments are tracked and processed promptly. Late payments are handled according to the lease agreement."
+    },
+    {
+      "id": "o8",
+      "source": "https://www.redbricksproperties.com/owner-faq",
+      "questions": [
+        "How long are your lease terms?"
+      ],
+      "keywords": [
+        "long",
+        "lease",
+        "terms",
+        "long lease",
+        "lease terms"
+      ],
+      "answer": "Standard lease terms are usually 12-24 months, but we can customize lease lengths to align with owner preferences and local market demand."
+    },
+    {
+      "id": "o9",
+      "source": "https://www.redbricksproperties.com/owner-faq",
+      "questions": [
+        "How much security deposit do you require from tenants?"
+      ],
+      "keywords": [
+        "security",
+        "deposit",
+        "require",
+        "tenants",
+        "security deposit",
+        "deposit require",
+        "require tenants"
+      ],
+      "answer": "Security deposits are determined based on market standards, tenant qualifications, and legal guidelines. In most cases, we collect a deposit equal to one to two months’ rent, depending on the strength of the application and risk factors. We ensure all deposit amounts comply with applicable state regulations."
+    },
+    {
+      "id": "o10",
+      "source": "https://www.redbricksproperties.com/owner-faq",
+      "questions": [
+        "How soon can you start managing my property?"
+      ],
+      "keywords": [
+        "soon",
+        "start",
+        "managing",
+        "soon start",
+        "start managing"
+      ],
+      "answer": "We can begin as soon as the management agreement is signed and the property is ready for marketing or occupancy."
+    },
+    {
+      "id": "o11",
+      "source": "https://www.redbricksproperties.com/owner-faq",
+      "questions": [
+        "What types of properties do you manage?"
+      ],
+      "keywords": [
+        "types",
+        "manage",
+        "types manage"
+      ],
+      "answer": "Our portfolio includes single-family homes, townhomes and condominiums."
+    },
+    {
+      "id": "o12",
+      "source": "https://www.redbricksproperties.com/owner-faq",
+      "questions": [
+        "What kind of reports will I receive, and how often?"
+      ],
+      "keywords": [
+        "kind",
+        "reports",
+        "receive",
+        "often",
+        "kind reports",
+        "reports receive",
+        "receive often",
+        "statements"
+      ],
+      "answer": "You’ll receive detailed monthly financial statements, including income, expenses, and maintenance summaries. Additional reports can be provided upon request."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "Are you licensed?",
+    "Can I reach you after hours?",
+    "Can you deposit rent proceeds directly into my account?"
+  ],
+  "selfTests": [
+    [
+      "are you licensed",
+      "faq:o1"
+    ],
+    [
+      "can i reach you after hours",
+      "faq:o2"
+    ],
+    [
+      "can you deposit rent proceeds directly into my account",
+      "faq:o3"
+    ],
+    [
+      "do i get to review or sign the lease",
+      "faq:o4"
+    ],
+    [
+      "do you also sell real estate",
+      "faq:o5"
+    ],
+    [
+      "how and when do i receive my rental income",
+      "faq:o6"
+    ],
+    [
+      "how is rent collected from tenants",
+      "faq:o7"
+    ],
+    [
+      "how long are your lease terms",
+      "faq:o8"
+    ],
+    [
+      "how much security deposit do you require from tenants",
+      "faq:o9"
+    ],
+    [
+      "how soon can you start managing my property",
+      "faq:o10"
+    ],
+    [
+      "what types of properties do you manage",
+      "faq:o11"
+    ],
+    [
+      "what kind of reports will i receive, and how often",
+      "faq:o12"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Dillon Realty (unofficial demo)",
+  "brandColor": "#1e40af",
+  "handoff": "email",
+  "contactEmail": "info@dillon-realty.com",
+  "phoneDisplay": "847.496.3350",
+  "phoneNumber": "+18474963350",
+  "address": "135 N. Greenleaf St., Suite 212, Gurnee, IL 60031",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Dillon Realty website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9:00am-5:00pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "By appointment only"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "t1",
+      "source": "https://www.dillon-realty.com/tenant-faq",
+      "questions": [
+        "Can you hold a place before I apply?"
+      ],
+      "keywords": [
+        "hold",
+        "place",
+        "before",
+        "apply",
+        "hold place",
+        "place before",
+        "before apply",
+        "reserve",
+        "application"
+      ],
+      "answer": "Sorry, we cannot hold a rental until the application has been approved, the lease has been signed and the security deposit has been paid."
+    },
+    {
+      "id": "o1",
+      "source": "https://www.dillon-realty.com/owner-faq",
+      "questions": [
+        "Am I required to make my property available to Section 8?"
+      ],
+      "keywords": [
+        "required",
+        "make",
+        "available",
+        "section",
+        "required make",
+        "make available",
+        "available section",
+        "section 8",
+        "voucher"
+      ],
+      "answer": "The State of IL prohibits discrimination on the basis of source of income; therefore, applicants with Section 8 vouchers are welcome to apply for any of our listings."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.dillon-realty.com/tenant-faq",
+      "questions": [
+        "Do I pay the first month’s rent and last month’s rent with my security deposit?"
+      ],
+      "keywords": [
+        "pay",
+        "first",
+        "month",
+        "rent",
+        "last",
+        "security",
+        "deposit",
+        "pay first",
+        "first month",
+        "month rent",
+        "rent last",
+        "last month"
+      ],
+      "answer": "No. When you are approved, we ask you to pay the security deposit and sign the lease to take the rental off the market. When you receive keys and move in, you will pay prorated rent (if applicable) for the month of move-in, plus the following month’s rent if your move-in occurs on the 21st of the month or later."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.dillon-realty.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed"
+      ],
+      "answer": "Yes; we are licensed in the state of IL and plan to expand to WI soon."
+    },
+    {
+      "id": "t3",
+      "source": "https://www.dillon-realty.com/tenant-faq",
+      "questions": [
+        "How old do you have to be to apply?"
+      ],
+      "keywords": [
+        "old",
+        "apply",
+        "old apply",
+        "application"
+      ],
+      "answer": "Anyone signing an enforceable legal document in the state of IL must be at least 18 years of age; therefore, all applicants must be 18 or older."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.dillon-realty.com/owner-faq",
+      "questions": [
+        "Can I reach you after hours?"
+      ],
+      "keywords": [
+        "reach",
+        "after",
+        "hours",
+        "reach after",
+        "after hours"
+      ],
+      "answer": "You can reach our emergency line outside of normal business hours."
+    },
+    {
+      "id": "t4",
+      "source": "https://www.dillon-realty.com/tenant-faq",
+      "questions": [
+        "Is the deposit refundable?"
+      ],
+      "keywords": [
+        "deposit",
+        "refundable",
+        "deposit refundable",
+        "security deposit"
+      ],
+      "answer": "The security deposit is refundable less damages and/or cleaning charges."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.dillon-realty.com/owner-faq",
+      "questions": [
+        "Can you put the money directly into my account?"
+      ],
+      "keywords": [
+        "put",
+        "money",
+        "directly",
+        "account",
+        "put money",
+        "money directly",
+        "directly account"
+      ],
+      "answer": "Yes! When the month closes, we’ll send your owner draw via EFT."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.dillon-realty.com/tenant-faq",
+      "questions": [
+        "Who needs a cosigner?"
+      ],
+      "keywords": [
+        "needs",
+        "cosigner",
+        "needs cosigner",
+        "co-signer",
+        "guarantor"
+      ],
+      "answer": "Applicants who are conditionally approved may use cosigners. Cosigners must complete the rental application as well."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.dillon-realty.com/owner-faq",
+      "questions": [
+        "Do I get to see the lease or sign it?"
+      ],
+      "keywords": [
+        "see",
+        "lease",
+        "sign",
+        "see lease",
+        "lease sign"
+      ],
+      "answer": "Yes - we provide you with access to leases and other important documents via a shared folder. Dillon Realty signs the lease on behalf of the owner."
+    },
+    {
+      "id": "t6",
+      "source": "https://www.dillon-realty.com/tenant-faq",
+      "questions": [
+        "You have a property I want to rent. How do I apply?"
+      ],
+      "keywords": [
+        "want",
+        "rent",
+        "apply",
+        "want rent",
+        "rent apply",
+        "pay rent",
+        "rent payment",
+        "application"
+      ],
+      "answer": "You may apply online at dillonrealty.findigs.com."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.dillon-realty.com/owner-faq",
+      "questions": [
+        "How and when do I get my checks?"
+      ],
+      "keywords": [
+        "checks"
+      ],
+      "answer": "Our accounting month runs from the 18th to the 17th. After we close our month out on the 17th, we’ll send your owner statement via email and your owner draw via EFT between the 17th & 20th of the month."
+    },
+    {
+      "id": "t7",
+      "source": "https://www.dillon-realty.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay",
+        "rent",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Rent can be paid in the following ways: - Online via the resident portal - Cash payment at local retailers (contact us for more information) - Check, Money Order, Cashier’s Check - Cash paid at the management office."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.dillon-realty.com/owner-faq",
+      "questions": [
+        "How is rent collection handled?"
+      ],
+      "keywords": [
+        "rent",
+        "collection",
+        "handled",
+        "rent collection",
+        "collection handled",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Rent collection is handled via Buildium (our property management software) and its integration with a few other platforms for enhancement. We accept payments in a multitude of ways for resident convenience. All payments are recorded in Buildium and are reflected in your owner client reports."
+    },
+    {
+      "id": "t8",
+      "source": "https://www.dillon-realty.com/tenant-faq",
+      "questions": [
+        "I want to move out, but my roommate wants to stay. What should I do?"
+      ],
+      "keywords": [
+        "want",
+        "move",
+        "but",
+        "roommate",
+        "wants",
+        "stay",
+        "want move",
+        "move but",
+        "but roommate",
+        "roommate wants",
+        "wants stay",
+        "move out"
+      ],
+      "answer": "Please contact us at 847.496.3350 or at info@dillon-realty.com so we can come up with a solution."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "Can you hold a place before I apply?",
+    "Am I required to make my property available to Section 8?",
+    "Do I pay the first month’s rent and last month’s rent with my security deposit?"
+  ],
+  "selfTests": [
+    [
+      "can you hold a place before i apply",
+      "faq:t1"
+    ],
+    [
+      "am i required to make my property available to section 8",
+      "faq:o1"
+    ],
+    [
+      "do i pay the first month’s rent and last month’s rent with my security deposit",
+      "faq:t2"
+    ],
+    [
+      "are you licensed",
+      "faq:o2"
+    ],
+    [
+      "how old do you have to be to apply",
+      "faq:t3"
+    ],
+    [
+      "can i reach you after hours",
+      "faq:o3"
+    ],
+    [
+      "is the deposit refundable",
+      "faq:t4"
+    ],
+    [
+      "can you put the money directly into my account",
+      "faq:o4"
+    ],
+    [
+      "who needs a cosigner",
+      "faq:t5"
+    ],
+    [
+      "do i get to see the lease or sign it",
+      "faq:o5"
+    ],
+    [
+      "you have a property i want to rent. how do i apply",
+      "faq:t6"
+    ],
+    [
+      "how and when do i get my checks",
+      "faq:o6"
+    ],
+    [
+      "how do i pay rent",
+      "faq:t7"
+    ],
+    [
+      "how is rent collection handled",
+      "faq:o7"
+    ],
+    [
+      "i want to move out, but my roommate wants to stay. what should i do",
+      "faq:t8"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}

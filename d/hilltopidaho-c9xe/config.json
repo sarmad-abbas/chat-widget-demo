@@ -1,0 +1,345 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Hilltop Property Management (unofficial demo)",
+  "brandColor": "#4d7c0f",
+  "handoff": "email",
+  "contactEmail": "info@hilltopidaho.com",
+  "phoneDisplay": "208.922.0894",
+  "phoneNumber": "+12089220894",
+  "address": "109 14th Ave S, Nampa, ID 83651",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Hilltop Property Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "8am-5pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "By appointment only"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "t1",
+      "source": "https://www.hilltopidaho.com/tenant-faq",
+      "questions": [
+        "Can Hilltop Property Management hold a rental home in Boise before I apply?"
+      ],
+      "keywords": [
+        "hilltop",
+        "management",
+        "hold",
+        "rental",
+        "home",
+        "boise",
+        "before",
+        "apply",
+        "hilltop management",
+        "management hold",
+        "hold rental",
+        "rental home"
+      ],
+      "answer": "Boise rental homes managed by Hilltop Property Management are leased on a first-approved basis once a completed application and required fees are submitted. We recommend applying promptly, as well-priced homes in the Boise market can lease quickly."
+    },
+    {
+      "id": "o1",
+      "source": "https://www.hilltopidaho.com/owner-faq",
+      "questions": [
+        "What services do you offer as a property management company?"
+      ],
+      "keywords": [
+        "services",
+        "offer",
+        "management",
+        "company",
+        "services offer",
+        "offer management",
+        "management company"
+      ],
+      "answer": "Hilltop Property Management provides full-service property management in Boise, including tenant screening, rent collection, maintenance coordination, lease preparation, marketing, and detailed financial reporting."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.hilltopidaho.com/tenant-faq",
+      "questions": [
+        "Do I pay first and last month’s rent with my security deposit?"
+      ],
+      "keywords": [
+        "pay",
+        "first",
+        "last",
+        "month",
+        "rent",
+        "security",
+        "deposit",
+        "pay first",
+        "first last",
+        "last month",
+        "month rent",
+        "rent security"
+      ],
+      "answer": "Move-in costs for Boise rental properties typically include the first month’s rent and a security deposit. Some homes may also require last month’s rent depending on the owner’s lease terms."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.hilltopidaho.com/owner-faq",
+      "questions": [
+        "How do you screen potential tenants?"
+      ],
+      "keywords": [
+        "screen",
+        "potential",
+        "tenants",
+        "screen potential",
+        "potential tenants",
+        "screening",
+        "background check",
+        "credit check"
+      ],
+      "answer": "We focus on placing the right tenant, not just the fastest one. Our comprehensive screening process includes credit reports, employment and income verification, debt-to-income analysis, eviction history checks, criminal background screening, and landlord references to reduce risk and protect your Boise rental property."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.hilltopidaho.com/owner-faq",
+      "questions": [
+        "How do you handle property maintenance and repairs?"
+      ],
+      "keywords": [
+        "handle",
+        "maintenance",
+        "repairs",
+        "handle maintenance",
+        "maintenance repairs",
+        "repair",
+        "maintenance request",
+        "fix"
+      ],
+      "answer": "Tenants submit maintenance requests through a secure 24/7 online portal, allowing for prompt response and coordination. We work with trusted, licensed vendors and provide transparent billing, with monthly repair documentation available through your Owner Portal."
+    },
+    {
+      "id": "t4",
+      "source": "https://www.hilltopidaho.com/tenant-faq",
+      "questions": [
+        "Is the security deposit refundable?"
+      ],
+      "keywords": [
+        "security",
+        "deposit",
+        "refundable",
+        "security deposit",
+        "deposit refundable"
+      ],
+      "answer": "Security deposits are refundable if the property is returned in good condition and all lease terms are fulfilled. Deductions may apply for unpaid rent, excessive damage, or required cleaning beyond normal wear and tear."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.hilltopidaho.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed"
+      ],
+      "answer": "Yes, Hilltop Property Management is fully licensed and operates in compliance with Idaho real estate laws and professional standards. Our team is committed to ethical, knowledgeable property management practices."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.hilltopidaho.com/tenant-faq",
+      "questions": [
+        "Who needs a cosigner?"
+      ],
+      "keywords": [
+        "needs",
+        "cosigner",
+        "needs cosigner",
+        "co-signer",
+        "guarantor"
+      ],
+      "answer": "A cosigner may be required if an applicant does not meet income, credit, or rental history standards. The cosigner must qualify financially and agree to guarantee the lease."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.hilltopidaho.com/owner-faq",
+      "questions": [
+        "Can I reach you after hours?"
+      ],
+      "keywords": [
+        "reach",
+        "after",
+        "hours",
+        "reach after",
+        "after hours"
+      ],
+      "answer": "We provide emergency support for urgent property issues outside regular business hours. Routine inquiries are handled during normal office hours to ensure proper follow-up."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.hilltopidaho.com/owner-faq",
+      "questions": [
+        "Can you deposit rental income directly into my account?"
+      ],
+      "keywords": [
+        "deposit",
+        "rental",
+        "income",
+        "directly",
+        "account",
+        "deposit rental",
+        "rental income",
+        "income directly",
+        "directly account",
+        "security deposit",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Yes, we offer ACH direct deposit for owner disbursements. This ensures timely and secure transfer of your rental income each month."
+    },
+    {
+      "id": "t7",
+      "source": "https://www.hilltopidaho.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay",
+        "rent",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Hilltop Property Management offers secure online rent payments through a tenant portal for convenience and reliability. Additional approved payment methods may vary by property."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.hilltopidaho.com/owner-faq",
+      "questions": [
+        "Do I get to see or sign the lease?"
+      ],
+      "keywords": [
+        "see",
+        "sign",
+        "lease",
+        "see sign",
+        "sign lease"
+      ],
+      "answer": "Owners may review the lease agreement before execution. As your Boise property manager, we handle lease preparation and signing unless otherwise requested."
+    },
+    {
+      "id": "t8",
+      "source": "https://www.hilltopidaho.com/tenant-faq",
+      "questions": [
+        "What should I do if I want to get a pet?"
+      ],
+      "keywords": [
+        "want",
+        "pet",
+        "want pet",
+        "pets",
+        "dog",
+        "cat",
+        "pet policy"
+      ],
+      "answer": "Review your lease agreement and contact Hilltop Property Management before bringing a pet into your Boise rental home. Approval, breed restrictions, deposits, or monthly pet rent may apply."
+    },
+    {
+      "id": "o8",
+      "source": "https://www.hilltopidaho.com/owner-faq",
+      "questions": [
+        "Do you sell real estate too?"
+      ],
+      "keywords": [
+        "real",
+        "estate",
+        "real estate"
+      ],
+      "answer": "While we specialize in property management in Boise and the Treasure Valley, we can discuss available real estate services if you are considering buying or selling. Our goal is to support your overall investment strategy."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "Can Hilltop Property Management hold a rental home in Boise before I apply?",
+    "What services do you offer as a property management company?",
+    "Do I pay first and last month’s rent with my security deposit?"
+  ],
+  "selfTests": [
+    [
+      "can hilltop property management hold a rental home in boise before i apply",
+      "faq:t1"
+    ],
+    [
+      "what services do you offer as a property management company",
+      "faq:o1"
+    ],
+    [
+      "do i pay first and last month’s rent with my security deposit",
+      "faq:t2"
+    ],
+    [
+      "how do you screen potential tenants",
+      "faq:o2"
+    ],
+    [
+      "how do you handle property maintenance and repairs",
+      "faq:o3"
+    ],
+    [
+      "is the security deposit refundable",
+      "faq:t4"
+    ],
+    [
+      "are you licensed",
+      "faq:o4"
+    ],
+    [
+      "who needs a cosigner",
+      "faq:t5"
+    ],
+    [
+      "can i reach you after hours",
+      "faq:o5"
+    ],
+    [
+      "can you deposit rental income directly into my account",
+      "faq:o6"
+    ],
+    [
+      "how do i pay rent",
+      "faq:t7"
+    ],
+    [
+      "do i get to see or sign the lease",
+      "faq:o7"
+    ],
+    [
+      "what should i do if i want to get a pet",
+      "faq:t8"
+    ],
+    [
+      "do you sell real estate too",
+      "faq:o8"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}

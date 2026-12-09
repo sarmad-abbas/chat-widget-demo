@@ -1,0 +1,370 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Property Depot Realty (unofficial demo)",
+  "brandColor": "#9f1239",
+  "handoff": "email",
+  "contactEmail": "info@propertydepotrealty.com",
+  "phoneDisplay": "916.720.2556",
+  "phoneNumber": "+19167202556",
+  "address": "9245 Laguna Springs Drive, Ste 200, Elk Grove, CA 95758",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Property Depot Realty website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "9am-5pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "By appointment only"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "t1",
+      "source": "https://www.propertydepotrealty.com/tenant-faq",
+      "questions": [
+        "Can you hold a property before I apply?"
+      ],
+      "keywords": [
+        "hold",
+        "before",
+        "apply",
+        "hold before",
+        "before apply",
+        "reserve",
+        "application"
+      ],
+      "answer": "We rent homes on a first-come, first-served basis with completed applications and required fees. To secure a rental, we recommend applying as soon as possible."
+    },
+    {
+      "id": "o1",
+      "source": "https://www.propertydepotrealty.com/owner-faq",
+      "questions": [
+        "Am I required to accept Section 8 tenants?"
+      ],
+      "keywords": [
+        "required",
+        "accept",
+        "section",
+        "tenants",
+        "required accept",
+        "accept section",
+        "section tenants",
+        "section 8",
+        "voucher"
+      ],
+      "answer": "Unless required by local laws, you are not obligated to accept Section 8 housing vouchers. We recommend reviewing current regulations in your area."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.propertydepotrealty.com/tenant-faq",
+      "questions": [
+        "What payments are due before move-in?"
+      ],
+      "keywords": [
+        "payments",
+        "due",
+        "before",
+        "move",
+        "payments due",
+        "due before",
+        "before move",
+        "move out",
+        "moving out"
+      ],
+      "answer": "Typically, tenants are required to pay the first month’s rent and a security deposit prior to move-in. In some cases, last month’s rent may also be required—this depends on the specific property."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.propertydepotrealty.com/owner-faq",
+      "questions": [
+        "Is Property Depot Realty a licensed property management company?"
+      ],
+      "keywords": [
+        "depot",
+        "realty",
+        "licensed",
+        "management",
+        "company",
+        "depot realty",
+        "realty licensed",
+        "licensed management",
+        "management company"
+      ],
+      "answer": "Yes, we are fully licensed and comply with all industry standards and legal requirements to protect you and your investment."
+    },
+    {
+      "id": "t3",
+      "source": "https://www.propertydepotrealty.com/tenant-faq",
+      "questions": [
+        "How old do I need to be to apply?"
+      ],
+      "keywords": [
+        "old",
+        "need",
+        "apply",
+        "old need",
+        "need apply",
+        "application"
+      ],
+      "answer": "All applicants must be at least 18 years old or legally able to enter into a lease agreement."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.propertydepotrealty.com/owner-faq",
+      "questions": [
+        "Can I contact you after business hours?"
+      ],
+      "keywords": [
+        "contact",
+        "after",
+        "business",
+        "hours",
+        "contact after",
+        "after business",
+        "business hours"
+      ],
+      "answer": "Yes. For urgent matters, we provide an emergency contact. General inquiries are addressed during regular business hours."
+    },
+    {
+      "id": "t4",
+      "source": "https://www.propertydepotrealty.com/tenant-faq",
+      "questions": [
+        "Is the security deposit refundable?"
+      ],
+      "keywords": [
+        "security",
+        "deposit",
+        "refundable",
+        "security deposit",
+        "deposit refundable"
+      ],
+      "answer": "Yes. Your deposit is refundable, provided the property is left in good condition beyond normal wear and tear and all lease obligations are met. Deductions may be made for damages, unpaid rent, or cleaning costs."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.propertydepotrealty.com/owner-faq",
+      "questions": [
+        "Do you offer direct deposit for rental income?"
+      ],
+      "keywords": [
+        "offer",
+        "direct",
+        "deposit",
+        "rental",
+        "income",
+        "offer direct",
+        "direct deposit",
+        "deposit rental",
+        "rental income",
+        "security deposit",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Absolutely. We provide direct deposit services to ensure you receive your rental payments promptly and securely."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.propertydepotrealty.com/tenant-faq",
+      "questions": [
+        "When is a cosigner needed?"
+      ],
+      "keywords": [
+        "cosigner",
+        "needed",
+        "cosigner needed",
+        "co-signer",
+        "guarantor"
+      ],
+      "answer": "A cosigner may be required if an applicant doesn’t meet the credit, income, or rental history criteria. Cosigners must meet financial qualifications and sign a guarantor agreement."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.propertydepotrealty.com/owner-faq",
+      "questions": [
+        "Will I be involved in the lease signing process?"
+      ],
+      "keywords": [
+        "involved",
+        "lease",
+        "signing",
+        "process",
+        "involved lease",
+        "lease signing",
+        "signing process"
+      ],
+      "answer": "Owners are welcome to review the lease agreement before signing. We typically handle the lease execution on your behalf unless you prefer otherwise."
+    },
+    {
+      "id": "t6",
+      "source": "https://www.propertydepotrealty.com/tenant-faq",
+      "questions": [
+        "How do I apply for a property I’m interested in?"
+      ],
+      "keywords": [
+        "apply",
+        "interested",
+        "apply interested",
+        "application"
+      ],
+      "answer": "You can apply online through our website. A completed application, supporting documents (such as ID and proof of income), and the application fee are required."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.propertydepotrealty.com/owner-faq",
+      "questions": [
+        "Do you also handle real estate sales?"
+      ],
+      "keywords": [
+        "handle",
+        "real",
+        "estate",
+        "sales",
+        "handle real",
+        "real estate",
+        "estate sales"
+      ],
+      "answer": "While our core focus is property management, we can discuss sales services and connect you with trusted professionals if you're looking to buy or sell."
+    },
+    {
+      "id": "t7",
+      "source": "https://www.propertydepotrealty.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay",
+        "rent",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Rent can be paid through our secure online tenant portal, which is available 24/7. We also offer other payment options as needed, such as bank transfers or checks."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.propertydepotrealty.com/owner-faq",
+      "questions": [
+        "When and how do I receive my payments?"
+      ],
+      "keywords": [
+        "receive",
+        "payments",
+        "receive payments"
+      ],
+      "answer": "Owner distributions are processed on a regular schedule, typically via direct deposit, once rent has been collected and any applicable expenses deducted."
+    },
+    {
+      "id": "t8",
+      "source": "https://www.propertydepotrealty.com/tenant-faq",
+      "questions": [
+        "Can I get a pet while renting?"
+      ],
+      "keywords": [
+        "pet",
+        "while",
+        "renting",
+        "pet while",
+        "while renting",
+        "pets",
+        "dog",
+        "cat",
+        "pet policy",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Check your lease agreement first and contact us for approval. Some properties allow pets with an additional pet deposit or monthly pet rent, while others may have restrictions or prohibitions."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "Can you hold a property before I apply?",
+    "Am I required to accept Section 8 tenants?",
+    "What payments are due before move-in?"
+  ],
+  "selfTests": [
+    [
+      "can you hold a property before i apply",
+      "faq:t1"
+    ],
+    [
+      "am i required to accept section 8 tenants",
+      "faq:o1"
+    ],
+    [
+      "what payments are due before move-in",
+      "faq:t2"
+    ],
+    [
+      "is property depot realty a licensed property management company",
+      "faq:o2"
+    ],
+    [
+      "how old do i need to be to apply",
+      "faq:t3"
+    ],
+    [
+      "can i contact you after business hours",
+      "faq:o3"
+    ],
+    [
+      "is the security deposit refundable",
+      "faq:t4"
+    ],
+    [
+      "do you offer direct deposit for rental income",
+      "faq:o4"
+    ],
+    [
+      "when is a cosigner needed",
+      "faq:t5"
+    ],
+    [
+      "will i be involved in the lease signing process",
+      "faq:o5"
+    ],
+    [
+      "how do i apply for a property i’m interested in",
+      "faq:t6"
+    ],
+    [
+      "do you also handle real estate sales",
+      "faq:o6"
+    ],
+    [
+      "how do i pay rent",
+      "faq:t7"
+    ],
+    [
+      "when and how do i receive my payments",
+      "faq:o7"
+    ],
+    [
+      "can i get a pet while renting",
+      "faq:t8"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}

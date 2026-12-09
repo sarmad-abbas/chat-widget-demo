@@ -1,0 +1,260 @@
+{
+  "unofficialDemo": true,
+  "businessName": "OneLoop Property Management (unofficial demo)",
+  "brandColor": "#0369a1",
+  "handoff": "email",
+  "contactEmail": "info@oneloopmanagement.com",
+  "phoneDisplay": "619.881.0143",
+  "phoneNumber": "+16198810143",
+  "address": "2538 Alpine Blvd, Alpine, CA 91901",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the OneLoop Property Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "8:30am-4:30pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "By appointment only"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "o1",
+      "source": "https://www.oneloopmanagement.com/owner-faq",
+      "questions": [
+        "Am I required to make my property available to Section 8?"
+      ],
+      "keywords": [
+        "required",
+        "make",
+        "available",
+        "section",
+        "required make",
+        "make available",
+        "available section",
+        "section 8",
+        "voucher"
+      ],
+      "answer": "As a professional property management company, we operate in full compliance with all California fair housing laws. Under state law, we do not discriminate based on an applicant's source of income, which includes government housing assistance programs like Section 8."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.oneloopmanagement.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed"
+      ],
+      "answer": "Yes, OneLoop Property Management operates in full compliance with all state and local regulations governing property management. Our team holds the necessary professional licenses and certifications required to manage properties in the jurisdictions where we operate."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.oneloopmanagement.com/owner-faq",
+      "questions": [
+        "Can I reach you after hours?"
+      ],
+      "keywords": [
+        "reach",
+        "after",
+        "hours",
+        "reach after",
+        "after hours"
+      ],
+      "answer": "Yes, we are available 24/7 to ensure that our property owners and tenants are well-supported at all times."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.oneloopmanagement.com/owner-faq",
+      "questions": [
+        "Can you put the money directly into my account?"
+      ],
+      "keywords": [
+        "put",
+        "money",
+        "directly",
+        "account",
+        "put money",
+        "money directly",
+        "directly account"
+      ],
+      "answer": "Yes, we send owner distributions directly to your designated bank account via ACH (Automated Clearing House). This ensures that your funds are processed securely, accurately, and on time."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.oneloopmanagement.com/owner-faq",
+      "questions": [
+        "Do I get to see the lease or sign it?"
+      ],
+      "keywords": [
+        "see",
+        "lease",
+        "sign",
+        "see lease",
+        "lease sign"
+      ],
+      "answer": "As a property owner, you will be provided with a Property Management Agreement for your review and signature to outline our professional services."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.oneloopmanagement.com/owner-faq",
+      "questions": [
+        "Do you sell real estate too?"
+      ],
+      "keywords": [
+        "real",
+        "estate",
+        "real estate"
+      ],
+      "answer": "Yes, we do. While our primary focus is property management, our team is a licensed California real estate broker (DRE License No. 02254632) and we are fully qualified to assist you with real estate sales."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.oneloopmanagement.com/owner-faq",
+      "questions": [
+        "How and when do I get my checks?"
+      ],
+      "keywords": [
+        "checks"
+      ],
+      "answer": "We process owner distributions between the 8th and 10th of each month. To ensure you receive your rental income as securely and efficiently as possible, all owner distributions are handled via ACH direct deposit."
+    },
+    {
+      "id": "o8",
+      "source": "https://www.oneloopmanagement.com/owner-faq",
+      "questions": [
+        "How is rent collection handled?"
+      ],
+      "keywords": [
+        "rent",
+        "collection",
+        "handled",
+        "rent collection",
+        "collection handled",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "We manage all rent collection through Rentvine, our secure property management platform. All funds are deposited into a dedicated Residential Trust Account to ensure the safety and proper handling of your money. Once funds are collected, we perform a thorough monthly reconciliation."
+    },
+    {
+      "id": "o9",
+      "source": "https://www.oneloopmanagement.com/owner-faq",
+      "questions": [
+        "How long of a lease do you sign?"
+      ],
+      "keywords": [
+        "long",
+        "lease",
+        "sign",
+        "long lease",
+        "lease sign"
+      ],
+      "answer": "We pride ourselves on being flexible to meet your needs! While we are happy to discuss options that work best for your property, we generally do not sign leases for less than 12 months. This helps us ensure long-term stability and consistent occupancy for your investment."
+    },
+    {
+      "id": "o11",
+      "source": "https://www.oneloopmanagement.com/owner-faq",
+      "questions": [
+        "How soon can you start managing my property?"
+      ],
+      "keywords": [
+        "soon",
+        "start",
+        "managing",
+        "soon start",
+        "start managing"
+      ],
+      "answer": "We can begin managing your property as soon as it is available. Once we send you the Property Management Agreement (PMA) and it is signed, we immediately take charge of all operations."
+    },
+    {
+      "id": "o12",
+      "source": "https://www.oneloopmanagement.com/owner-faq",
+      "questions": [
+        "What type of properties do you manage?"
+      ],
+      "keywords": [
+        "type",
+        "manage",
+        "type manage"
+      ],
+      "answer": "We manage a diverse portfolio of properties to meet the needs of various investors. Our expertise includes: Residential Properties: Including single-family homes and long-term rentals. Multi-Family Properties: Managing apartment complexes and multi-unit residences."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "Am I required to make my property available to Section 8?",
+    "Are you licensed?",
+    "Can I reach you after hours?"
+  ],
+  "selfTests": [
+    [
+      "am i required to make my property available to section 8",
+      "faq:o1"
+    ],
+    [
+      "are you licensed",
+      "faq:o2"
+    ],
+    [
+      "can i reach you after hours",
+      "faq:o3"
+    ],
+    [
+      "can you put the money directly into my account",
+      "faq:o4"
+    ],
+    [
+      "do i get to see the lease or sign it",
+      "faq:o5"
+    ],
+    [
+      "do you sell real estate too",
+      "faq:o6"
+    ],
+    [
+      "how and when do i get my checks",
+      "faq:o7"
+    ],
+    [
+      "how is rent collection handled",
+      "faq:o8"
+    ],
+    [
+      "how long of a lease do you sign",
+      "faq:o9"
+    ],
+    [
+      "how soon can you start managing my property",
+      "faq:o11"
+    ],
+    [
+      "what type of properties do you manage",
+      "faq:o12"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}

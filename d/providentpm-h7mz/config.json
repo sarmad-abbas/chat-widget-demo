@@ -1,0 +1,361 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Provident Property Management (unofficial demo)",
+  "brandColor": "#334155",
+  "handoff": "email",
+  "contactEmail": "info@providentrentals.com",
+  "phoneDisplay": "(408) 995-5900",
+  "phoneNumber": "+14089955900",
+  "address": "1035 Minnesota Avenue, Suite C, San Jose, CA 95125",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Provident Property Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "8:30am-4:30pm"
+    },
+    {
+      "days": "Saturday-Sunday",
+      "time": "By appointment only"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "t1",
+      "source": "https://www.providentrentals.com/tenant-faq",
+      "questions": [
+        "Do you have a home for me?"
+      ],
+      "keywords": [
+        "home"
+      ],
+      "answer": "Provident Property Management has a broad portfolio of homes throughout Santa Clara County and the greater Silicon Valley. The homes we manage range from apartments (studio, one bedroom and two bedrooms) to condos, duplexes, fourplexes, and single family homes (from 800 to 5000 square feet)."
+    },
+    {
+      "id": "o1",
+      "source": "https://www.providentrentals.com/owner-faq",
+      "questions": [
+        "What needs to be done to my rental property before it is ready for rent?"
+      ],
+      "keywords": [
+        "needs",
+        "done",
+        "rental",
+        "before",
+        "ready",
+        "rent",
+        "needs done",
+        "done rental",
+        "rental before",
+        "before ready",
+        "ready rent",
+        "pay rent"
+      ],
+      "answer": "The better condition a home is in, the better quality tenant it will attract. The following are recommended steps to prepare your property: The carpets must be freshly cleaned and all debris and personal belongings removed from the house."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.providentrentals.com/tenant-faq",
+      "questions": [
+        "How do I apply?"
+      ],
+      "keywords": [
+        "apply",
+        "application"
+      ],
+      "answer": "Applications to rent are readily available from a variety of sources. There is one that can be easily downloaded in a PDF format from our website. Our showing agents always have applications handy and available for anyone viewing a property."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.providentrentals.com/owner-faq",
+      "questions": [
+        "How will you find tenants for my property?"
+      ],
+      "keywords": [
+        "find",
+        "tenants",
+        "find tenants"
+      ],
+      "answer": "Your property will be advertised on our website, and the listing is syndicated to many other national and local websites. It will also be posted on Craigslist regularly. The ads include specific information about the property, including a list of amenities, size and monthly rent."
+    },
+    {
+      "id": "t3",
+      "source": "https://www.providentrentals.com/tenant-faq",
+      "questions": [
+        "Who should apply?"
+      ],
+      "keywords": [
+        "apply",
+        "application"
+      ],
+      "answer": "All applicants interested in renting a home managed by Provident Property Management should apply. You may have attended an open house or showing and think that there were way too many better qualified applicants. Don’t be fooled; often, even when a lot of people show up to tour a home, few, if any, will submit an application."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.providentrentals.com/owner-faq",
+      "questions": [
+        "How long will it take to find a tenant?"
+      ],
+      "keywords": [
+        "long",
+        "take",
+        "find",
+        "tenant",
+        "long take",
+        "take find",
+        "find tenant"
+      ],
+      "answer": "There are a variety of factors that influence how long it will take to find a tenant for a particular property, including: location, property condition, market conditions, time of year, schools, amenities and pricing. We will be advising you on each of these factors and providing you with detailed feedback."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.providentrentals.com/owner-faq",
+      "questions": [
+        "What costs do the tenants pay upon move-in?"
+      ],
+      "keywords": [
+        "costs",
+        "tenants",
+        "pay",
+        "upon",
+        "move",
+        "costs tenants",
+        "tenants pay",
+        "pay upon",
+        "upon move",
+        "move out",
+        "moving out"
+      ],
+      "answer": "The move-in cost for a tenant is typically the equivalent of two months’ rent. This includes the first month’s rent plus a security deposit. In most cases, the tenant, upon move-in, will place all of the utilities in their own name."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.providentrentals.com/tenant-faq",
+      "questions": [
+        "How long does it take to process my application?"
+      ],
+      "keywords": [
+        "long",
+        "take",
+        "process",
+        "application",
+        "long take",
+        "take process",
+        "process application",
+        "apply",
+        "application fee"
+      ],
+      "answer": "Processing an application can take 1-3 days from the time a completed application, supporting documents, and payment are received in our office. Unfortunately, a significant part of the process depends on how easy it is to get a hold of the reference, employers and previous landlords whose contact information you’ve provided."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.providentrentals.com/owner-faq",
+      "questions": [
+        "Can I say that I do not want any pets or smokers in the house? How about children?"
+      ],
+      "keywords": [
+        "say",
+        "want",
+        "pets",
+        "smokers",
+        "house",
+        "children",
+        "say want",
+        "want pets",
+        "pets smokers",
+        "smokers house",
+        "house children",
+        "dog"
+      ],
+      "answer": "Pet owners are not a protected class. However, by eliminating them you are probably eliminating 65% of the people in the market for a rental house! Being open to pets makes your property available to more potential renters. Additional deposits for pets generally run $200.00 to $500.00."
+    },
+    {
+      "id": "t6",
+      "source": "https://www.providentrentals.com/tenant-faq",
+      "questions": [
+        "When can I move into my new home?"
+      ],
+      "keywords": [
+        "move",
+        "new",
+        "home",
+        "move new",
+        "new home",
+        "move out",
+        "moving out"
+      ],
+      "answer": "Once approved, a Tenant may be able to move into their new home as early as the day they are notified. Once you’ve been approved, we will offer you a lease and request that you come to our office to sign the lease, pay the security deposit and first month’s rent."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.providentrentals.com/owner-faq",
+      "questions": [
+        "What happens if the tenant does not pay rent on time?"
+      ],
+      "keywords": [
+        "happens",
+        "tenant",
+        "pay",
+        "rent",
+        "time",
+        "happens tenant",
+        "tenant pay",
+        "pay rent",
+        "rent time",
+        "rent payment"
+      ],
+      "answer": "Rents are due on the first day of the month and they are considered late after the fifth. More than 98% of our tenants pay their rent by the fifth of the month."
+    },
+    {
+      "id": "t7",
+      "source": "https://www.providentrentals.com/tenant-faq",
+      "questions": [
+        "When is rent due?"
+      ],
+      "keywords": [
+        "rent",
+        "due",
+        "rent due",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Rent is due on the first of each month. A LATE FEE WILL BE CHARGED when rent is not received by the close of business on the fifth of the month. The amount of the late fee is listed on your rental agreement. Our office is usually open five days per week. A mail slot is provided for after hours payments."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.providentrentals.com/owner-faq",
+      "questions": [
+        "When do I get my money each month?"
+      ],
+      "keywords": [
+        "money",
+        "each",
+        "month",
+        "money each",
+        "each month"
+      ],
+      "answer": "Rents are promptly deposited into the Trust Fund Account and the funds must clear their respective banks before we can begin disbursing funds. Statements to owners, along with their monthly disbursement proceeds, go out on or before the 15th of the month."
+    },
+    {
+      "id": "t8",
+      "source": "https://www.providentrentals.com/tenant-faq",
+      "questions": [
+        "Is there a security deposit required?"
+      ],
+      "keywords": [
+        "security",
+        "deposit",
+        "required",
+        "security deposit",
+        "deposit required"
+      ],
+      "answer": "Yes, all of our homes require a security deposit to assure proper care of the property and fulfillment of the terms of the rental agreement."
+    },
+    {
+      "id": "o8",
+      "source": "https://www.providentrentals.com/owner-faq",
+      "questions": [
+        "How am I protected if the tenant damages the property?"
+      ],
+      "keywords": [
+        "protected",
+        "tenant",
+        "damages",
+        "protected tenant",
+        "tenant damages"
+      ],
+      "answer": "A security deposit is taken at move-in in order to minimize the risk of tenant damage. Tenants who pass our screening criteria generally do not create any damages over the amount of the security deposit. Our screening process checks credit, eviction records, employment and rental history."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "Do you have a home for me?",
+    "What needs to be done to my rental property before it is ready for rent?",
+    "How do I apply?"
+  ],
+  "selfTests": [
+    [
+      "do you have a home for me",
+      "faq:t1"
+    ],
+    [
+      "what needs to be done to my rental property before it is ready for rent",
+      "faq:o1"
+    ],
+    [
+      "how do i apply",
+      "faq:t2"
+    ],
+    [
+      "how will you find tenants for my property",
+      "faq:o2"
+    ],
+    [
+      "who should apply",
+      "faq:t3"
+    ],
+    [
+      "how long will it take to find a tenant",
+      "faq:o3"
+    ],
+    [
+      "what costs do the tenants pay upon move-in",
+      "faq:o4"
+    ],
+    [
+      "how long does it take to process my application",
+      "faq:t5"
+    ],
+    [
+      "can i say that i do not want any pets or smokers in the house? how about children",
+      "faq:o5"
+    ],
+    [
+      "when can i move into my new home",
+      "faq:t6"
+    ],
+    [
+      "what happens if the tenant does not pay rent on time",
+      "faq:o6"
+    ],
+    [
+      "when is rent due",
+      "faq:t7"
+    ],
+    [
+      "when do i get my money each month",
+      "faq:o7"
+    ],
+    [
+      "is there a security deposit required",
+      "faq:t8"
+    ],
+    [
+      "how am i protected if the tenant damages the property",
+      "faq:o8"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}

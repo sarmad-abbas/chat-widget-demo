@@ -1,0 +1,345 @@
+{
+  "unofficialDemo": true,
+  "businessName": "Heyday Property Management (unofficial demo)",
+  "brandColor": "#b45309",
+  "handoff": "email",
+  "contactEmail": "info@heydaypropertymanagement.com",
+  "phoneDisplay": "208.398.3068",
+  "phoneNumber": "+12083983068",
+  "address": "1811 N. 25th St., Boise, ID 83702",
+  "launcherLabel": "Ask a question",
+  "subtitle": "Unofficial demo. Replies come from a fixed FAQ list.",
+  "welcome": "Hello! This is an unofficial demo built from the Heyday Property Management website. Ask about renting, fees, repairs or owner services, or leave an enquiry.",
+  "hours": [
+    {
+      "days": "Monday-Friday",
+      "time": "8am-5pm"
+    }
+  ],
+  "timeChips": [
+    "Weekday morning",
+    "Weekday afternoon",
+    "Not sure yet"
+  ],
+  "services": [],
+  "faqs": [
+    {
+      "id": "t1",
+      "source": "https://www.heydaypropertymanagement.com/tenant-faq",
+      "questions": [
+        "Can you hold a place before I apply?"
+      ],
+      "keywords": [
+        "hold",
+        "place",
+        "before",
+        "apply",
+        "hold place",
+        "place before",
+        "before apply",
+        "reserve",
+        "application"
+      ],
+      "answer": "Properties are typically rented on a first-come, first-served basis with a completed application and required fees. We recommend applying as soon as possible to secure a rental."
+    },
+    {
+      "id": "o1",
+      "source": "https://www.heydaypropertymanagement.com/owner-faq",
+      "questions": [
+        "Am I required to make my property available to Section 8?"
+      ],
+      "keywords": [
+        "required",
+        "make",
+        "available",
+        "section",
+        "required make",
+        "make available",
+        "available section",
+        "section 8",
+        "voucher"
+      ],
+      "answer": "Property owners are not required to accept Section 8 tenants unless local laws mandate it. We recommend checking applicable regulations in your area."
+    },
+    {
+      "id": "t2",
+      "source": "https://www.heydaypropertymanagement.com/tenant-faq",
+      "questions": [
+        "How old do you have to be to apply?"
+      ],
+      "keywords": [
+        "old",
+        "apply",
+        "old apply",
+        "application"
+      ],
+      "answer": "Applicants must be of legal age to enter into a lease agreement, which is typically 18 years or older."
+    },
+    {
+      "id": "o2",
+      "source": "https://www.heydaypropertymanagement.com/owner-faq",
+      "questions": [
+        "Are you licensed?"
+      ],
+      "keywords": [
+        "licensed"
+      ],
+      "answer": "While property management is not regulated in the state of Idaho, we have years of real estate experience including being licensed by the Division of Occupational and Professional Licenses."
+    },
+    {
+      "id": "t3",
+      "source": "https://www.heydaypropertymanagement.com/tenant-faq",
+      "questions": [
+        "Is the deposit refundable?"
+      ],
+      "keywords": [
+        "deposit",
+        "refundable",
+        "deposit refundable",
+        "security deposit"
+      ],
+      "answer": "Yes, security deposits are generally refundable, provided there is no damage beyond normal wear and tear and all lease terms are met. Deductions may apply for unpaid rent, damages, or cleaning fees."
+    },
+    {
+      "id": "o3",
+      "source": "https://www.heydaypropertymanagement.com/owner-faq",
+      "questions": [
+        "Can I reach you after hours?"
+      ],
+      "keywords": [
+        "reach",
+        "after",
+        "hours",
+        "reach after",
+        "after hours"
+      ],
+      "answer": "Yes, we provide an emergency contact for urgent issues. General inquiries will be handled during normal business hours."
+    },
+    {
+      "id": "t4",
+      "source": "https://www.heydaypropertymanagement.com/tenant-faq",
+      "questions": [
+        "Who needs a cosigner?"
+      ],
+      "keywords": [
+        "needs",
+        "cosigner",
+        "needs cosigner",
+        "co-signer",
+        "guarantor"
+      ],
+      "answer": "A cosigner may be required if an applicant does not meet the income, credit, or rental history requirements. Cosigners must meet financial qualifications and sign a guarantor agreement."
+    },
+    {
+      "id": "o4",
+      "source": "https://www.heydaypropertymanagement.com/owner-faq",
+      "questions": [
+        "Can you put the money directly into my account?"
+      ],
+      "keywords": [
+        "put",
+        "money",
+        "directly",
+        "account",
+        "put money",
+        "money directly",
+        "directly account"
+      ],
+      "answer": "Yes, we offer direct deposit for owner disbursements, ensuring a smooth and timely transfer of rental income."
+    },
+    {
+      "id": "t5",
+      "source": "https://www.heydaypropertymanagement.com/tenant-faq",
+      "questions": [
+        "Do I pay the first month's rent and last month's rent with my security deposit?"
+      ],
+      "keywords": [
+        "pay",
+        "first",
+        "month's",
+        "rent",
+        "last",
+        "security",
+        "deposit",
+        "pay first",
+        "first month's",
+        "month's rent",
+        "rent last",
+        "last month's"
+      ],
+      "answer": "Move-in costs vary by property. Typically, tenants are required to pay the first month's rent and a security deposit before moving in. Some properties may also require last month's rent."
+    },
+    {
+      "id": "o5",
+      "source": "https://www.heydaypropertymanagement.com/owner-faq",
+      "questions": [
+        "Do I get to see the lease or sign it?"
+      ],
+      "keywords": [
+        "see",
+        "lease",
+        "sign",
+        "see lease",
+        "lease sign"
+      ],
+      "answer": "Owners can review the lease agreement before it is signed. As the property manager, we handle the lease signing on your behalf unless otherwise specified."
+    },
+    {
+      "id": "t6",
+      "source": "https://www.heydaypropertymanagement.com/tenant-faq",
+      "questions": [
+        "You have a property I want to rent. How do I apply?"
+      ],
+      "keywords": [
+        "want",
+        "rent",
+        "apply",
+        "want rent",
+        "rent apply",
+        "pay rent",
+        "rent payment",
+        "application"
+      ],
+      "answer": "Applications can typically be submitted online or in person. A completed application, application fee, and necessary documentation (such as proof of income and identification) are required."
+    },
+    {
+      "id": "o6",
+      "source": "https://www.heydaypropertymanagement.com/owner-faq",
+      "questions": [
+        "Do you sell real estate too?"
+      ],
+      "keywords": [
+        "real",
+        "estate",
+        "real estate"
+      ],
+      "answer": "Yes, our team has experienced licensed real estate professionals on-staff. If you are interested in buying or selling, we are happy to help. We have helped countless real estate investors increase their portfolios by helping then find great rehab and rental properties."
+    },
+    {
+      "id": "t7",
+      "source": "https://www.heydaypropertymanagement.com/tenant-faq",
+      "questions": [
+        "How do I pay rent?"
+      ],
+      "keywords": [
+        "pay",
+        "rent",
+        "pay rent",
+        "rent payment"
+      ],
+      "answer": "Rent payments can usually be made online through a tenant portal, by automatic bank transfer, or by check/money order, depending on the property's payment options."
+    },
+    {
+      "id": "o7",
+      "source": "https://www.heydaypropertymanagement.com/owner-faq",
+      "questions": [
+        "How and when do I get my checks?"
+      ],
+      "keywords": [
+        "checks"
+      ],
+      "answer": "Owner disbursements are made on a regular schedule, typically via direct deposit, after rent is collected and any applicable expenses are accounted for."
+    },
+    {
+      "id": "t8",
+      "source": "https://www.heydaypropertymanagement.com/tenant-faq",
+      "questions": [
+        "I want to get a pet. What should I do?"
+      ],
+      "keywords": [
+        "want",
+        "pet",
+        "want pet",
+        "pets",
+        "dog",
+        "cat",
+        "pet policy"
+      ],
+      "answer": "Check your lease agreement and contact management before getting a pet. Some properties allow pets with an additional pet deposit or monthly pet rent, while others have restrictions."
+    }
+  ],
+  "quickReplies": [
+    "Opening hours",
+    "Can you hold a place before I apply?",
+    "Am I required to make my property available to Section 8?",
+    "How old do you have to be to apply?"
+  ],
+  "selfTests": [
+    [
+      "can you hold a place before i apply",
+      "faq:t1"
+    ],
+    [
+      "am i required to make my property available to section 8",
+      "faq:o1"
+    ],
+    [
+      "how old do you have to be to apply",
+      "faq:t2"
+    ],
+    [
+      "are you licensed",
+      "faq:o2"
+    ],
+    [
+      "is the deposit refundable",
+      "faq:t3"
+    ],
+    [
+      "can i reach you after hours",
+      "faq:o3"
+    ],
+    [
+      "who needs a cosigner",
+      "faq:t4"
+    ],
+    [
+      "can you put the money directly into my account",
+      "faq:o4"
+    ],
+    [
+      "do i pay the first month's rent and last month's rent with my security deposit",
+      "faq:t5"
+    ],
+    [
+      "do i get to see the lease or sign it",
+      "faq:o5"
+    ],
+    [
+      "you have a property i want to rent. how do i apply",
+      "faq:t6"
+    ],
+    [
+      "do you sell real estate too",
+      "faq:o6"
+    ],
+    [
+      "how do i pay rent",
+      "faq:t7"
+    ],
+    [
+      "how and when do i get my checks",
+      "faq:o7"
+    ],
+    [
+      "i want to get a pet. what should i do",
+      "faq:t8"
+    ],
+    [
+      "where are you located",
+      "location"
+    ],
+    [
+      "what is the capital of france",
+      "fallback"
+    ],
+    [
+      "do you sell cars",
+      "fallback"
+    ],
+    [
+      "what are your opening hours",
+      "hours"
+    ]
+  ]
+}
